@@ -13,7 +13,8 @@
 # =====================================================================
 
 import os
-os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"))
+
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"))
 # 위 두 줄은 이미 써 뒀습니다. 지우지 마세요.
 # data 폴더를 작업 폴더로 잡아 줍니다.
 
@@ -39,6 +40,23 @@ os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"))
 memo = "아메리카노,2,4500\n라떼,1,5000\n쿠키,3,3200\n"
 
 # TODO: 여기에 코드를 쓰세요
+lines = memo.split("\n")
+lines_1 = []
+result = []
+total = 0
+
+for i in lines:
+    if i == "":
+        pass
+    else:
+        lines_1.append(i.split(","))
+
+for j in lines_1:
+    result.append(f"{j[0]} {j[1]}개 x {j[2]}원 = {int(j[1])*int(j[2])}원")
+    total += int(j[1]) * int(j[2])
+
+print(result)
+print(f"주문 {len(lines)}건 / 합계 {total}")
 
 
 # ---------------------------------------------------------------------
@@ -71,7 +89,21 @@ memo = "아메리카노,2,4500\n라떼,1,5000\n쿠키,3,3200\n"
 scores = ["88", "72", "", "95", "", "43"]
 
 # TODO: 여기에 코드를 쓰세요
+scores_1 = []
+for i in scores:
+    try:
+        scores_1.append(int(i))
+    except ValueError:
+        pass
 
+scores_2 = 0
+for i in scores:
+    try:
+        scores_2 += int(i)
+    except ValueError:
+        pass
+print(f"결시까지 나눈 평균 {scores_2 / len(scores):.1f} (분모 {len(scores)})")
+print(f"결시를 뺀 평균 {sum(scores_1) / len(scores_1):.1f} (분모{len(scores_1)})")
 
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
@@ -101,7 +133,22 @@ class_1 = ["88", "72", "", "95", "", "43"]
 class_2 = ["100", "90", "85"]
 class_3 = ["", "", ""]
 
+
 # TODO: 여기에 코드를 쓰세요
+def average(scores):
+    score = 0
+    num = []
+    for i in scores:
+        if i != "":
+            score += i
+            num.append(i)
+    return score / len(num)
+
+
+print(average(class_1))
+print("1'")
+# average_1 = [int(i) for i in class_1 if i != ""]
+# print(average_1)
 
 
 # ---------------------------------------------------------------------
@@ -130,8 +177,15 @@ class_3 = ["", "", ""]
 #
 #  ── 힌트 ── 하나라도 어기면 나머지는 볼 것 없이 False 입니다. @ 개수는 문자열이 count 로 세어 줍니다.
 #
-signup = [" KIM.Haneul@Example.COM ", "junseo@example.com", "   ", "jiwoo@example",
-          "@example.com", "minjae@@example.com", "DAEUN@EXAMPLE.COM"]
+signup = [
+    " KIM.Haneul@Example.COM ",
+    "junseo@example.com",
+    "   ",
+    "jiwoo@example",
+    "@example.com",
+    "minjae@@example.com",
+    "DAEUN@EXAMPLE.COM",
+]
 
 # TODO: 여기에 코드를 쓰세요
 
@@ -197,9 +251,17 @@ cart = [12000, 8000, 4500]
 #
 #  ── 힌트 ── 처음 만난 남은 일을 다음 남은 일이 덮어쓰면 안 됩니다.
 #
-todo_lines = ["[x] 회의실 예약", "[ ] 발표 자료 초안", "[X] 참석자 명단 확인",
-              "  [ ] 간식 주문  ", "## 다음 주", "[x] 프로젝터 점검", "",
-              "[ ] 안내 메일 보내기", "[ ] 교통편 확인"]
+todo_lines = [
+    "[x] 회의실 예약",
+    "[ ] 발표 자료 초안",
+    "[X] 참석자 명단 확인",
+    "  [ ] 간식 주문  ",
+    "## 다음 주",
+    "[x] 프로젝터 점검",
+    "",
+    "[ ] 안내 메일 보내기",
+    "[ ] 교통편 확인",
+]
 
 # TODO: 여기에 코드를 쓰세요
 
@@ -225,8 +287,14 @@ todo_lines = ["[x] 회의실 예약", "[ ] 발표 자료 초안", "[X] 참석자
 #
 #  ── 힌트 ── 가장 큰 값은 지금까지 본 것 중 큰 쪽을 들고 다니며 찾습니다.
 #
-ledger = [("식비", 9500), ("교통", 2800), ("식비", 12000),
-          ("문화", 18000), ("교통", 1450), ("식비", 4500)]
+ledger = [
+    ("식비", 9500),
+    ("교통", 2800),
+    ("식비", 12000),
+    ("문화", 18000),
+    ("교통", 1450),
+    ("식비", 4500),
+]
 
 # TODO: 여기에 코드를 쓰세요
 

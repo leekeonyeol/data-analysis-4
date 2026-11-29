@@ -13,7 +13,7 @@
 
 import os
 
-os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"))
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"))
 # 위 두 줄은 이미 써 뒀습니다. 지우지 마세요.
 # data 폴더를 작업 폴더로 잡아 줍니다. (import 는 1-19 에서 배웁니다)
 
@@ -40,6 +40,9 @@ total = 48500
 people = 3
 
 # TODO: 여기에 코드를 쓰세요
+# print(total / people)
+# print(total // people)
+# print(total % people)
 
 
 # ---------------------------------------------------------------------
@@ -74,6 +77,9 @@ pen_price = 900
 pen_count = 5
 
 # TODO: 여기에 코드를 쓰세요.
+# print(
+#     f"머그 {mug_price:>6}x{mug_count}개 {(mug_price * mug_count):>8,}원 \n노트 {note_price:>6}x{note_price}개 {(note_price * note_count):>8,}원 \n펜 {pen_price:>6}x{pen_count}개 {(pen_price * pen_count):>8,}원 \n합계 {(mug_price * mug_count) + (note_price * note_count) + (pen_price * pen_count):>21,}원"
+# )
 
 
 # ---------------------------------------------------------------------
@@ -113,7 +119,14 @@ box_text = "3.5"
 rate_text = "0.07"
 
 # TODO: 여기에 코드를 쓰세요
+# print(int(box_text)) 문자열을 정수로 바꿀 수 없다.
+# price = int(float(price_text))
+# box = int(float(box_text))
+# rate = float(rate_text)
 
+# print(f"상자 {box}")
+# print(f"판매 금액 {price * box} / 수수료 {int(round(price * box * rate,1))}")
+# print(f"받을 금액 {int(price * box - round(price * box * rate,1))}")
 
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
@@ -142,6 +155,10 @@ rate_text = "0.07"
 #  ── 힌트 ── 1-3 의 주문 폼과 같은 처지입니다.
 #
 # TODO: 여기에 코드를 쓰세요
+# a = int(input("1번 수량:"))
+# b = int(input("2번 수량:"))
+# print(a, b)
+# print(a + b)
 
 
 # ---------------------------------------------------------------------
@@ -175,6 +192,8 @@ phone = "010-1234-5678"
 email = "minjun@example.com"
 
 # TODO: 여기에 코드를 쓰세요
+# print(phone.replace("1234", "****"))
+# print(email.replace("njun", "****"))
 
 
 # ---------------------------------------------------------------------
@@ -205,6 +224,9 @@ typed_email = "  MinJun @Example.COM "
 saved_email = "minjun@example.com"
 
 # TODO: 여기에 코드를 쓰세요
+# print(typed_email == saved_email)
+# print(typed_email.strip().lower() == saved_email)
+# print(typed_email.strip().lower().replace(" ", "") == saved_email)
 
 
 # ---------------------------------------------------------------------
@@ -238,6 +260,11 @@ saved_email = "minjun@example.com"
 todos = ["보고서 초안", "메일 회신", "회의록 정리", "비품 신청"]
 
 # TODO: 여기에 코드를 쓰세요
+# print(todos[2])
+# todos[1] = "메일 회신(완료)"
+# todos.append("출장 정산")
+# print(todos)
+# print(sorted(todos))
 
 
 # ---------------------------------------------------------------------
