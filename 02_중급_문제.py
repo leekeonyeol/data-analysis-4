@@ -40,23 +40,23 @@ os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"))
 memo = "아메리카노,2,4500\n라떼,1,5000\n쿠키,3,3200\n"
 
 # TODO: 여기에 코드를 쓰세요
-lines = memo.split("\n")
-lines_1 = []
-result = []
-total = 0
+# lines = memo.split("\n")
+# lines_1 = []
+# result = []
+# total = 0
 
-for i in lines:
-    if i == "":
-        pass
-    else:
-        lines_1.append(i.split(","))
+# for i in lines:
+#     if i == "":
+#         pass
+#     else:
+#         lines_1.append(i.split(","))
 
-for j in lines_1:
-    result.append(f"{j[0]} {j[1]}개 x {j[2]}원 = {int(j[1])*int(j[2])}원")
-    total += int(j[1]) * int(j[2])
+# for j in lines_1:
+#     result.append(f"{j[0]} {j[1]}개 x {j[2]}원 = {int(j[1])*int(j[2])}원")
+#     total += int(j[1]) * int(j[2])
 
-print(result)
-print(f"주문 {len(lines)}건 / 합계 {total}")
+# print(result)
+# print(f"주문 {len(lines)}건 / 합계 {total}")
 
 
 # ---------------------------------------------------------------------
@@ -89,22 +89,22 @@ print(f"주문 {len(lines)}건 / 합계 {total}")
 scores = ["88", "72", "", "95", "", "43"]
 
 # TODO: 여기에 코드를 쓰세요
-scores_1 = []
-for i in scores:
-    try:
-        scores_1.append(int(i))
-    except ValueError:
-        pass
+# scores_1 = []
+# for i in scores:
+#     try:
+#         scores_1.append(int(i))
+#     except ValueError:
+#         pass
 
-scores_2 = 0
-for i in scores:
-    try:
-        scores_2 += int(i)
-    except ValueError:
-        pass
-print(f"결시까지 나눈 평균 {scores_2 / len(scores):.1f} (분모 {len(scores)})")
-print(f"결시를 뺀 평균 {sum(scores_1) / len(scores_1):.1f} (분모{len(scores_1)})")
-
+# scores_2 = 0
+# for i in scores:
+#     try:
+#         scores_2 += int(i)
+#     except ValueError:
+#         pass
+# print(f"결시까지 나눈 평균 {scores_2 / len(scores):.1f} (분모 {len(scores)})")
+# print(f"결시를 뺀 평균 {sum(scores_1) / len(scores_1):.1f} (분모{len(scores_1)})")
+# print(f"차이 {sum(scores_1) / len(scores_1) - scores_2 / len(scores):.1f}점")
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    결시까지 나눈 평균 49.7점 (분모 6)
@@ -135,20 +135,21 @@ class_3 = ["", "", ""]
 
 
 # TODO: 여기에 코드를 쓰세요
-def average(scores):
-    score = 0
-    num = []
-    for i in scores:
-        if i != "":
-            score += i
-            num.append(i)
-    return score / len(num)
+# def average(scores):
+#     score = 0
+#     num = []
+#     for i in scores:
+#         if i != "":
+#             score += int(i)
+#             num.append(i)
+#     if not num:  # num에 숫자가 없으면
+#         return 0.0
+#     return score / len(num)
 
 
-print(average(class_1))
-print("1'")
-# average_1 = [int(i) for i in class_1 if i != ""]
-# print(average_1)
+# print(f"1반 평균 {average(class_1)}")
+# print(f"2반 평균 {average(class_2):.1f}")
+# print(f"3반 평균 {average(class_3)}")
 
 
 # ---------------------------------------------------------------------
