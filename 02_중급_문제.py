@@ -267,9 +267,21 @@ signup = [
 #
 cart = [12000, 8000, 4500]
 
+
 # TODO: 여기에 코드를 쓰세요
-def order_total(prices, ship=3000, free_from=30000) :
-    
+# def order_total(prices, ship=3000, free_from=30000):
+#     count = 0
+#     count_1 = ship
+#     for i in prices:
+#         if int(i) >= int(free_from):
+#             count += int(i)
+#         else:
+#             count_1 += int(i)
+#     return count + count_1
+
+
+# print(order_total(cart))
+# print(order_total(cart, 2500))
 
 
 # ---------------------------------------------------------------------
@@ -304,7 +316,7 @@ def order_total(prices, ship=3000, free_from=30000) :
 todo_lines = [
     "[x] 회의실 예약",
     "[ ] 발표 자료 초안",
-    "[X] 참석자 명단 확인",
+    "[x] 참석자 명단 확인",
     "  [ ] 간식 주문  ",
     "## 다음 주",
     "[x] 프로젝터 점검",
@@ -313,7 +325,29 @@ todo_lines = [
     "[ ] 교통편 확인",
 ]
 
+
 # TODO: 여기에 코드를 쓰세요
+# def progress(lines):
+#     data = []
+#     todo_list = []
+#     end = 0
+#     todo = 0
+#     for i in lines:
+#         data.append(i.strip())
+
+#     for j in data:
+#         if j.startswith("[x]"):  # 문자열의 한 글자는 절대 공백이 될 수 없다.
+#             end += 1
+#         elif j.startswith("[ ]"):
+#             todo += 1
+
+#     for k in data:
+#         if k.startswith("[ ]"):
+#             todo_list.append(k.replace("[ ]", "").replace(" ", ""))
+#     return end, end + todo, end / (end + todo) * 100, todo_list[0]
+
+
+# print(progress(todo_lines))
 
 
 # ---------------------------------------------------------------------
@@ -346,8 +380,35 @@ ledger = [
     ("식비", 4500),
 ]
 
-# TODO: 여기에 코드를 쓰세요
 
+# TODO: 여기에 코드를 쓰세요
+# def sum_by_kind(rows):
+#     total = {}
+#     count_1 = 0
+#     count_2 = 0
+#     count_3 = 0
+#     max_value = 0
+#     max_count = {}
+#     for i in rows:
+#         if i[0] == "식비":
+#             count_1 += i[1]
+#             total[i[0]] = count_1
+#         elif i[0] == "교통":
+#             count_2 += i[1]
+#             total[i[0]] = count_2
+#         elif i[0] == "문화":
+#             count_3 += i[1]
+#             total[i[0]] = count_3
+
+#     for key, value in total.items():
+#         if value > max_value:
+#             max_value = value
+#             max_count[key] = max_value
+
+#     return total, max_count
+
+
+# print(sum_by_kind(ledger))
 
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다

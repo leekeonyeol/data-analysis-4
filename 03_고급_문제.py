@@ -14,7 +14,8 @@
 # =====================================================================
 
 import os
-os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"))
+
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"))
 # 위 두 줄은 이미 써 뒀습니다. 지우지 마세요.
 # data 폴더를 작업 폴더로 잡아 줍니다.
 # 그래서 「받는 것)」 의 data/members.csv 는 코드에서 "members.csv" 로 엽니다.
@@ -40,7 +41,9 @@ os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"))
 #  ★ 막히면 2-7 을 다시 보세요.
 #
 # TODO: 여기에 코드를 쓰세요
-
+data = os.path.join("data", "app.log")
+def read_log(path) :
+    
 
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
@@ -269,8 +272,14 @@ new_titles = ["관리비 영수증 정리", " 우유 사기 ", "세탁소 들르
 #  ★ 막히면 2-13 을 다시 보세요.
 #  ── 힌트 ── 기본값 딕셔너리는 copy 한 사본에 덮어씁니다.
 #
-DEFAULTS = {"store_name": "우리 가게", "open_hour": 9, "close_hour": 21,
-            "delivery_fee": 3000, "free_delivery_min": 20000, "notice": "없음"}
+DEFAULTS = {
+    "store_name": "우리 가게",
+    "open_hour": 9,
+    "close_hour": 21,
+    "delivery_fee": 3000,
+    "free_delivery_min": 20000,
+    "notice": "없음",
+}
 NUMBER_KEYS = ["open_hour", "close_hour", "delivery_fee", "free_delivery_min"]
 
 # TODO: 여기에 코드를 쓰세요
@@ -777,6 +786,7 @@ def broken_total(path):
             except:
                 continue
     return total, counted
+
 
 total, counted = broken_total("wordbook.csv")
 print(f"고치기 전: 합계 {total}회 / 센 줄 {counted}줄")
