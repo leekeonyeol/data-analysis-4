@@ -88,23 +88,33 @@ memo = "아메리카노,2,4500\n라떼,1,5000\n쿠키,3,3200\n"
 #
 scores = ["88", "72", "", "95", "", "43"]
 
-# TODO: 여기에 코드를 쓰세요
-# scores_1 = []
-# for i in scores:
-#     try:
-#         scores_1.append(int(i))
-#     except ValueError:
-#         pass
 
-# scores_2 = 0
-# for i in scores:
-#     try:
-#         scores_2 += int(i)
-#     except ValueError:
-#         pass
-# print(f"결시까지 나눈 평균 {scores_2 / len(scores):.1f} (분모 {len(scores)})")
-# print(f"결시를 뺀 평균 {sum(scores_1) / len(scores_1):.1f} (분모{len(scores_1)})")
-# print(f"차이 {sum(scores_1) / len(scores_1) - scores_2 / len(scores):.1f}점")
+# TODO: 여기에 코드를 쓰세요
+# def score(values):
+#     score_1 = []
+#     for i in values:
+#         try:
+#             score_1.append(int(i))
+#         except ValueError:
+#             pass
+#     return sum(score_1) / len(score_1)
+
+
+# print(score(scores))
+
+
+# def score_1(values):
+#     score_1 = []
+#     for i in values:
+#         try:
+#             score_1.append(int(i))
+#         except ValueError:
+#             score_1.append(0.0)
+#     return sum(score_1) / len(score_1)
+
+
+# print(score_1(scores))
+# print(score(scores) - score_1(scores))
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    결시까지 나눈 평균 49.7점 (분모 6)
@@ -188,8 +198,45 @@ signup = [
     "DAEUN@EXAMPLE.COM",
 ]
 
-# TODO: 여기에 코드를 쓰세요
 
+# # TODO: 여기에 코드를 쓰세요
+# def clean_email(raw):
+#     clean = []
+#     for i in raw:
+#         clean.append(i.strip().lower())
+#     return clean
+
+
+# print(clean_email(signup))
+
+
+# def is_valid(email):
+#     valid = []
+#     for i in email:
+#         if (
+#             i.count("@") == 1
+#             and i.split("@")[0] != ""
+#             and i.split("@")[1].count(".") >= 1
+#         ):
+#             valid.append(True)
+#         else:
+#             valid.append(False)
+#     return valid
+
+
+# print(is_valid(signup))
+
+
+# def keep_valid(raw_list):
+#     result = clean_email(raw_list)
+#     flags = is_valid(result)
+#     result_1 = []
+#     for i in range(len(result)):
+#         if flags[i] == True:
+#             result_1.append(result[i])
+#     return result_1
+
+# print(keep_valid(signup))
 
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
@@ -221,6 +268,8 @@ signup = [
 cart = [12000, 8000, 4500]
 
 # TODO: 여기에 코드를 쓰세요
+def order_total(prices, ship=3000, free_from=30000) :
+    
 
 
 # ---------------------------------------------------------------------
