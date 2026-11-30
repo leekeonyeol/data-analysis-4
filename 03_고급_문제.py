@@ -42,9 +42,28 @@ os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"))
 #
 # TODO: 여기에 코드를 쓰세요
 data = os.path.join("data", "app.log")
-def read_log(path) :
-    
+print(os.getcwd())
+print(os.path.exists("data/app.log"))
 
+
+def read_log(path):
+    with open("app.log", "r", encoding="utf-8") as f:
+        r = f.readlines()
+
+    for i in r:
+        good = []
+        bad = []
+        if not i.strip():
+            continue
+        if len(i.split("|")) < 3 or not i:
+            bad.append(i)
+        else:
+            good.append(i)
+
+    return r
+
+
+print(read_log(data))
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    INFO 4건 / WARN 3건 / ERROR 6건
