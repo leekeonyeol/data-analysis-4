@@ -41,29 +41,63 @@ os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"))
 #  ★ 막히면 2-7 을 다시 보세요.
 #
 # TODO: 여기에 코드를 쓰세요
-data = os.path.join("data", "app.log")
-print(os.getcwd())
-print(os.path.exists("data/app.log"))
-
-
 def read_log(path):
-    with open("app.log", "r", encoding="utf-8") as f:
-        r = f.readlines()
+    with open(path, "r", encoding="utf-8") as f:
+        r = f.readlines()  # r은 리스트 형태
 
+    good = []
+    bad = []
     for i in r:
-        good = []
-        bad = []
         if not i.strip():
-            continue
-        if len(i.split("|")) < 3 or not i:
+            pass
+        elif len(i.split("|")) < 3:
             bad.append(i)
         else:
             good.append(i)
+    return good
 
-    return r
+
+print(read_log("app.log"))
 
 
-print(read_log(data))
+def count_levels(records):
+    data = []
+    result = {}
+    for i in records:
+        data.append(i.split("|"))
+
+    for j in data:
+        if j[1].strip() == "WARN":
+            result[j[1]] = result.get(j[1], 0) + 1
+        elif j[1].strip() == "INFO":
+            result[j[1]] = result.get(j[1], 0) + 1
+        elif j[1].strip() == "ERROR":
+            result[j[1]] = result.get(j[1], 0) + 1
+    return result
+
+
+print(count_levels(read_log("app.log")))
+
+
+def top_message(records, level):
+    result = (
+        []
+    )  # ['디스크 사용량 80% 넘음', '재고 부족 알림', '디스크 사용량 80% 넘음']
+    for i in records:
+        if i.split("|")[1].strip() == level:
+            result.append(i.split("|")[2].strip())
+
+    result_1 = {}
+    for j in result:
+        result_1[j] = result_1.get(j, 0) + 1
+
+    return max(result_1.values())  # 딕셔너리의 값들
+
+
+print(top_message(read_log("app.log"), "WARN"))
+print(top_message(read_log("app.log"), "ERROR"))
+
+
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    INFO 4건 / WARN 3건 / ERROR 6건
