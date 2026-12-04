@@ -443,9 +443,21 @@ menu = {"아메리카노": 4500, "라떼": 5000, "쿠키": 3200}
 sale = {"라떼": 500, "쿠키": 700}
 order = ["아메리카노", "쿠키", "핫초코", "라떼", "아메리카노"]
 
+
 # TODO: 여기에 코드를 쓰세요
+# def receipt(order, menu, sale):
+#     total = 0
+#     for i in order:
+#         try:
+#             price = menu[i] - sale.get(i, 0)
+#         except KeyError:
+#             return f"{i} 메뉴에 없음"
+#         print(f"{i} : {price}원")
+#         total += price
+#     return total
 
 
+# print(receipt(order, menu, sale))
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    아메리카노 4,500원 (할인 0원)
@@ -477,8 +489,17 @@ order = ["아메리카노", "쿠키", "핫초코", "라떼", "아메리카노"]
 #
 sales = {"멸치볶음": 42, "계란말이": 57, "시금치나물": 18, "장조림": 35, "어묵볶음": 49}
 
-# TODO: 여기에 코드를 쓰세요
 
+# TODO: 여기에 코드를 쓰세요
+# def top3(sales):
+#     data = []
+#     for key, value in sales.items():
+#         data.append((key, value))
+
+#     return sorted(data, key=lambda x: -x[1])[:3] # 튜플에서 내림차순
+
+
+# print(top3(sales))
 
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
@@ -510,9 +531,26 @@ sales = {"멸치볶음": 42, "계란말이": 57, "시금치나물": 18, "장조�
 #
 password = "9876"
 
+
 # TODO: 여기에 코드를 쓰세요
+# def login(password):
+#     count = 0
+#     while True:
+#         a = input("비밀번호:")  # 기본적으로 숫자를 넣어도 문자열로 받는다.
+#         if a == "":
+#             print("빈 줄은 세지 않습니다")
+#         elif a != password:
+#             count += 1
+#             if count == 3:
+#                 print("계정 잠금")
+#                 return False
+#         elif a == password:
+#             print("로그인 성공")
+#             return True
+#     return count
 
 
+# print(login(password))
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    비밀번호:
@@ -868,8 +906,35 @@ today = [" 이서연", "박지훈 ", "최유진", "이서연", "한도윤", "최
 #  ── 힌트 ── 횟수와 일수는 같은 줄을 읽을 때 한꺼번에 더합니다.
 #
 # TODO: 여기에 코드를 쓰세요
+import csv
+
+with open("loans.csv", "r", encoding="utf-8") as f:
+    r = csv.reader(f)
+    header = next(r)
+    listed = list(r)
 
 
+def read_lons(path):
+    count = {}
+    end = 0
+    loan = 0
+    data = []
+    for i in path:
+        if len(i) == 4 and int(i[2].strip()) > 0:
+            data.append(i)
+        else:
+            end += 1
+
+    for j in data:
+        try:
+            count[j[0]] = count.get(j[0], 0) + 1
+            loan += int(j[2].strip())
+        except:
+            pass
+    return count, loan, end
+
+
+print(read_lons(listed))
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    도서 4종 / 버린 줄 4줄

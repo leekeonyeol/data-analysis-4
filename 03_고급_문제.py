@@ -41,61 +41,61 @@ os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"))
 #  ★ 막히면 2-7 을 다시 보세요.
 #
 # TODO: 여기에 코드를 쓰세요
-def read_log(path):
-    with open(path, "r", encoding="utf-8") as f:
-        r = f.readlines()  # r은 리스트 형태
+# def read_log(path):
+#     with open(path, "r", encoding="utf-8") as f:
+#         r = f.readlines()  # r은 리스트 형태
 
-    good = []
-    bad = []
-    for i in r:
-        if not i.strip():
-            pass
-        elif len(i.split("|")) < 3:
-            bad.append(i)
-        else:
-            good.append(i)
-    return good
-
-
-print(read_log("app.log"))
+#     good = []
+#     bad = []
+#     for i in r:
+#         if not i.strip():
+#             pass
+#         elif len(i.split("|")) < 3:
+#             bad.append(i)
+#         else:
+#             good.append(i)
+#     return good
 
 
-def count_levels(records):
-    data = []
-    result = {}
-    for i in records:
-        data.append(i.split("|"))
-
-    for j in data:
-        if j[1].strip() == "WARN":
-            result[j[1]] = result.get(j[1], 0) + 1
-        elif j[1].strip() == "INFO":
-            result[j[1]] = result.get(j[1], 0) + 1
-        elif j[1].strip() == "ERROR":
-            result[j[1]] = result.get(j[1], 0) + 1
-    return result
+# print(read_log("app.log"))
 
 
-print(count_levels(read_log("app.log")))
+# def count_levels(records):
+#     data = []
+#     result = {}
+#     for i in records:
+#         data.append(i.split("|"))
+
+#     for j in data:
+#         if j[1].strip() == "WARN":
+#             result[j[1]] = result.get(j[1], 0) + 1
+#         elif j[1].strip() == "INFO":
+#             result[j[1]] = result.get(j[1], 0) + 1
+#         elif j[1].strip() == "ERROR":
+#             result[j[1]] = result.get(j[1], 0) + 1
+#     return result
 
 
-def top_message(records, level):
-    result = (
-        []
-    )  # ['디스크 사용량 80% 넘음', '재고 부족 알림', '디스크 사용량 80% 넘음']
-    for i in records:
-        if i.split("|")[1].strip() == level:
-            result.append(i.split("|")[2].strip())
-
-    result_1 = {}
-    for j in result:
-        result_1[j] = result_1.get(j, 0) + 1
-
-    return max(result_1.values())  # 딕셔너리의 값들
+# print(count_levels(read_log("app.log")))
 
 
-print(top_message(read_log("app.log"), "WARN"))
-print(top_message(read_log("app.log"), "ERROR"))
+# def top_message(records, level):
+#     result = (
+#         []
+#     )  # ['디스크 사용량 80% 넘음', '재고 부족 알림', '디스크 사용량 80% 넘음']
+#     for i in records:
+#         if i.split("|")[1].strip() == level:
+#             result.append(i.split("|")[2].strip())
+
+#     result_1 = {}
+#     for j in result:
+#         result_1[j] = result_1.get(j, 0) + 1
+
+#     return max(result_1.values())  # 딕셔너리의 값들
+
+
+# print(top_message(read_log("app.log"), "WARN"))
+# print(top_message(read_log("app.log"), "ERROR"))
 
 
 # ---------------------------------------------------------------------
@@ -119,8 +119,40 @@ print(top_message(read_log("app.log"), "ERROR"))
 #  할 일)
 #    1. is_date(text) -> True/False. 2026-12-05 처럼 숫자 4자리-2자리-2자리 모양인가
 #       (달력 검사는 안 한다. 2026-13-40 도 True)
+# with open("schedule_memo.txt", "r", encoding="utf-8") as f:
+#     r = f.readlines()
+
+
+# def is_date(text):
+#     good = 0
+#     bad = 0
+#     for i in text:
+#         if i.startswith("2026-") or i.startswith("2027-01"):
+#             good += 1
+#         else:
+#             bad += 1
+#     return good, bad
+
+
+# print(is_date(r))
+
+
 #    2. parse_memo(path) -> (일정 목록 [[날짜, 모임, 장소, 회비(정수)], ...],
 #                            오류 목록 [(줄번호, 사유, 원본), ...])
+# def parse_memo(path):
+#     good = []
+#     # bad = []
+#     for i in path:
+
+#         try:
+#             good.append(i.split("/"))
+#         except:
+#             pass
+#     return good
+
+
+# print(parse_memo(r))
+
 #    3. write_schedule(path, rows) -> 없음. 머리줄 「날짜,모임,장소,회비」 + 일정마다 한 줄
 #    4. write_errors(path, errors) -> 없음. 오류마다 「줄번호: 사유: 원본」 한 줄
 #    5. schedule.csv · schedule_errors.txt 에 쓰고, 건수와 달별 회비 합을 출력
@@ -169,8 +201,24 @@ print(top_message(read_log("app.log"), "ERROR"))
 #  받는 것)  data/members.csv (머리줄 「이름,메일,도시,포인트」, BOM 있음)
 #  할 일)
 #    1. clean_email(text) -> 앞뒤 공백을 떼고 소문자로 바꾼 메일
+import csv
+
+with open("members.csv", "r", encoding="utf-8") as f:
+    r = csv.reader(f)
+    header = next(r)
+    listed = list(r)
+
+
+def clean_email(text):
+    data = []
+    for i in text :
+        
+
+
+print(listed)
 #    2. read_members(path) -> (살린 목록 [[이름, 메일, 도시, 포인트(정수)], ...],
 #                              버린 목록 [(줄번호, 사유, 원본), ...])
+
 #    3. write_members(path, rows) -> 없음. 머리줄 「이름,메일,도시,포인트」 + 살린 줄마다 한 줄
 #    4. members_clean.csv 에 쓰고, 두 개수와 버린 줄을 출력
 #    5. 쓴 파일을 다시 열어 한 줄씩 출력
@@ -228,7 +276,7 @@ print(top_message(read_log("app.log"), "ERROR"))
 #         파일 머리줄 「이름,전화,그룹」 · 쓰기는 utf-8
 #
 #  ★ 막히면 2-12 를 다시 보세요.
-#
+# #
 samples = ["031-123-4567", "+82 10-2345-6789", "(010) 3456 7890", "010-123-456"]
 
 # TODO: 여기에 코드를 쓰세요
@@ -823,26 +871,26 @@ WORD_DAYS = {"열흘": 10, "보름": 15}
 #
 #  ★ 막히면 3-3 을 다시 보세요.
 #
-def broken_total(path):
-    total = 0
-    counted = 0
-    no = 0
-    with open(path, encoding="utf-8-sig") as f:
-        for line in f:
-            no = no + 1
-            if no == 1:
-                continue
-            try:
-                cells = line.strip().split(",")
-                total = total + int(cells[3])
-                counted = counted + 1
-            except:
-                continue
-    return total, counted
+# def broken_total(path):
+#     total = 0
+#     counted = 0
+#     no = 0
+#     with open(path, encoding="utf-8-sig") as f:
+#         for line in f:
+#             no = no + 1
+#             if no == 1:
+#                 continue
+#             try:
+#                 cells = line.strip().split(",")
+#                 total = total + int(cells[3])
+#                 counted = counted + 1
+#             except:
+#                 continue
+#     return total, counted
 
 
-total, counted = broken_total("wordbook.csv")
-print(f"고치기 전: 합계 {total}회 / 센 줄 {counted}줄")
+# total, counted = broken_total("wordbook.csv")
+# print(f"고치기 전: 합계 {total}회 / 센 줄 {counted}줄")
 
 # TODO: 여기에 코드를 쓰세요
 
