@@ -46,16 +46,30 @@ AI4I = dp("19_ai4i_샘플.csv")  # 경로만 적어 뒀습니다. 읽는 건 실
 #   usecols=(읽을 열 번호들) 로 빼고 읽어야 합니다. 읽은 뒤 .shape 는 (줄 수, 열 수) 입니다.
 #
 # [작은 예시] 이 코드는 그대로 실행됩니다 (작은 배열).
-small = np.array([[1, 10.5, 3], [2, 11.5, 4]])
-print("예시 shape:", small.shape, "차원:", small.ndim, "dtype:", small.dtype)
-print("예시 둘째 열만:", small[:, 1])
+# small = np.array([[1, 10.5, 3], [2, 11.5, 4]])
+# print("예시 shape:", small.shape, "차원:", small.ndim, "dtype:", small.dtype)
+# print("예시 둘째 열만:", small[:, 1])
 
 # [문제]
 #   ① ★함정 — 아무 손잡이 없이 loadtxt 로 읽으면 어떤 오류가 나는지 try / except 로 받아
 #      오류 이름과 메시지를 찍으세요 (첫 줄은 건너뜁니다: skiprows=1).
+# try:
+#     a = np.loadtxt(AI4I, skiprows=1)
+# except ValueError as e:
+#     print(e)
 #   ② 제품타입(원본 1번 열)을 빼고 읽어 full 로 두고, shape · ndim · dtype 을 찍으세요.
+full = np.loadtxt(
+    AI4I, delimiter=",", encoding="utf-8-sig", skiprows=1, usecols=(0, 2, 3, 4, 5, 6, 7)
+)
+# print(full.shape)
+# print(full.ndim)
+# print(full.dtype)
 #   ③ 꺼내 두기 — air = 공기온도 열, tq = 토크 열, fail = 고장여부 열 (위 표의 번호).
 #      각각 길이를 찍으세요.
+air, tq, fail = full[:, 1], full[:, 4], full[:, 6]
+# print(air.size)
+# print(tq.size)
+# print(fail.size)
 #
 # [예상 결과]
 #   ① ValueError - could not convert string 'H' to float64 at row 0, column 2.
@@ -102,14 +116,17 @@ print("예시 둘째 열만:", small[:, 1])
 #   a[시작:끝] 슬라이싱의 ★끝은 포함되지 않습니다. 콜론 하나(:)는 "전부" 입니다.
 #
 # [작은 예시] 이 코드는 그대로 실행됩니다.
-grid = np.array([[10, 11, 12], [20, 21, 22], [30, 31, 32]])
-print("예시 첫 줄:", grid[0], "/ 마지막 줄:", grid[-1])
-print("예시 1줄 2열:", grid[1, 2], "/ 둘째 열 전체:", grid[:, 1], "/ 앞 2개:", grid[:, 1][:2])
+# grid = np.array([[10, 11, 12], [20, 21, 22], [30, 31, 32]])
+# print("예시 첫 줄:", grid[0], "/ 마지막 줄:", grid[-1])
+# print("예시 1줄 2열:", grid[1, 2], "/ 둘째 열 전체:", grid[:, 1], "/ 앞 2개:", grid[:, 1][:2])
 
 # [문제] (실습 1 의 full · air 를 씁니다)
 #   ① 첫 줄과 마지막 줄을 찍으세요.
+# print(full[0], full[-1])
 #   ② 공기온도 air 의 앞 5개를 찍고, 최솟값·최댓값도 찍으세요.
+# print(air[:5], np.max(air), np.min(air))
 #   ③ 공정온도·회전속도 두 열(위 표의 2번, 3번 열)을 슬라이싱으로 꺼내 앞 5줄을 찍으세요.
+# print(full[:5, 2:4])
 #
 # [예상 결과]
 #   ① [1.000e+00 3.004e+02 3.099e+02 1.503e+03 4.200e+01 2.280e+02 0.000e+00]
@@ -154,16 +171,21 @@ print("예시 1줄 2열:", grid[1, 2], "/ 둘째 열 전체:", grid[:, 1], "/ �
 #   .astype(int) 는 소수를 정수로 바꾸는데, ★소수점 아래를 "버립니다" (0 쪽으로 자름).
 #
 # [작은 예시] 이 코드는 그대로 실행됩니다.
-t = np.array([20.5, 21.7, 18.2, 19.9])
-print("예시 -20:", t - 20)
-print("예시 정수로:", (t - 20).astype(int))  # 0.5 -> 0, 1.7 -> 1, -1.8 -> -1 (버림)
-print("예시 내림:", np.floor(t - 20).astype(int))  # -1.8 -> -2 (내림)
+# t = np.array([20.5, 21.7, 18.2, 19.9])
+# print("예시 -20:", t - 20)
+# print("예시 정수로:", (t - 20).astype(int))  # 0.5 -> 0, 1.7 -> 1, -1.8 -> -1 (버림)
+# print("예시 내림:", np.floor(t - 20).astype(int))  # -1.8 -> -2 (내림)
 
 # [문제] (실습 1 의 air 를 씁니다. 공기온도는 300 K 근처입니다)
 #   ① dev = air - 300 을 만들어 앞 5개를 찍으세요 (np.round 로 소수 첫째 자리).
+# dev = np.round(air - 300, 1)
+# print(dev[:5])
 #   ② ★함정 — dev 의 앞 5개를 astype(int) 로 바꾼 것과 np.floor(dev) 를 astype(int) 로 바꾼 것을
 #      나란히 찍어 보세요. 5번째 값(-2.2)이 어떻게 다른가요?
+# print(dev[:5].astype(int))
+# print(np.floor(dev)[:5].astype(int))
 #   ③ 전체 800개에서 두 방법의 결과가 다른 칸이 몇 개인지 찍으세요.
+# print((dev.astype(int) != np.floor(dev).astype(int)).sum())
 #
 # [예상 결과]
 #   ① [ 0.4  0.7  1.1  1.4 -2.2]
@@ -205,16 +227,23 @@ print("예시 내림:", np.floor(t - 20).astype(int))  # -1.8 -> -2 (내림)
 #   평균을 내면 비율(mean)이 됩니다. 이 참/거짓 배열을 [ ] 안에 넣으면 참인 칸만 꺼내집니다.
 #
 # [작은 예시] 이 코드는 그대로 실행됩니다.
-x = np.array([5, 12, 7, 20, 9])
-big = x > 8
-print("예시 참/거짓:", big, "/ 건수:", big.sum(), "/ 비율:", big.mean())
-print("예시 8 초과만 꺼내기:", x[big], "/ 그 평균:", x[big].mean())
+# x = np.array([5, 12, 7, 20, 9])
+# big = x > 8
+# print("예시 참/거짓:", big, "/ 건수:", big.sum(), "/ 비율:", big.mean())
+# print("예시 8 초과만 꺼내기:", x[big], "/ 그 평균:", x[big].mean())
 
 # [문제] (실습 1 의 tq · fail 을 씁니다)
 #   ① 토크 tq 가 60 보다 큰 줄의 건수와 비율(%, 소수 첫째 자리)을 찍으세요.
+print((tq > 60).sum())
+print(np.mean((tq > 60)))
 #   ② bad = fail == 1 (고장인가)로 두고, 고장 건수와 고장률(%, 소수 첫째 자리)을 찍으세요.
+bad = fail == 1
+print(bad.sum())
+print(np.mean(bad))
+
 #   ③ 고장 줄의 토크 평균과 정상 줄(~bad)의 토크 평균을 소수 둘째 자리로 찍으세요.
-#
+print(round(np.mean(full[:, 4][bad]), 2))
+print(round(np.mean(full[:, 4][~bad]), 2))
 # [예상 결과]
 #   ① 20 2.5
 #   ② 48 6.0
@@ -254,16 +283,23 @@ print("예시 8 초과만 꺼내기:", x[big], "/ 그 평균:", x[big].mean())
 #   배열에서는 and 가 아니라 & 를 쓰고, 괄호를 빼먹으면 오류가 납니다.
 #
 # [작은 예시] 이 코드는 그대로 실행됩니다.
-p = np.array([5, 12, 7, 20, 9])
-q = np.array([1, 0, 1, 1, 0])
-both_pq = (p > 6) & (q == 1)
-print("예시 둘 다 만족:", both_pq, "/ 건수:", both_pq.sum(), "/ 해당 p 값:", p[both_pq])
+# p = np.array([5, 12, 7, 20, 9])
+# q = np.array([1, 0, 1, 1, 0])
+# both_pq = (p > 6) & (q == 1)
+# print("예시 둘 다 만족:", both_pq, "/ 건수:", both_pq.sum(), "/ 해당 p 값:", p[both_pq])
 
 # [문제] (실습 1 의 full · tq · fail 을 씁니다)
 #   ① wear = 공구마모 열(위 표의 5번)을 꺼내고, 토크 tq 가 50 보다 크고 wear 가 200 보다 큰
 #      줄을 hard 로 두어 건수를 찍으세요.
+wear = full[:, 5]
+hard = (tq > 50) & (wear > 200)
+print(hard.sum())
 #   ② hard 인 줄 중 고장(fail 이 1)인 줄이 몇 줄인지 정수로 찍으세요.
+print(hard[fail == 1].sum())
 #   ③ hard 줄의 고장률(%)과 나머지 줄(~hard)의 고장률(%)을 소수 첫째 자리로 찍으세요.
+print(fail[hard].mean())
+print(fail[~hard].mean())
+
 #
 # [예상 결과]
 #   ① 24

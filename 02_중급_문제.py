@@ -534,20 +534,19 @@ password = "9876"
 
 # TODO: 여기에 코드를 쓰세요
 # def login(password):
-#     count = 0
+#     bad = 0
 #     while True:
-#         a = input("비밀번호:")  # 기본적으로 숫자를 넣어도 문자열로 받는다.
+#         a = input("비밀번호:")
 #         if a == "":
-#             print("빈 줄은 세지 않습니다")
-#         elif a != password:
-#             count += 1
-#             if count == 3:
-#                 print("계정 잠금")
-#                 return False
+#             print("빈 줄을 세지않습니다.")  # 빈 것을 먼저 검사
 #         elif a == password:
 #             print("로그인 성공")
-#             return True
-#     return count
+#             return True # return이 break처럼 기능
+#         else:
+#             bad += 1
+#             if bad == 3:
+#                 print("계정 잠금")
+#                 return False
 
 
 # print(login(password))
@@ -596,7 +595,28 @@ password = "9876"
 #
 menu = {"아메리카노": 4500, "라떼": 5000, "쿠키": 3200}
 
+
 # TODO: 여기에 코드를 쓰세요
+# def take_order(menu):
+#     ame = 0
+#     lat = 0
+#     coo = 0
+#     while True:
+#         a = input("메뉴:")
+#         if a == "아메리카노":
+#             ame += 1
+#         elif a == "라떼":
+#             lat += 1
+#         elif a == "쿠키":
+#             coo += 1
+#         elif a == "결제":
+#             break
+#         else:
+#             print(f"{a} 없음")
+#     return f"아메리카노 {ame * menu["아메리카노"]}/ 라떼 {lat * menu["라떼"]} / 쿠키 {coo * menu["쿠키"]}"
+
+
+# print(take_order(menu))
 
 
 # ---------------------------------------------------------------------
@@ -635,9 +655,25 @@ menu = {"아메리카노": 4500, "라떼": 5000, "쿠키": 3200}
 #
 raw_days = ["14", " 7 ", "열흘", "", "5일"]
 
+
 # TODO: 여기에 코드를 쓰세요
+# def split_days(values):
+#     good = []
+#     bad = []
+#     for row in values:
+#         if row != "":
+#             try:
+#                 good.append(int(row))
+#             except:
+#                 bad.append(row)
+#         else:
+#             bad.append(row)
+
+#     result = sum(good)
+#     return good, bad, result
 
 
+# print(split_days(raw_days))
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    숫자로 바꾼 것: [14, 7] / 합계 21일
@@ -666,8 +702,28 @@ raw_days = ["14", " 7 ", "열흘", "", "5일"]
 #  ── 힌트 ── 칸이 2개인 줄에는 셋째 칸이 없습니다. BOM 은 utf-8-sig 로 읽으면 사라지고, 버릴 줄은 continue 로 넘깁니다.
 #
 # TODO: 여기에 코드를 쓰세요
+# import csv
 
 
+# def read_visits(path):
+#     with open(path, "r", encoding="utf-8-sig") as f:
+#         r = csv.reader(f)
+#         header = next(r)
+#         rows = list(r)
+
+#     good = []
+#     bad = []
+#     bad_1 = 0
+#     for row in rows:
+#         bad_1 += 1
+#         if len(row) == 3 and row[2].strip() != "":
+#             good.append(row)
+#         else:
+#             bad.append(str(bad_1 + 1) + "/" + ",".join(row)) # 리스트를 ","로 합친다.
+#     return bad
+
+
+# print(read_visits("visits.csv"))
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    살린 줄 9개 / 버린 줄 3개
@@ -698,8 +754,29 @@ raw_days = ["14", " 7 ", "열흘", "", "5일"]
 #  ── 힌트 ── 다시 읽는 open 은 쓰기를 끝낸 with 밖에서 합니다. open 에 "w" 를 주면 쓰기로 열립니다.
 #
 # TODO: 여기에 코드를 쓰세요
+# import csv
 
 
+# def skip_reason(line):
+#     with open(line, "r", encoding="utf-8-sig") as f:
+#         r = csv.reader(f)
+#         header = next(r)
+#         rows = list(r)
+
+#     reason = []
+#     num = 0
+#     for row in rows:
+#         num += 1
+#         if len(row) != 3:
+#             reason.append(str(num + 1) + "칸 수" + ",".join(row))
+#         elif row[2] == "":
+#             reason.append(str(num + 1) + "빈 값" + ",".join(row))
+#     return reason
+
+
+# print(skip_reason("visits.csv"))
+
+# def write_skipped(path, bad):
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    3줄 썼습니다 -> visits_skipped.txt
@@ -729,6 +806,38 @@ raw_days = ["14", " 7 ", "열흘", "", "5일"]
 #  ── 힌트 ── 이미 나온 단어를 기억해 둘 곳이 필요합니다.
 #
 # TODO: 여기에 코드를 쓰세요
+# import csv
+
+
+# def clean_wordbook(src, dst):
+#     with open(src, "r", encoding="utf-8-sig") as f:
+#         r = csv.reader(f)
+#         header = next(r)
+#         rows = list(r)  # 모든 문자가 문자열
+
+#     good = []
+#     lines = [",".join(header)]
+#     skipped = 0
+#     for row in rows:
+#         if len(row) != 3:
+#             skipped += 1
+#             continue
+#         if row[0].strip().lower() in good:
+#             skipped += 1
+#             continue
+#         good.append(row[0].strip().lower())
+#         lines.append(
+#             row[0].strip().lower() + "," + row[1].strip() + "," + row[2].strip()
+#         )
+
+#     with open(
+#         dst, "w", encoding="utf-8", newline=""
+#     ) as f:  # 쓸때는 sig를 빼 bom을 지운다.
+#         f.write("\n".join(lines))
+#     return len(good), skipped
+
+
+# print(clean_wordbook("wordbook.csv", "wordbook_clean.csv"))
 
 
 # ---------------------------------------------------------------------
@@ -769,6 +878,23 @@ contact_files = ["contacts_today.csv", "contacts.csv", "contacts_old.csv"]
 word_files = ["words_a.csv", "words_b.csv"]
 
 # TODO: 여기에 코드를 쓰세요
+# import os
+
+
+# def read_first(paths):
+#     right = []
+#     for row in paths:
+#         if os.path.exists(row) == True:
+#             right.append(row)
+#             with open(row, "r", encoding="utf-8") as f:
+#                 r = f.readlines()
+#             right.append(len(r))
+#         else:
+#             print(f"{row}없음 다음 후보")
+#     return right
+
+
+# print(read_first(word_files), read_first(contact_files))
 
 
 # ---------------------------------------------------------------------
@@ -802,7 +928,10 @@ word_files = ["words_a.csv", "words_b.csv"]
 #
 #  ── 힌트 ── 출력할 요일은 미룬 뒤의 날짜로 다시 구합니다. 요일 번호는 날짜의 weekday 가 알려 줍니다.
 #
+import datetime as dt
+
 ship_days = [1, 2, 3, 6]
+order_days = dt.date(2026, 11, 26)
 
 # TODO: 여기에 코드를 쓰세요
 
@@ -837,9 +966,19 @@ ship_days = [1, 2, 3, 6]
 #
 menu_sales = {"아메리카노": 144000, "라떼": 85000, "쿠키": 38400, "케이크": 52000}
 
+
 # TODO: 여기에 코드를 쓰세요
+# def print_report(sales):
+#     count = 0
+#     for key, value in sales.items():
+#         count += value
+#     return count
 
 
+# print(print_report(menu_sales))
+# print(
+#     f"{"매출":>7}{"비중":>6}  {"메뉴"}\n{"------------------------"}\n{menu_sales['아메리카노']} / {round(menu_sales['아메리카노']/print_report(menu_sales),2)} / {"아메리카노"}"
+# )
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #         매출   비중  메뉴
@@ -874,9 +1013,34 @@ menu_sales = {"아메리카노": 144000, "라떼": 85000, "쿠키": 38400, "케�
 yesterday = ["김민수", "이서연", "박지훈", "정하늘"]
 today = [" 이서연", "박지훈 ", "최유진", "이서연", "한도윤", "최유진 "]
 
+
 # TODO: 여기에 코드를 쓰세요
+# def clean_names(names):
+#     new_name = []
+#     for row in names:
+#         if row.strip() in new_name:
+#             pass
+#         else:
+#             new_name.append(row.strip())
+#     return new_name
 
 
+# print(clean_names(today), clean_names(yesterday))
+
+
+# def only_in(a, b):
+#     new = []
+#     skip = []
+#     for i in b:
+#         if i not in a:
+#             new.append(i)
+#     for j in a:
+#         if j not in b:
+#             skip.append(j)
+#     return new, skip
+
+
+# print(only_in(clean_names(yesterday), clean_names(today)))
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    어제: ['김민수', '이서연', '박지훈', '정하늘']
@@ -906,35 +1070,36 @@ today = [" 이서연", "박지훈 ", "최유진", "이서연", "한도윤", "최
 #  ── 힌트 ── 횟수와 일수는 같은 줄을 읽을 때 한꺼번에 더합니다.
 #
 # TODO: 여기에 코드를 쓰세요
-import csv
+# import csv
 
-with open("loans.csv", "r", encoding="utf-8") as f:
-    r = csv.reader(f)
-    header = next(r)
-    listed = list(r)
-
-
-def read_lons(path):
-    count = {}
-    end = 0
-    loan = 0
-    data = []
-    for i in path:
-        if len(i) == 4 and int(i[2].strip()) > 0:
-            data.append(i)
-        else:
-            end += 1
-
-    for j in data:
-        try:
-            count[j[0]] = count.get(j[0], 0) + 1
-            loan += int(j[2].strip())
-        except:
-            pass
-    return count, loan, end
+# with open("loans.csv", "r", encoding="utf-8-sig") as f:
+#     r = csv.reader(f)
+#     header = next(r)
+#     rows = list(r)
 
 
-print(read_lons(listed))
+# def read_lons(path):
+#     count, end, loan = {}, 0, 0
+#     data = []
+#     for i in path:
+#         try:
+#             if len(i) == 4 and int(i[2].strip()) > 0:
+#                 data.append(i)
+#             else:
+#                 end += 1
+#         except:
+#             end += 1
+
+#     for j in data:
+#         try:
+#             count[j[0].strip()] = count.get(j[0].strip(), 0) + 1
+#             loan += int(j[2].strip())
+#         except:
+#             pass
+#     return count, loan, end
+
+
+# print(read_lons(rows))
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    도서 4종 / 버린 줄 4줄
