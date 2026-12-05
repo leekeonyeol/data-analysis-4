@@ -209,13 +209,11 @@ with open("members.csv", "r", encoding="utf-8") as f:
     listed = list(r)
 
 
-def clean_email(text):
-    data = []
-    for i in text :
-        
+# def clean_email(text):
+#     data = []
+#     for i in text :
 
 
-print(listed)
 #    2. read_members(path) -> (살린 목록 [[이름, 메일, 도시, 포인트(정수)], ...],
 #                              버린 목록 [(줄번호, 사유, 원본), ...])
 

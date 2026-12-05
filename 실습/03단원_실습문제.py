@@ -25,7 +25,7 @@ def dp(name):
 
 HT = dp("17_열처리_공정.csv")  # 120줄. 0번 열 순번, 1번 열 1존 온도, 3번 열 CP값
 SUB = dp("17_열처리.csv")  # 44줄짜리 보조 표. 2번 열이 온도
-print("파일 확인:", os.path.exists(HT), os.path.exists(SUB))
+# print("파일 확인:", os.path.exists(HT), os.path.exists(SUB))
 
 # 변수 이름: t(순번 120개) z1(1존 온도 120개) pair(둘을 묶은 것) cp(CP값 120개) zs(z1 표준화)
 
@@ -35,18 +35,32 @@ print("파일 확인:", os.path.exists(HT), os.path.exists(SUB))
 # [배울 것] 센서가 따로따로 있으면 변수가 늘어납니다. np.column_stack 은 같은 길이의 1차원 배열들을
 #   세로 줄(열)로 세워서 표 하나로 묶어 줍니다. 길이가 다르면 묶이지 않고 오류가 납니다.
 # [작은 예시] (정답이 아니라 다른 숫자로 한 시연입니다)
-_a = np.array([1, 2, 3])
-_b = np.array([10.5, 11.5, 12.5])
-_demo = np.column_stack((_a, _b))
-print("예시:", _demo.shape)  # (3, 2)
-print(_demo)
+# _a = np.array([1, 2, 3])
+# _b = np.array([10.5, 11.5, 12.5])
+# _demo = np.column_stack((_a, _b))
+# print("예시:", _demo.shape)  # (3, 2)
+# print(_demo)
 #
 # [문제]
 #   ① loadtxt 로 HT 의 0번 열(순번)을 t, 1번 열(1존 온도)을 z1 으로 읽고 각각 앞 5개를 찍으세요
-
+t = np.loadtxt(HT, delimiter=",", encoding="utf-8-sig", skiprows=1, usecols=0)
+z1 = np.loadtxt(HT, delimiter=",", encoding="utf-8-sig", skiprows=1, usecols=1)
+# print(t[:5])
+# print(z1[:5])
 #   ② t 와 z1 을 column_stack 으로 묶어 pair 로 두고 shape 와 앞 3줄을 찍으세요
+# pair = np.column_stack([t, z1])
+# print(pair.shape)
+# print(pair[:3])
 #   ③ ★함정(이 단원 첫 번째): SUB 의 온도 44개를 sub 로 읽어 t 와 묶어 보세요. 오류가 나면 죽지 말고
 #      try / except ValueError 로 받아 메시지를 찍으세요
+# sub = np.loadtxt(SUB, delimiter=",", encoding="utf-8-sig", skiprows=1, usecols=2)
+# print(sub)
+
+# try:
+#     print(np.column_stack([t, sub]))
+# except ValueError as e:
+#     print(e)
+
 #
 # [예상 결과]
 #   ① t  [1. 2. 3. 4. 5.]
@@ -73,8 +87,8 @@ print("=" * 60)
 print("[실습 1] 묶기")
 
 # TODO ① t, z1 읽기
-t = None  # np.loadtxt(HT, delimiter=",", skiprows=1, usecols=____, encoding="utf-8-sig")
-z1 = None  # 위와 같은 모양, 1존은 usecols=____
+# t = None  # np.loadtxt(HT, delimiter=",", skiprows=1, usecols=____, encoding="utf-8-sig")
+# z1 = None  # 위와 같은 모양, 1존은 usecols=____
 
 # TODO ② pair 만들기
 # pair = np.column_stack(____)
@@ -92,14 +106,19 @@ z1 = None  # 위와 같은 모양, 1존은 usecols=____
 #   np.isnan 은 "nan 이야?" 를 값마다 물어 참/거짓을 주고, 참을 sum 하면 nan 개수입니다.
 #   nan 이 하나라도 있으면 평균(mean)도 nan 이 됩니다. nanmean 은 nan 을 건너뛰고 평균을 냅니다.
 # [작은 예시]
-_x = np.array([1.0, np.nan, 3.0, 5.0])
-print("예시 nan 개수:", np.isnan(_x).sum())  # 1
-print("예시 mean:", _x.mean(), "/ nanmean:", np.nanmean(_x))  # nan / 3.0
+# _x = np.array([1.0, np.nan, 3.0, 5.0])
+# print("예시 nan 개수:", np.isnan(_x).sum())  # 1
+# print("예시 mean:", _x.mean(), "/ nanmean:", np.nanmean(_x))  # nan / 3.0
 #
 # [문제] (CP값 120개에는 빈 칸이 있습니다)
 #   ① genfromtxt 로 HT 의 3번 열(CP값)을 cp 로 읽고 shape 와 앞 6개를 찍으세요
+cp = np.genfromtxt(HT, delimiter=",", skip_header=1, encoding="utf-8-sig", usecols=3)
+print(cp.shape, cp[:6])
 #   ② cp 의 nan 개수와, 값이 있는 칸 수를 찍으세요
+print((np.isnan(cp)).sum())
+print(cp.size - (np.isnan(cp)).sum())
 #   ③ ★함정(이 단원 두 번째): cp.mean() 과 np.nanmean(cp) 를 (소수 넷째 자리) 나란히 찍으세요
+print(f"{cp.mean()} / {round(np.nanmean(cp),4)}")
 #
 # [예상 결과]
 #   ① (120,)  [0.451 0.443 0.447   nan 0.453 0.449]
@@ -137,14 +156,20 @@ cp = None  # np.genfromtxt(HT, delimiter=",", skip_header=1, usecols=____, encod
 #   정규화는 (x - 최소) / (최대 - 최소) 로 값을 0~1 사이로 옮깁니다.
 #   표준화는 (x - 평균) / 표준편차 로 "평균에서 표준편차 몇 칸 떨어졌나" 로 바꿉니다.
 # [작은 예시]
-_y = np.array([10.0, 20.0, 30.0, 50.0])
-print("예시 정규화:", (_y - _y.min()) / (_y.max() - _y.min()))  # 0, 0.25, 0.5, 1
-print("예시 표준화:", np.round((_y - _y.mean()) / _y.std(), 2))
+# _y = np.array([10.0, 20.0, 30.0, 50.0])
+# print("예시 정규화:", (_y - _y.min()) / (_y.max() - _y.min()))  # 0, 0.25, 0.5, 1
+# print("예시 표준화:", np.round((_y - _y.mean()) / _y.std(), 2))
 #
 # [문제] (눈으로 검산하기 쉽게 1존 온도 앞 10개만 씁니다)
 #   ① z1 의 앞 10개를 a 로 두고, 최솟값 · 최댓값 · 평균(소수 둘째 자리)을 찍으세요
+print(z1[:10], np.max(z1[:10]), np.min(z1[:10]), np.mean(z1[:10]))
+a = z1[:10]
 #   ② a 를 정규화해 n 으로 두고 소수 둘째 자리로 찍으세요
+n = (a - a.min()) / (a.max() - a.min())  # 정규화
+print(np.round(n, 2))
 #   ③ a 를 표준화해 s 로 두고 소수 둘째 자리로 찍으세요
+s = (a - np.mean(a)) / np.std(a)  # 표준화
+print(np.round(s, 2))
 #
 # [예상 결과]
 #   ① a = [861.9 855.1 855. 858.4 858.6 860.6 858.6 859.7 861.9 860.7]
@@ -184,16 +209,21 @@ print("[실습 3] 자 맞추기")
 # [배울 것] 표준화한 값(Z-score)의 절댓값이 크면 평균에서 멀리 떨어진 값입니다.
 #   보통 |Z| > 3 이면 "많이 튄다" 고 봅니다. 참/거짓 배열로 조건을 만들면 개수(sum)와 위치(배열[조건])를 알 수 있어요.
 # [작은 예시]
-_w = np.array([5.0, 5.1, 4.9, 5.0, 5.2, 4.8, 5.0, 5.1, 4.9, 12.0])
-_zw = (_w - _w.mean()) / _w.std()
-print(
-    "예시 |Z|>2 :", (np.abs(_zw) > 2).sum(), "개 / 값:", _w[np.abs(_zw) > 2]
-)  # 1개 12.0
+# _w = np.array([5.0, 5.1, 4.9, 5.0, 5.2, 4.8, 5.0, 5.1, 4.9, 12.0])
+# _zw = (_w - _w.mean()) / _w.std()
+# print(
+#     "예시 |Z|>2 :", (np.abs(_zw) > 2).sum(), "개 / 값:", _w[np.abs(_zw) > 2]
+# )  # 1개 12.0
 #
 # [문제] (1존 온도 120개 전체)
 #   ① z1 을 표준화해 zs 로 두고 z1 의 평균 · 표준편차(소수 셋째 자리)를 찍으세요
+zs = (z1 - z1.mean()) / z1.std()
+print(round(z1.mean(), 3), round(z1.std(), 3))
 #   ② |zs| > 2 인 개수와 |zs| > 3 인 개수를 찍으세요
+print((np.abs(zs) > 2).sum(), (np.abs(zs) > 3).sum())
 #   ③ |zs| > 3 인 칸의 순번(t)과 온도(z1)를 찍으세요
+big = np.abs(zs) > 3
+print(t[big], z1[big])
 #
 # [예상 결과]
 #   ① 평균 859.18 / 표준편차 2.736
@@ -231,13 +261,17 @@ print("[실습 4] 이상치")
 # [배울 것] np.clip(배열, 아래, 위) 는 아래보다 작은 값은 아래 값으로, 위보다 큰 값은 위 값으로 바꿔 줍니다.
 #   범위 안의 값은 그대로예요. 튄 값을 지우지 않고 "여기까지만" 하고 눌러 두고 싶을 때 씁니다.
 # [작은 예시] (정답이 아니라 다른 숫자로 한 시연입니다)
-_v = np.array([1, 5, 9, 15])
-print("예시 clip:", np.clip(_v, 3, 10))  # [ 3  5  9 10]
+# _v = np.array([1, 5, 9, 15])
+# print("예시 clip:", np.clip(_v, 3, 10))  # [ 3  5  9 10]
 #
 # [문제] (1존 온도 z1 120개 전체. 855 ~ 865 범위로 자릅니다)
 #   ① z1 의 최솟값과 최댓값을 찍으세요
+print(z1.min(), z1.max())
 #   ② z1 을 855 ~ 865 로 잘라 c 로 두고 c 의 최솟값과 최댓값을 찍으세요
+c = np.clip(z1, 855, 865)
+print(c.min(), c.max())
 #   ③ 자르면서 값이 바뀐 칸이 몇 개인지 찍으세요
+print((z1 != c).sum())
 #
 # [예상 결과]
 #   ① 최솟값 851.5 / 최댓값 870.8

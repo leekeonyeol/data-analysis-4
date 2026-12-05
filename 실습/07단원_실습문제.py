@@ -36,7 +36,9 @@ HT = dp("19_열처리_공정.csv")  # 센서 표 (실습 4)
 #   한 줄(가로)에 하나라도 빈 칸이 있나는 any(axis=1) 로 봅니다.
 #
 # [작은 예시]  (그대로 실행됩니다)
-ex = pd.DataFrame({"이름": ["가", "나", "다"], "점수": [80, None, 90], "반": ["1", "2", None]})
+ex = pd.DataFrame(
+    {"이름": ["가", "나", "다"], "점수": [80, None, 90], "반": ["1", "2", None]}
+)
 print("예시 열별 빈 칸:", ex.isna().sum().to_dict())  # {'이름': 0, '점수': 1, '반': 1}
 print("예시 전체 합계:", ex.isna().sum().sum())  # 2
 
@@ -47,8 +49,11 @@ print("표 크기:", raw.shape)
 
 # [문제]
 #   ① raw 의 열별 빈 칸 개수를 찍으세요
+print(raw.isna().sum().to_dict())
 #   ② raw 전체 빈 칸 합계를 찍으세요
+print(raw.isna().sum().sum())
 #   ③ 빈 칸이 하나라도 있는 줄이 몇 줄인지 찍으세요
+print(raw.isna().any(axis=1).sum())
 #
 # [예상 결과]  (정답 코드를 직접 돌려 얻은 값)
 #   ① {'검사ID': 0, '부품명': 0, '측정값': 2, '기준값': 1, '상한치': 1, '하한치': 1, '검사결과': 1}
@@ -86,8 +91,12 @@ print("[실습 2] 숨은 빈 칸 찾기")
 
 # [문제]
 #   ① raw 의 측정값 열 dtype 을 찍으세요 (숫자 열이면 float64 여야 합니다)
+print(raw["측정값"].dtype)
 #   ② 측정값에서 '결측' 또는 '-999' 글자인 칸이 몇 칸인지 찍으세요 (-999 도 따옴표 글자로 들어 있습니다)
+print(raw["측정값"].isin(["결측", "-999"]).sum())
 #   ③ '결측' 과 -999 를 빈 칸으로 읽도록 다시 읽어 clean 으로 두고, 전체 빈 칸 합계를 찍으세요
+clean = pd.read_csv(ICT, encoding="utf-8-sig", na_values={"측정값": ["결측", "-999"]})
+print(clean.isna().sum().sum())
 #
 # [예상 결과]
 #   ① str   (pandas 2.x 에서는 object 로 나옵니다)
@@ -119,16 +128,21 @@ print("[실습 2] 숨은 빈 칸 찾기")
 #
 # [작은 예시]  (그대로 실행됩니다)
 ex3 = pd.Series([10.0, None, 30.0, 0.0])
-print("\n예시 평균(빈 칸 빼고):", ex3.mean(), "/ 개수:", ex3.count())  # 13.333333333333334 / 3
+print(
+    "\n예시 평균(빈 칸 빼고):", ex3.mean(), "/ 개수:", ex3.count()
+)  # 13.333333333333334 / 3
 print("예시 채운 뒤:", ex3.fillna(ex3.mean()).tolist())  # [10.0, 13.33..., 30.0, 0.0]
 
 print("=" * 60)
 print("[실습 3] 지우기와 채우기")
-clean = pd.read_csv(ICT, encoding="utf-8-sig", na_values={"측정값": ["결측", -999]})  # 실습 2 의 ③ 결과
+clean = pd.read_csv(
+    ICT, encoding="utf-8-sig", na_values={"측정값": ["결측", -999]}
+)  # 실습 2 의 ③ 결과
 col = clean["측정값"]  # 측정값 열
 
 # [문제]
 #   ① clean 에서 빈 칸이 있는 줄을 지운 표의 크기(shape)를 찍으세요
+
 #   ② 측정값을 평균으로 채운 뒤 측정값의 빈 칸 개수를 찍으세요 (평균을 구할 때 몇 개로 계산됐는지 count 도 같이)
 #   ③ 측정값이 0.0 인 칸이 몇 칸인지 찍으세요 (isna 로 세면 몇 개일지도 생각해 보세요)
 #
@@ -167,7 +181,9 @@ print("예시 중앙값으로 채움:", ex4.fillna(ex4.median()).tolist())  # [.
 print("=" * 60)
 print("[실습 4] 평균 vs 중앙값으로 채우기")
 ht = pd.read_csv(HT, encoding="utf-8-sig")
-s5 = ht["sensor_05"].head(30)  # 열처리 센서 sensor_05 의 앞 30줄 (눈으로 검산할 수 있는 크기)
+s5 = ht["sensor_05"].head(
+    30
+)  # 열처리 센서 sensor_05 의 앞 30줄 (눈으로 검산할 수 있는 크기)
 
 # [문제]
 #   ① s5 의 빈 칸 개수와 값이 들어 있는 칸 수(count)를 찍으세요
@@ -203,7 +219,12 @@ s5 = ht["sensor_05"].head(30)  # 열처리 센서 sensor_05 의 앞 30줄 (눈�
 # [작은 예시]  (그대로 실행됩니다)
 ex5 = pd.DataFrame({"가": [1, None, 3, 4], "나": [1, 2, 3, 4]})
 print("\n예시 빈 칸 비율:", ex5.isna().mean().to_dict())  # {'가': 0.25, '나': 0.0}
-print("예시 '가' 빈 줄 지움:", ex5.dropna(subset=["가"]).shape, "/ 빈 열 지움:", ex5.dropna(axis=1).shape)  # (3, 2) / (4, 1)
+print(
+    "예시 '가' 빈 줄 지움:",
+    ex5.dropna(subset=["가"]).shape,
+    "/ 빈 열 지움:",
+    ex5.dropna(axis=1).shape,
+)  # (3, 2) / (4, 1)
 
 print("=" * 60)
 print("[실습 5] 비율로 보고 열 · 줄 지우기")

@@ -48,14 +48,24 @@ print("예시 iloc[0:2] ->", ex.iloc[0:2, 0].tolist())  # 번호 0,1 -> 2줄
 print("예시 at / iat  ->", ex.at[1, "점수"], ex.iat[1, 1])  # 둘 다 80
 #
 # [문제] 유압 쿨러 표(cool)를 읽어 shape 를 찍고, 앞 3줄을 꺼냅니다.
+cool = pd.read_csv(COOL, encoding="utf-8-sig")  # csv 파일을 dataframe 으로 형성
+print(cool.shape)
+print(cool.head(3))
 #     ① loc 으로 이름표 0~2 줄의 cycle · status 두 열을 꺼내 a 로 두고 줄 수를 찍으세요
 #        뼈대: a = cool.loc[____, [____, ____]]
+a = cool.loc[0:2, ["cycle", "status"]]
+print(a)
 #     ② iloc 으로 같은 3줄 같은 두 열을 꺼내 b 로 두고, a 와 b 가 같은지(equals) 찍으세요
+b = cool.iloc[0:3, [0, 5]]
+print(b)
+print(a.equals(b))
 #        뼈대: b = cool.iloc[____, [____, ____]]   (열 번호는 0부터 셉니다)
 #     ③ ★cycle 은 1부터인데 이름표는 0부터라 한 칸 어긋나 있습니다.
 #        cycle 5 의 값을 at 으로 꺼내려면 이름표를 몇으로 줘야 할까요? at 으로 cycle 열 값을 찍고,
 #        이름표에 5 를 넣었을 때 나오는 cycle 도 찍으세요
 #        뼈대: cool.at[____, "cycle"]
+print(cool.at[4, "cycle"])  # 이름표 4 -> cycle 5
+print(cool.at[5, "cycle"])  # 이름표 5 -> cycle 6
 #
 # [예상 결과]
 #   (50, 6)
@@ -91,7 +101,9 @@ print("[실습 1] 이름표(loc)와 번호(iloc)로 줄 꺼내기")
 # [작은 예시]
 ex = pd.DataFrame({"반": ["A", "B", "A", "C"], "점수": [70, 80, 90, None]})
 print("\n예시 A반 줄 수        ->", len(ex[ex["반"] == "A"]))  # 2
-print("예시 A반 이면서 80 이상 ->", len(ex[(ex["반"] == "A") & (ex["점수"] >= 80)]))  # 1
+print(
+    "예시 A반 이면서 80 이상 ->", len(ex[(ex["반"] == "A") & (ex["점수"] >= 80)])
+)  # 1
 print("예시 A 또는 B 반       ->", ex["반"].isin(["A", "B"]).sum())  # 3
 print("예시 70~80 사이        ->", ex["점수"].between(70, 80).sum())  # 2
 print("예시 점수 빈 칸        ->", ex["점수"].isna().sum())  # 1
@@ -125,11 +137,16 @@ print("=" * 60)
 print("[실습 2] 조건으로 줄 고르기")
 
 # TODO ① inj 를 읽고 shape 를 찍은 뒤, 불량 줄 수와 불량이면서 2호기인 줄 수를 찍으세요
-
+inj = pd.read_csv(INJ, encoding="utf-8-sig")
+print(inj.shape)
+print((inj["불량여부"] == 1).sum())
+print(((inj["불량여부"] == 1) & (inj["사출기"] == "2호기")).sum())
 # TODO ② isin 으로 1호기 또는 3호기 줄 수, between 으로 사출압력 1.40~1.45 줄 수를 찍으세요
-
+print(inj["사출기"].isin(["1호기", "3호기"]).sum())
+print(inj["사출압력"].between(1.40, 1.45).sum())
 # TODO ③ 사출압력 빈 칸 수와, query 로 쓴 '불량이면서 2호기' 줄 수를 찍으세요
-
+print(inj["사출압력"].isna().sum())
+print(len(inj.query("불량여부 == 1 and 사출기 == '2호기'")))
 # =====================================================================
 # 실습 3 - 줄 세우기 (sort_values · nlargest)
 # =====================================================================
@@ -138,17 +155,28 @@ print("[실습 2] 조건으로 줄 고르기")
 #
 # [작은 예시]
 ex = pd.DataFrame({"반": ["B", "A", "B", "A"], "점수": [70, 80, 90, 60]})
-print("\n예시 큰 순      ->", ex.sort_values("점수", ascending=False)["점수"].tolist())  # [90,80,70,60]
+print(
+    "\n예시 큰 순      ->", ex.sort_values("점수", ascending=False)["점수"].tolist()
+)  # [90,80,70,60]
 print("예시 위 2개     ->", ex.nlargest(2, "점수")["점수"].tolist())  # [90, 80]
-print("예시 반 -> 점수 ->", ex.sort_values(["반", "점수"])["점수"].tolist())  # [60, 80, 70, 90]
+print(
+    "예시 반 -> 점수 ->", ex.sort_values(["반", "점수"])["점수"].tolist()
+)  # [60, 80, 70, 90]
 #
 # [문제] 실습 2 의 inj 를 그대로 씁니다.
 #     ① 사출압력이 큰 순으로 줄 세워 위 3줄의 사출압력만 리스트로 찍으세요
 #        뼈대: inj.sort_values("사출압력", ascending=____)["사출압력"].head(3).tolist()
+print(inj.sort_values("사출압력", ascending=False)["사출압력"].head(3).tolist())
 #     ② nlargest 로 같은 위 3줄의 사출압력을 리스트로 찍고, ①과 같은지(==) 찍으세요
 #        뼈대: inj.nlargest(____, "사출압력")
+print(inj.nlargest(3, "사출압력"))
 #     ③ 사출기 오름차순 -> 사출압력 큰 순으로 줄 세워 위 3줄의 (사출기, 사출압력) 열만 찍으세요
 #        뼈대: inj.sort_values([____, ____], ascending=[____, ____])
+print(
+    inj.sort_values(["사출기", "사출압력"], ascending=[True, False])[
+        ["사출기", "사출압력"]
+    ].head(3)
+)
 #
 # [예상 결과]
 #   ① [1.46, 1.46, 1.46]
@@ -189,16 +217,31 @@ left = pd.DataFrame({"과일": ["사과", "배", "귤"], "개수": [3, 5, 2]})
 right = pd.DataFrame({"과일": ["사과", "배"], "가격": [1000, 2000]})
 print("\n예시 inner ->", left.merge(right, on="과일").shape)  # (2, 3) 귤이 사라짐
 print("예시 left  ->", left.merge(right, on="과일", how="left").shape)  # (3, 3)
-print("예시 left 빈 칸 ->", left.merge(right, on="과일", how="left")["가격"].isna().sum())  # 1
+print(
+    "예시 left 빈 칸 ->", left.merge(right, on="과일", how="left")["가격"].isna().sum()
+)  # 1
 #
 # [문제] 유압 로그(hyd, 120줄)와 상태 기준표(std, 4줄)를 읽어 shape 를 찍으세요. 두 표 모두 '냉각기상태' 열이 있습니다.
+hyd = pd.read_csv(HYD, encoding="utf-8-sig")
+std = pd.read_csv(STD, encoding="utf-8-sig")
+print(hyd.shape, std.shape)
 #     ① 두 표를 냉각기상태 기준으로 그냥 merge 해서 줄 수 · 열 수(shape)를 찍으세요
 #        뼈대: hyd.merge(std, on=____)
+merge = hyd.merge(std, on="냉각기상태")
+print(merge.shape)
 #     ② 기준표에서 위험도가 2 이상인 줄만 남겨 std_part 로 두고, 어떤 상태가 남았는지 리스트로 찍으세요.
+std_part = std[std["위험도"] >= 2]
+print(std_part["냉각기상태"])
 #        그리고 hyd 와 std_part 를 기본(inner)으로 붙인 shape 와 how="left" 로 붙인 shape 를 찍으세요
+print(hyd.merge(std_part, on="냉각기상태", how="left").shape)
+print(hyd.merge(std_part, on="냉각기상태", how="inner").shape)
 #     ③ ②의 left 결과에서 위험도 열의 빈 칸 수를 찍고, hyd 의 '정상' 줄 수와 같은지 찍으세요
-#
-# [예상 결과]
+print(hyd.merge(std_part, on="냉각기상태", how="left")["위험도"].isna().sum())
+print((hyd["냉각기상태"] == "정상").sum())
+print(
+    (hyd["냉각기상태"] == "정상").sum()
+    == hyd.merge(std_part, on="냉각기상태", how="left")["위험도"].isna().sum()
+)
 #   (120, 8) (4, 5)
 #   ① (120, 12)
 #   ② 남은 상태 ['저하', '고장'] / inner (80, 12) / left (120, 12)
@@ -233,18 +276,24 @@ print("[실습 4] 두 표 붙이기")
 #
 # [작은 예시]
 ex = pd.DataFrame({"이름": ["가", "나", "다", "라"], "점수": [70, 80, 90, 60]})
-print("\n예시 80 이상 이름 ->", ex.loc[ex["점수"] >= 80, "이름"].tolist())  # ['나', '다']
+print(
+    "\n예시 80 이상 이름 ->", ex.loc[ex["점수"] >= 80, "이름"].tolist()
+)  # ['나', '다']
 print("예시 80 이상 점수 평균 ->", ex.loc[ex["점수"] >= 80, "점수"].mean())  # 85.0
 print("예시 마지막 줄 이름 ->", ex.iat[-1, 0])  # 라
 #
 # [문제] 실습 1 의 cool(유압 쿨러 50줄)을 그대로 씁니다. (status 1 = 이상)
 #     ① status 가 1 인 줄의 cycle 을 loc 으로 꺼내 리스트로 찍으세요
+print(cool.loc[cool["status"] == 1, "cycle"].tolist())
 #        뼈대: cool.loc[cool[____] == ____, ____].tolist()
 #     ② oil_temperature 가 40 이상인 줄 수와, 그 줄들의 vibration 평균을 소수 셋째 자리까지 찍으세요.
 #        비교를 위해 전체 줄의 vibration 평균도 같은 자리로 찍으세요
+print(round(cool.loc[cool["oil_temperature"] >= 40, "vibration"].mean(), 3))
 #        뼈대: cool.loc[cool["oil_temperature"] >= ____, ____].mean()
 #     ③ iat 로 맨 마지막 줄의 cycle 을 찍고, 그 값이 전체 줄 수(len)와 같은지 찍으세요
 #        뼈대: cool.iat[____, ____]   (cycle 은 첫 열입니다)
+print(cool.iat[-1, 0])  # 마지막 줄의 cycle
+print(cool.iat[-1, 0] == len(cool))  # 줄 수와 같은가
 #
 # [예상 결과]
 #   ① [47, 48, 49, 50]

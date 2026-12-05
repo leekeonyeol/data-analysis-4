@@ -50,18 +50,28 @@ print("파일 확인:", "ai", ai.shape, "/ die", die.shape, "/ heat", heat.shape
 ex = pd.Series([3, 8, 8, 12, 0, 15])
 print("\n예시 값마다 세기 ->", ex.value_counts().to_dict())  # 8 이 2개
 cut_ex = pd.cut(ex, bins=[0, 10, 20])
-print("예시 구간별 줄 수 ->", cut_ex.value_counts().sort_index().tolist())  # [3, 2]  (0 은 어느 구간에도 못 들어감)
+print(
+    "예시 구간별 줄 수 ->", cut_ex.value_counts().sort_index().tolist()
+)  # [3, 2]  (0 은 어느 구간에도 못 들어감)
 print("예시 구간에 못 든 줄 ->", cut_ex.isna().sum())  # 1
 #
 # [문제] 공작기계 표(ai, 800줄)입니다.
 #     ① 제품타입의 줄 수를 찍고, 비율(%)을 소수 첫째 자리로 찍으세요
+print(ai["제품타입"].value_counts())
+print(ai["제품타입"].value_counts(normalize=True) * 100)
 #        뼈대: ai["제품타입"].value_counts(normalize=____) * 100
 #     ② 공구마모_min 을 bins=[0, 50, 100, 150, 200, 250] 로 잘라 w1 으로 두고, 구간 순서대로 줄 수를 리스트로 찍으세요.
 #        그리고 줄 수의 합과, 구간에 못 든(빈 칸이 된) 줄 수도 찍으세요
+w1 = pd.cut(ai["공구마모_min"], bins=[0, 50, 100, 150, 200, 250])
+print(w1.value_counts().tolist())
+print(sum(w1.value_counts().tolist()), w1.isna().sum())
 #        뼈대: w1 = pd.cut(ai["공구마모_min"], bins=[____])
 #     ③ ★합이 800 이 아닐 것입니다. 공구마모_min 의 최솟값을 찍고, bins 의 첫 숫자만 -1 로 바꿔 w2 로 다시 잘라
 #        ②와 같은 것(줄 수 리스트 · 합 · 빠진 줄 수)을 찍으세요
-#
+print(ai["공구마모_min"].min())
+w2 = pd.cut(ai["공구마모_min"], bins=[-1, 50, 100, 150, 200, 250])
+print(w2.value_counts().tolist())
+print(sum(w2.value_counts().tolist()), w2.isna().sum())
 # [예상 결과]
 #   ① 줄 수 L 410 · M 229 · H 161 / 비율 L 51.2 · M 28.6 · H 20.1 (%)
 #   ② [138, 158, 176, 156, 168] / 합 796 / 빠진 줄 4
@@ -98,15 +108,23 @@ print("[실습 1] 세고, 구간으로 나누기")
 # [작은 예시]
 ex = pd.DataFrame({"반": ["A", "A", "B", "B", "B"], "합격": [1, 0, 1, 1, 0]})
 print("\n예시 반별 줄 수  ->", ex.groupby("반").size().to_dict())  # A 2 · B 3
-print("예시 반별 합격 비율(%) ->", (ex.groupby("반")["합격"].mean() * 100).round(1).to_dict())  # A 50.0 · B 66.7
-print("예시 crosstab 의 B행 ->", pd.crosstab(ex["반"], ex["합격"]).loc["B"].tolist())  # [1, 2]
+print(
+    "예시 반별 합격 비율(%) ->",
+    (ex.groupby("반")["합격"].mean() * 100).round(1).to_dict(),
+)  # A 50.0 · B 66.7
+print(
+    "예시 crosstab 의 B행 ->", pd.crosstab(ex["반"], ex["합격"]).loc["B"].tolist()
+)  # [1, 2]
 #
 # [문제] 실습 1 의 ai 를 그대로 씁니다. (고장여부 1 = 고장)
 #     ① 제품타입별 줄 수를 groupby 로 찍으세요
+print(ai.groupby("제품타입").size())
 #        뼈대: ai.groupby(____).size()
 #     ② 제품타입별 고장 비율(%)을 소수 첫째 자리로 찍으세요
+print(round(ai.groupby("제품타입")["고장여부"].mean() * 100, 1))
 #        뼈대: ai.groupby(____)[____].mean() * 100
 #     ③ 제품타입(세로) x 고장여부(가로) 교차표를 합계까지 붙여 찍으세요
+print(pd.crosstab(ai["제품타입"], ai["고장여부"], margins=True, margins_name="합계"))
 #        뼈대: pd.crosstab(ai[____], ai[____], margins=True, margins_name="합계")
 #
 # [예상 결과]
@@ -148,13 +166,19 @@ print("[실습 2] 그룹별 계산")
 ex = pd.DataFrame({"반": ["A", "A", "B"], "점수": [80, None, 90]})
 print("\n예시 size  ->", ex.groupby("반").size().to_dict())  # A 2 · B 1
 print("예시 count ->", ex.groupby("반")["점수"].count().to_dict())  # A 1 · B 1
-print("예시 mean  ->", ex.groupby("반")["점수"].mean().to_dict())  # A 80.0 (1칸으로 계산) · B 90.0
+print(
+    "예시 mean  ->", ex.groupby("반")["점수"].mean().to_dict()
+)  # A 80.0 (1칸으로 계산) · B 90.0
 #
 # [문제] 다이캐스팅 표(die, 200줄)를 설비ID 로 묶습니다. 주조압력에 빈 칸이 있어요.
 #     ① 설비ID별 줄 수(size)를 딕셔너리로 찍으세요
+print(die.groupby("설비ID").size().to_dict())
 #        뼈대: die.groupby(____).size()
 #     ② 설비ID별 주조압력의 칸 수(count)를 딕셔너리로 찍으세요
+print(die.groupby("설비ID")["주조압력"].count().to_dict())
 #     ③ ①에서 ②를 뺀 '빠진 칸 수' 를 설비ID별로 찍고, 전체 합도 찍으세요
+print((die.groupby("설비ID").size() - die.groupby("설비ID")["주조압력"].count()))
+print((die.groupby("설비ID").size() - die.groupby("설비ID")["주조압력"].count()).sum())
 #        뼈대: die.groupby("설비ID").size() - ____
 #
 # [예상 결과]
@@ -187,17 +211,24 @@ print("[실습 3] 줄 수와 값이 든 칸 수")
 #   0 근처면 직선 관계가 거의 없습니다. 표 전체에 corr 를 쓸 땐 글자 열을 빼려고 numeric_only=True 를 줍니다.
 #
 # [작은 예시]
-ex = pd.DataFrame({"공부시간": [1, 2, 3, 4], "점수": [50, 60, 70, 80], "게임시간": [4, 3, 2, 1]})
+ex = pd.DataFrame(
+    {"공부시간": [1, 2, 3, 4], "점수": [50, 60, 70, 80], "게임시간": [4, 3, 2, 1]}
+)
 print("\n예시 공부-점수 ->", ex["공부시간"].corr(ex["점수"]))  # 1.0
 print("예시 공부-게임 ->", ex["공부시간"].corr(ex["게임시간"]))  # -1.0
 print("예시 표 전체 크기 ->", ex.corr().shape)  # (3, 3)
 #
 # [문제] 열처리 표(heat, 297줄)입니다.
 #     ① 소입로온도와 CP값의 상관계수를 소수 넷째 자리까지 찍으세요
+print(round(heat["소입로온도"].corr(heat["CP값"]), 4))
 #        뼈대: heat[____].corr(heat[____])
 #     ② heat 전체의 상관표를 numeric_only=True 로 만들어 hc 로 두고, heat 의 shape 와 hc 의 shape 를 찍으세요.
 #        표에서 상관표에 안 들어간 열 이름도 찍으세요
+hc = heat.corr(numeric_only=True)
+print(hc.shape, heat.shape)
+print([c for c in heat.columns.tolist() if c not in hc.columns.tolist()])
 #     ③ 라인별 CP값 평균을 소수 넷째 자리까지 찍으세요 (groupby)
+print(heat.groupby("라인")["CP값"].mean().round(4))
 #        뼈대: heat.groupby(____)[____].mean()
 #
 # [예상 결과]
@@ -234,16 +265,29 @@ print("[실습 4] 같이 움직이나?")
 #
 # [작은 예시]
 ex = pd.DataFrame({"반": ["A", "A", "B", "B", "B"], "합격": ["O", "X", "O", "O", "X"]})
-print("\n예시 건수표 A행 ->", pd.crosstab(ex["반"], ex["합격"]).loc["A"].tolist())  # [1, 1]
-print("예시 행 비율(%) B행 ->", (pd.crosstab(ex["반"], ex["합격"], normalize="index") * 100).round(1).loc["B"].tolist())  # [66.7, 33.3]
+print(
+    "\n예시 건수표 A행 ->", pd.crosstab(ex["반"], ex["합격"]).loc["A"].tolist()
+)  # [1, 1]
+print(
+    "예시 행 비율(%) B행 ->",
+    (pd.crosstab(ex["반"], ex["합격"], normalize="index") * 100)
+    .round(1)
+    .loc["B"]
+    .tolist(),
+)  # [66.7, 33.3]
 print("예시 값마다 세기 ->", ex["합격"].value_counts().to_dict())  # O 3 · X 2
 #
 # [문제] 실습 4 의 heat(열처리 297줄)를 그대로 씁니다. 판정은 글자('정상' · '이상')입니다.
 #     ① 판정의 줄 수를 딕셔너리로 찍으세요
+print(heat["판정"].value_counts().to_dict())
 #        뼈대: heat[____].value_counts()
 #     ② 라인(세로) x 판정(가로) 건수표를 합계까지 붙여 찍으세요
+print(
+    pd.crosstab(heat["라인"], heat["판정"], margins=True, margins_name="합계")
+)  # margin은 합계를 나타낸다.
 #        뼈대: pd.crosstab(heat[____], heat[____], margins=True, margins_name="합계")
 #     ③ 같은 표를 행 기준 비율(%)로, 소수 첫째 자리까지 찍으세요
+print(round(pd.crosstab(heat["라인"], heat["판정"], normalize="index") * 100, 1))
 #        뼈대: pd.crosstab(heat["라인"], heat["판정"], normalize=____) * 100
 #
 # [예상 결과]

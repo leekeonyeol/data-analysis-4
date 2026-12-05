@@ -25,9 +25,13 @@ def dp(name):
     return os.path.join("data", name)
 
 
-LOG = dp("15_사출성형_로그_28_261113_2.csv")  # 16줄 7열. 실습 1·2 에서 읽습니다 (맨 앞에 BOM 이 있어요)
+LOG = dp(
+    "15_사출성형_로그_28_261113_2.csv"
+)  # 16줄 7열. 실습 1·2 에서 읽습니다 (맨 앞에 BOM 이 있어요)
 DIE = dp("16_diecasting_30_261117_1.csv")  # 202줄 7열. 실습 3·4 에서 읽습니다
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "outputs", "04단원_입문")  # 실습 4 저장 폴더
+OUT = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), "outputs", "04단원_입문"
+)  # 실습 4 저장 폴더
 
 # 열 이름은 파일에 적힌 이름 그대로 부릅니다 (열 번호는 안 씁니다).
 #   LOG: 측정시각 · 사출기(글자) · 배럴온도 · 사출압력 · 스크루속도 · 누적샷 · 불량여부(0/1)
@@ -35,7 +39,7 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "outputs", "04단
 # 변수 이름: log(LOG 표) log2(가짜 숫자를 빈 칸으로 본 표) die(DIE 표)
 # 단위는 파일에 안 적혀 있어서 단위는 말하지 않습니다.
 
-print("파일 확인:", os.path.exists(LOG), os.path.exists(DIE))
+# print("파일 확인:", os.path.exists(LOG), os.path.exists(DIE))
 
 # =====================================================================
 # 실습 1 - 표 열고 뼈대 보기 (read_csv · shape · columns · dtypes · head)
@@ -44,16 +48,21 @@ print("파일 확인:", os.path.exists(LOG), os.path.exists(DIE))
 #   dtypes(열마다 종류), head(앞 몇 줄)로 뼈대를 확인합니다. 한글 CSV 는 encoding="utf-8-sig" 를 주면
 #   맨 앞의 보이지 않는 표시(BOM)가 열 이름에 안 붙습니다.
 # [작은 예시] (파일 대신 작은 표를 직접 만든 시연입니다)
-_demo = pd.DataFrame({"이름": ["가", "나", "다"], "점수": [80, 90.5, 70]})
-print("예시 shape:", _demo.shape)  # (3, 2)
-print("예시 열:", _demo.columns.tolist())
-print(_demo.dtypes)
-print(_demo.head(2))
+# _demo = pd.DataFrame({"이름": ["가", "나", "다"], "점수": [80, 90.5, 70]})
+# print("예시 shape:", _demo.shape)  # (3, 2)
+# print("예시 열:", _demo.columns.tolist())
+# print(_demo.dtypes)
+# print(_demo.head(2))
 #
 # [문제]
 #   ① LOG 를 utf-8-sig 로 읽어 log 로 두고 shape 를 찍으세요
+log = pd.read_csv(LOG, encoding="utf-8-sig")
+print(log.shape)
 #   ② log 의 열 이름을 리스트로 찍고, 이어서 dtypes 를 찍으세요
+print(log.columns.tolist())
+print(log.dtypes)
 #   ③ log 의 앞 3줄을 찍으세요
+print(log.head(3))
 #
 # [예상 결과]
 #   ① (16, 7)
@@ -79,7 +88,7 @@ print("=" * 60)
 print("[실습 1] 표 열고 뼈대 보기")
 
 # TODO ① 읽기
-log = None  # pd.read_csv(LOG, encoding="____")
+# log = None  # pd.read_csv(LOG, encoding="____")
 # print(log.shape)
 
 # TODO ② 열 이름과 dtypes
@@ -96,17 +105,29 @@ log = None  # pd.read_csv(LOG, encoding="____")
 #   df["열"].describe() 는 개수·평균·최솟값·최댓값 같은 요약입니다. 그런데 센서가 못 읽을 때 빈 칸 대신
 #   999 나 -999 를 적어 두는 경우가 있어요. 이건 빈 칸이 아니라 '가짜 숫자'라서 na_values 로 따로 알려 줘야 합니다.
 # [작은 예시]
-_s = pd.DataFrame({"a": [1.0, None, 3.0], "b": [10, 999, 30]})
-print("예시 열별 빈 칸:", _s.isna().sum().to_dict())  # a 1, b 0
-_s2 = pd.DataFrame({"b": [10, 999, 30]}).replace(999, float("nan"))  # 시연용. 아래 문제는 read_csv 로 합니다
-print("예시 999 를 빈 칸으로 본 뒤 b 의 빈 칸:", _s2["b"].isna().sum())  # 1
+# _s = pd.DataFrame({"a": [1.0, None, 3.0], "b": [10, 999, 30]})
+# print("예시 열별 빈 칸:", _s.isna().sum().to_dict())  # a 1, b 0
+# _s2 = pd.DataFrame({"b": [10, 999, 30]}).replace(
+#     999, float("nan")
+# )  # 시연용. 아래 문제는 read_csv 로 합니다
+# print("예시 999 를 빈 칸으로 본 뒤 b 의 빈 칸:", _s2["b"].isna().sum())  # 1
 #
 # [문제]
 #   ① log 의 열별 빈 칸 개수를 찍고, 표 전체 빈 칸 수도 찍으세요
+print(log.isna().sum())
+print(log.isna().sum().sum())
 #   ② ★함정(이 단원 첫 번째): log["배럴온도"].describe() 를 찍고 max 와 평균을 보세요.
 #      그리고 log["스크루속도"] 의 최솟값(min)도 찍으세요
+print(log["배럴온도"].describe())
+print(log["스크루속도"].min())
 #   ③ 999 와 -999 를 빈 칸으로 보라고(na_values) 다시 읽어 log2 로 두고, 표 전체 빈 칸 수와
 #      배럴온도·스크루속도의 평균(소수 둘째 자리)을 찍으세요
+
+log2 = pd.read_csv(LOG, encoding="utf-8-sig", na_values=[999, -999])
+print(log2.isna().sum().sum())
+print(round(log2["배럴온도"].mean(), 2))
+print(round(log2["스크루속도"].mean(), 2))
+
 #
 # [예상 결과]
 #   ① 측정시각 0 · 사출기 1 · 배럴온도 2 · 사출압력 1 · 스크루속도 1 · 누적샷 0 · 불량여부 0 / 전체 5
@@ -150,13 +171,21 @@ log2 = None  # pd.read_csv(LOG, encoding="utf-8-sig", na_values=[____, ____])
 # [작은 예시]
 _c = pd.Series(["A", "B", "A", "A", "B"])
 print("예시 세기:", _c.value_counts().to_dict())  # A 3, B 2
-print("예시 count/mean/50%:", pd.Series([1, 2, 3, 100]).describe()[["count", "mean", "50%"]].to_dict())
+print(
+    "예시 count/mean/50%:",
+    pd.Series([1, 2, 3, 100]).describe()[["count", "mean", "50%"]].to_dict(),
+)
 #
 # [문제] (다이캐스팅 표 202줄)
 #   ① DIE 를 utf-8-sig 로 읽어 die 로 두고 shape 를 찍으세요
+die = pd.read_csv(DIE, encoding="utf-8-sig")
+print(die.shape)
 #   ② die["상태"] (0/1 열)의 종류별 개수를 찍으세요
+print(die["상태"].value_counts())
 #   ③ die["주조압력"] 의 개수(count) · 평균 · 가운데 값(50%)을 소수 첫째 자리로 찍으세요
-#
+d = die["주조압력"].describe()
+print(d["count"], d["mean"], d["50%"])
+
 # [예상 결과]
 #   ① (202, 7)
 #   ② 상태 0 이 182개, 1 이 20개 (합 202)
@@ -176,7 +205,7 @@ print("=" * 60)
 print("[실습 3] 세기와 요약")
 
 # TODO ① 읽기
-die = None  # pd.read_csv(DIE, encoding="utf-8-sig")
+# die = None  # pd.read_csv(DIE, encoding="utf-8-sig")
 # print(die.shape)
 
 # TODO ② 상태 종류별 개수
@@ -199,8 +228,15 @@ print("예시 기본값:\n" + _t.to_csv())  # 맨 앞에 줄 번호 열이 생�
 #
 # [문제] (die 의 앞 5줄을 저장합니다. 실습 3 의 die 가 필요해요)
 #   ① 저장 폴더 OUT 을 만드세요 (이미 있어도 오류 없이)
+os.makedirs("실습/OUT", exist_ok=True)  # 폴더 만들기
 #   ② ★함정(이 단원 두 번째): die.head(5) 를 index=False, encoding="utf-8-sig" 로 OUT 안의 "die5.csv" 에 저장하세요
+path = os.path.join("실습/OUT", "die5.csv")  # 파일 만들기
+data = die.head(5).to_csv(path, index=False, encoding="utf-8-sig")  # 집어 넣기
+
+
 #   ③ 저장한 파일을 다시 읽어 shape 와 열 이름을 찍으세요
+r = pd.read_csv(path, encoding="utf-8-sig")
+print(r)
 #
 # [예상 결과]
 #   ③ (5, 7) / ['샷', '실린더압력', '주조압력', '사이클타임', '비스킷두께', '형체력', '상태']
@@ -242,8 +278,13 @@ print("예시 A 반 평균:", _g[_g["반"] == "A"]["점수"].mean())  # 75.0
 #
 # [문제] (실습 3 의 die 가 필요해요)
 #   ① die 에서 상태가 1 인 줄만 거른 표를 bad 로 두고 shape 를 찍으세요
+bad = die[die["상태"] == 1]
+print(bad.shape)
 #   ② bad 의 사이클타임 평균을 소수 둘째 자리로 찍으세요
+print(round(bad["사이클타임"].describe()["mean"], 2))
 #   ③ 상태가 0 인 줄만 거른 표를 good 으로 두고 사이클타임 평균을 소수 둘째 자리로 찍으세요
+good = die[die["상태"] == 0]
+print(round(good["사이클타임"].describe()["mean"], 2))
 #
 # [예상 결과]
 #   ① (20, 7)

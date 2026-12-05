@@ -445,19 +445,19 @@ order = ["아메리카노", "쿠키", "핫초코", "라떼", "아메리카노"]
 
 
 # TODO: 여기에 코드를 쓰세요
-# def receipt(order, menu, sale):
-#     total = 0
-#     for i in order:
-#         try:
-#             price = menu[i] - sale.get(i, 0)
-#         except KeyError:
-#             return f"{i} 메뉴에 없음"
-#         print(f"{i} : {price}원")
-#         total += price
-#     return total
+def receipt(order, menu, sale):
+    total = 0
+    for i in order:
+        try:
+            price = menu[i] - sale.get(i, 0)
+        except KeyError:
+            print(f"{i} 메뉴에 없음")
+        print(f"{i} : {price}원")
+        total += price
+    return total
 
 
-# print(receipt(order, menu, sale))
+print(receipt(order, menu, sale))
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    아메리카노 4,500원 (할인 0원)
@@ -541,7 +541,7 @@ password = "9876"
 #             print("빈 줄을 세지않습니다.")  # 빈 것을 먼저 검사
 #         elif a == password:
 #             print("로그인 성공")
-#             return True # return이 break처럼 기능
+#             return True  # return이 break처럼 기능
 #         else:
 #             bad += 1
 #             if bad == 3:
@@ -598,9 +598,7 @@ menu = {"아메리카노": 4500, "라떼": 5000, "쿠키": 3200}
 
 # TODO: 여기에 코드를 쓰세요
 # def take_order(menu):
-#     ame = 0
-#     lat = 0
-#     coo = 0
+#     ame, lat, coo = 0, 0, 0
 #     while True:
 #         a = input("메뉴:")
 #         if a == "아메리카노":
@@ -1019,7 +1017,7 @@ today = [" 이서연", "박지훈 ", "최유진", "이서연", "한도윤", "최
 #     new_name = []
 #     for row in names:
 #         if row.strip() in new_name:
-#             pass
+#             continue
 #         else:
 #             new_name.append(row.strip())
 #     return new_name
