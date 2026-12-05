@@ -69,7 +69,7 @@ loads = ["저부하", "고부하"]  # 막대 순서를 이 순서로 고정하�
 # 문제 1-1. df 의 크기(줄 수, 열 수)를 찍으세요.  (쓰는 줄: 1줄)
 #   [나와야 할 것] (120, 8)
 #
-# print(____)                 # ← 여기만 쓰세요
+print(df.shape)  # ← 여기만 쓰세요
 #
 #   [정답 보기] print(df.shape)
 
@@ -78,7 +78,7 @@ loads = ["저부하", "고부하"]  # 막대 순서를 이 순서로 고정하�
 #   [힌트] df.isna().sum() 은 '열마다' 빈 칸 수 → 뒤에 .sum() 을 한 번 더 붙이면 전체 합
 #   [나와야 할 것] 0
 #
-# print(____)                 # ← 여기만 쓰세요
+print(df.isna().sum().sum())  # ← 여기만 쓰세요
 #
 #   [정답 보기] print(int(df.isna().sum().sum()))
 
@@ -110,8 +110,9 @@ plt.close("all")
 #   [힌트] 예제 첫 줄에서 숫자 목록 자리에 temp, bins=5
 #   [나와야 할 것] [41, 8, 32, 5, 34]
 #
-# counts, edges = ____        # ← 여기만 쓰세요
-# print(counts.tolist())
+counts, edges = np.histogram(temp, bins=5)  # ← 여기만 쓰세요 # 개수와 경계값
+print(counts.tolist())
+print(edges)
 #
 #   [정답 보기] counts, edges = np.histogram(temp, bins=5)
 
@@ -120,10 +121,10 @@ plt.close("all")
 #   [그림 확인] 22_온도분포.png 막대가 높-낮-높-낮-높 (2-1 숫자와 같으면 성공)
 #              온도가 낮은 덩어리와 높은 덩어리로 나뉘어 있어요. 평균 하나로는 이 모양을 몰라요.
 #
-# fig, ax = plt.subplots(figsize=(6, 4))
-# ____                        # ← 여기만 쓰세요
-# fig.savefig(os.path.join(OUT, "22_온도분포.png"))
-# plt.close("all")
+fig, ax = plt.subplots(figsize=(6, 4))
+ax.hist(temp, bins=5, edgecolor="white")  # ← 여기만 쓰세요
+fig.savefig(os.path.join(OUT, "22_온도분포.png"))
+plt.close("all")
 #
 #   [정답 보기] ax.hist(temp, bins=5, edgecolor="white")
 
@@ -131,11 +132,11 @@ plt.close("all")
 # 문제 2-3. 같은 그림에 제목 '온도 분포' 를 다세요. (plt.title 이 아니라 ax 에게!)  (쓰는 줄: 1줄)
 #   [그림 확인] 23_제목.png 맨 위에 제목이 보이면 성공
 #
-# fig, ax = plt.subplots(figsize=(6, 4))
-# ax.hist(temp, bins=5, edgecolor="white")
-# ____                        # ← 여기만 쓰세요
-# fig.savefig(os.path.join(OUT, "23_제목.png"))
-# plt.close("all")
+fig, ax = plt.subplots(figsize=(6, 4))
+ax.hist(temp, bins=5, edgecolor="white")
+ax.set_title("온도 분포")  # ← 여기만 쓰세요
+fig.savefig(os.path.join(OUT, "23_제목.png"))
+plt.close("all")
 #
 #   [정답 보기] ax.set_title("온도 분포")
 
@@ -153,8 +154,8 @@ plt.close("all")
 #   [힌트] df.groupby("운전부하")["압력"] 뒤에 .mean()  .reindex(loads)  .round(3) 이어 붙이기
 #   [나와야 할 것] {'저부하': 157.88, '고부하': 164.124}
 #
-# m = ____                    # ← 여기만 쓰세요
-# print(m.to_dict())
+m = df.groupby("운전부하")["압력"].mean().reindex(loads).round(3)  # ← 여기만 쓰세요
+print(m.to_dict())
 #
 #   [정답 보기] m = df.groupby("운전부하")["압력"].mean().reindex(loads).round(3)
 
@@ -163,8 +164,8 @@ plt.close("all")
 #   [힌트] 3-1 에서 .mean() 만 .std() 로 바꾸기
 #   [나와야 할 것] {'저부하': 0.937, '고부하': 6.16}   ← 고부하가 6배 넘게 흩어져 있어요!
 #
-# s = ____                    # ← 여기만 쓰세요
-# print(s.to_dict())
+s = df.groupby("운전부하")["압력"].std().reindex(loads).round(3)  # ← 여기만 쓰세요
+print(s.to_dict())
 #
 #   [정답 보기] s = df.groupby("운전부하")["압력"].std().reindex(loads).round(3)
 
@@ -174,11 +175,11 @@ plt.close("all")
 #   [그림 확인] 33_평균막대.png 막대 높이는 비슷해 보이지만, 고부하 수염이 훨씬 길어요.
 #              수염이 없었다면 이 흩어짐은 안 보였을 거예요. → 이게 '평균 막대의 함정'
 #
-# fig, ax = plt.subplots(figsize=(5, 4))
-# ____                        # ← 여기만 쓰세요
-# ax.set_title("부하별 평균 압력")
-# fig.savefig(os.path.join(OUT, "33_평균막대.png"))
-# plt.close("all")
+fig, ax = plt.subplots(figsize=(5, 4))
+ax.bar(loads, m.tolist(), yerr=s.tolist(), capsize=8)  # ← 여기만 쓰세요
+ax.set_title("부하별 평균 압력")
+fig.savefig(os.path.join(OUT, "33_평균막대.png"))
+plt.close("all")
 #
 #   [정답 보기] ax.bar(loads, m.tolist(), yerr=s.tolist(), capsize=8)
 
@@ -203,9 +204,9 @@ plt.close("all")
 #   [힌트] low 줄에서 "저부하" 만 "고부하" 로
 #   [나와야 할 것] 60 60
 #
-# low = df[df["운전부하"] == "저부하"]["압력"]
-# high = ____                 # ← 여기만 쓰세요
-# print(len(low), len(high))
+low = df[df["운전부하"] == "저부하"]["압력"]
+high = df[df["운전부하"] == "고부하"]["압력"]  # ← 여기만 쓰세요
+print(len(low), len(high))
 #
 #   [정답 보기] high = df[df["운전부하"] == "고부하"]["압력"]
 
@@ -214,7 +215,7 @@ plt.close("all")
 #   [힌트] 중앙값은 .median(),  반올림은 round(값, 2)
 #   [나와야 할 것] 158.19 161.02
 #
-# print(____)                 # ← 여기만 쓰세요
+print(round(low.median(), 2), round(high.median(), 2))  # ← 여기만 쓰세요
 #
 #   [정답 보기] print(round(low.median(), 2), round(high.median(), 2))
 
@@ -224,11 +225,11 @@ plt.close("all")
 #   [그림 확인] 43_박스플롯.png 저부하 상자는 납작, 고부하는 길고 위로 멀리(180 근처) 뻗어요.
 #              상자 가운데 선이 4-2 의 중앙값(158, 161) 근처면 성공. 3-3 그림과 나란히 비교해 보세요.
 #
-# fig, ax = plt.subplots(figsize=(5, 4))
-# ____                        # ← 여기만 쓰세요
-# ax.set_title("부하별 압력 분포")
-# fig.savefig(os.path.join(OUT, "43_박스플롯.png"))
-# plt.close("all")
+fig, ax = plt.subplots(figsize=(5, 4))
+ax.boxplot([low, high], tick_labels=loads)  # ← 여기만 쓰세요
+ax.set_title("부하별 압력 분포")
+fig.savefig(os.path.join(OUT, "43_박스플롯.png"))
+plt.close("all")
 #
 #   [정답 보기] ax.boxplot([low, high], tick_labels=loads)
 
@@ -243,7 +244,9 @@ plt.close("all")
 #   fig.suptitle("전체 제목") 은 도화지 맨 위 제목, fig.tight_layout() 은 칸끼리 겹치지 않게 정리.
 
 # [예제] 00_예시_두칸.png
-print("예시: 상관", round(pd.Series([1, 2, 3, 4]).corr(pd.Series([2, 4, 6, 8])), 3))  # 1.0
+print(
+    "예시: 상관", round(pd.Series([1, 2, 3, 4]).corr(pd.Series([2, 4, 6, 8])), 3)
+)  # 1.0
 _fig, _axes = plt.subplots(1, 2, figsize=(6, 3))
 _axes[0].scatter([1, 2, 3], [1, 2, 3])  # 왼쪽 칸
 _axes[1].scatter([1, 2, 3], [3, 2, 1])  # 오른쪽 칸
@@ -256,7 +259,7 @@ plt.close("all")
 # 문제 5-1. 온도와 압력의 상관을 소수 셋째 자리로 찍으세요.  (쓰는 줄: 1줄)
 #   [나와야 할 것] 0.284   (약한 관계)
 #
-# print(____)                 # ← 여기만 쓰세요
+print(round(temp.corr(pres), 3))  # ← 여기만 쓰세요
 #
 #   [정답 보기] print(round(temp.corr(pres), 3))
 
@@ -264,7 +267,7 @@ plt.close("all")
 # 문제 5-2. 온도와 냉각효율의 상관을 소수 셋째 자리로 찍으세요.  (쓰는 줄: 1줄)
 #   [나와야 할 것] -0.951   (아주 강한 반대 관계)
 #
-# print(____)                 # ← 여기만 쓰세요
+print(round(temp.corr(df["냉각효율"]), 3))  # ← 여기만 쓰세요
 #
 #   [정답 보기] print(round(temp.corr(df["냉각효율"]), 3))
 
