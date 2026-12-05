@@ -69,11 +69,19 @@ AI = pd.read_csv(dp("19_ai4i_샘플.csv"), encoding="utf-8-sig")  # 공작기계
 plt.plot([1, 2, 3], [5, 7, 6])
 plt.title("예시 제목")
 _ax = plt.gca()  # 지금 그리는 틀
-print("예시:", _ax.get_title(), "/ 선 개수", len(_ax.get_lines()), "/ y값", _ax.get_lines()[0].get_ydata().tolist())
+print(
+    "예시:",
+    _ax.get_title(),
+    "/ 선 개수",
+    len(_ax.get_lines()),
+    "/ y값",
+    _ax.get_lines()[0].get_ydata().tolist(),
+)
 plt.close("all")  # 다음 그림과 안 섞이게 치웁니다
 #
 # [문제]
 #   ① HT 에서 라인이 '주간' 인 줄만 day, '야간' 인 줄만 night 로 고르고 각각 줄 수를 찍으세요.
+
 #   ② day 의 소입로온도 앞 10개를 리스트 y 로, 측정 순서 1~10 을 리스트 x 로 만들고 y 를 찍으세요.
 #   ③ plt.figure(figsize=(6, 3)) 후 x, y 로 마커(o) 선을 그리고 제목 '주간 소입로온도',
 #      가로 '측정 순서(회)', 세로 '소입로온도(℃)'. ax = plt.gca() 로 제목·가로·세로 이름·선 개수·첫 선의
@@ -128,9 +136,15 @@ plt.close("all")  # 다음 그림과 안 섞이게 치웁니다
 plt.plot([1, 2, 3], [4, 5, 4], label="가")
 plt.plot([1, 2, 3], [2, 1, 2], label="나")
 _ax = plt.gca()
-print("예시: 선", len(_ax.get_lines()), "개 / legend 전 None?", _ax.get_legend() is None)
+print(
+    "예시: 선", len(_ax.get_lines()), "개 / legend 전 None?", _ax.get_legend() is None
+)
 plt.legend()
-print("예시: legend 후 None?", _ax.get_legend() is None, [t.get_text() for t in _ax.get_legend().get_texts()])
+print(
+    "예시: legend 후 None?",
+    _ax.get_legend() is None,
+    [t.get_text() for t in _ax.get_legend().get_texts()],
+)
 plt.close("all")
 #
 # [문제]  (실습 1 의 x, y, night 를 그대로 씁니다. 실습 1 을 안 풀었으면 거기부터요.)
@@ -181,9 +195,19 @@ plt.close("all")
 #   [작은 예시 - 다른 숫자]
 plt.bar(["A", "B"], [10.0, 10.5])
 _ax = plt.gca()
-print("예시: 막대", len(_ax.patches), "개 / 높이", [float(p.get_height()) for p in _ax.patches])
+print(
+    "예시: 막대",
+    len(_ax.patches),
+    "개 / 높이",
+    [float(p.get_height()) for p in _ax.patches],
+)
 plt.ylim(10.0, 10.6)
-print("예시: 자른 뒤 높이", [float(p.get_height()) for p in _ax.patches], "/ 세로 범위", tuple(float(v) for v in _ax.get_ylim()))
+print(
+    "예시: 자른 뒤 높이",
+    [float(p.get_height()) for p in _ax.patches],
+    "/ 세로 범위",
+    tuple(float(v) for v in _ax.get_ylim()),
+)
 plt.close("all")
 #
 # [문제]

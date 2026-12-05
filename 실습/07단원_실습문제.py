@@ -142,9 +142,12 @@ col = clean["측정값"]  # 측정값 열
 
 # [문제]
 #   ① clean 에서 빈 칸이 있는 줄을 지운 표의 크기(shape)를 찍으세요
-
+print(clean.dropna().shape)
 #   ② 측정값을 평균으로 채운 뒤 측정값의 빈 칸 개수를 찍으세요 (평균을 구할 때 몇 개로 계산됐는지 count 도 같이)
+print(clean["측정값"].fillna(clean["측정값"].mean()))
+print(clean["측정값"].fillna(clean["측정값"]).isna().sum())
 #   ③ 측정값이 0.0 인 칸이 몇 칸인지 찍으세요 (isna 로 세면 몇 개일지도 생각해 보세요)
+print((col == 0.0).sum())
 #
 # [예상 결과]
 #   ① (15, 7)
@@ -187,8 +190,16 @@ s5 = ht["sensor_05"].head(
 
 # [문제]
 #   ① s5 의 빈 칸 개수와 값이 들어 있는 칸 수(count)를 찍으세요
+print(s5.isna().sum())
+print(s5.count())
 #   ② s5 의 평균과 중앙값을 소수 둘째 자리까지 찍으세요
+print(round(s5.mean(), 2))
+print(round(s5.median(), 2))
 #   ③ 평균으로 채운 것과 중앙값으로 채운 것의 std(표준편차)를 각각 소수 셋째 자리까지 찍으세요
+filled = s5.fillna(s5.mean())
+filled_1 = s5.fillna(s5.median())
+print(round(filled.std(), 3))
+print(round(filled_1.std(), 3))
 #
 # [예상 결과]
 #   ① 6 / 24
@@ -232,8 +243,13 @@ print("[실습 5] 비율로 보고 열 · 줄 지우기")
 
 # [문제]
 #   ① clean 의 측정값 열에서 빈 칸 비율을 소수 셋째 자리까지 찍으세요
+print(
+    round(clean["측정값"].isna().mean(), 3)
+)  # true/false 들의 mean은 true의 비율을 말해준다.
 #   ② 측정값이 빈 줄만 지운 표의 크기(shape)를 찍으세요
+print(clean.dropna(subset=["측정값"]).shape)
 #   ③ 빈 칸이 있는 열을 통째로 지운 뒤 남은 열 이름을 찍으세요
+print(clean.dropna(axis=1).columns.tolist())
 #
 # [예상 결과]  (정답 코드를 직접 돌려 얻은 값)
 #   ① 0.211

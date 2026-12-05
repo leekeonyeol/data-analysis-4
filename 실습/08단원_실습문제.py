@@ -28,7 +28,9 @@ PRESS_FILE = dp("08_press_13_261029_3.csv")  # 프레스 진동 18줄 (실습 4)
 
 tool = pd.read_csv(TOOL_FILE, encoding="utf-8-sig")
 press = pd.read_csv(PRESS_FILE, encoding="utf-8-sig")
-cyc = tool["사이클타임"]  # 사이클타임 40개 (한 공구를 40번 잰 값. 단위는 파일에 없습니다)
+cyc = tool[
+    "사이클타임"
+]  # 사이클타임 40개 (한 공구를 40번 잰 값. 단위는 파일에 없습니다)
 
 print("파일 확인:", os.path.exists(TOOL_FILE), os.path.exists(PRESS_FILE))
 print("표 크기:", tool.shape, press.shape)
@@ -45,15 +47,23 @@ eq1, eq3 = ex.quantile(0.25), ex.quantile(0.75)
 eiqr = eq3 - eq1
 elow, ehigh = eq1 - 1.5 * eiqr, eq3 + 1.5 * eiqr
 print("예시 Q1·Q3·IQR:", eq1, eq3, eiqr)  # 11.5 13.5 2.0
-print("예시 경계:", elow, ehigh, "/ 경계 밖:", ex[(ex < elow) | (ex > ehigh)].tolist())  # 8.5 16.5 / [40]
+print(
+    "예시 경계:", elow, ehigh, "/ 경계 밖:", ex[(ex < elow) | (ex > ehigh)].tolist()
+)  # 8.5 16.5 / [40]
 
 print("=" * 60)
 print("[실습 1] IQR 경계 만들기")
 
 # [문제]
 #   ① cyc 의 Q1 · Q3 · IQR 을 찍으세요
+q1 = cyc.quantile(0.25)
+q3 = cyc.quantile(0.75)
+iqr = q3 - q1
 #   ② 아래 경계(low) 와 위 경계(high) 를 1.5 배로 만들어 찍으세요
+low = q1 - 1.5 * iqr
+high = q3 + 1.5 * iqr
 #   ③ 경계 밖 값이 모두 몇 개인지 찍으세요 (아래쪽 · 위쪽 개수도 같이)
+print(((cyc < low) | (cyc > high)).sum())
 #
 # [예상 결과]
 #   ① Q1 15589.75 / Q3 15611.0 / IQR 21.25
@@ -89,20 +99,27 @@ print("[실습 1] IQR 경계 만들기")
 #   정말 먼 값만 남습니다.
 #
 # [작은 예시]  (그대로 실행됩니다)
-print("\n예시 경계 밖 값 정렬:", sorted(ex[(ex < elow) | (ex > ehigh)].tolist()))  # [40]
+print(
+    "\n예시 경계 밖 값 정렬:", sorted(ex[(ex < elow) | (ex > ehigh)].tolist())
+)  # [40]
 print("예시 배수 3.0 경계:", eq1 - 3.0 * eiqr, eq3 + 3.0 * eiqr)  # 5.5 19.5
 
 print("=" * 60)
 print("[실습 2] 개수 말고 줄을 보기")
-q1, q3 = cyc.quantile(0.25), cyc.quantile(0.75)  # 실습 1 의 결과를 그대로 다시 만들어 둡니다
-iqr = q3 - q1
-low, high = q1 - 1.5 * iqr, q3 + 1.5 * iqr
-far = (cyc < low) | (cyc > high)
+# q1, q3 = cyc.quantile(0.25), cyc.quantile(
+#     0.75
+# 실습 1 의 결과를 그대로 다시 만들어 둡니다
+# iqr = q3 - q1
+# low, high = q1 - 1.5 * iqr, q3 + 1.5 * iqr
+# far = (cyc < low) | (cyc > high)
 
 # [문제]
 #   ① 경계 밖 값을 작은 순으로 늘어놓아 찍으세요
+print(cyc[((cyc < low) | (cyc > high))].sort_values().tolist())
 #   ② 배수를 3.0 으로 바꾼 경계로 경계 밖이 몇 개인지 찍으세요
+print(((cyc < q1 - 3.0 * iqr) | (cyc > q3 + 3.0 * iqr)).sum())
 #   ③ cyc 의 중앙값을 찍으세요 (①의 값들이 중앙값에서 얼마나 떨어졌는지 눈으로 비교해 보세요)
+print(cyc.median())
 #
 # [예상 결과]
 #   ① [2149, 2154, 2223, 15554, 15557, 15557, 15557, 15557, 21156, 21207, 21213]
@@ -140,8 +157,11 @@ print("[실습 3] Z-score 로 보기")
 
 # [문제]
 #   ① cyc 의 평균과 표준편차(std)를 소수 둘째 자리까지 찍으세요
+print(cyc.mean(), cyc.std())
 #   ② z = (cyc - 평균) / 표준편차 를 만들고 |z| 가 2 를 넘는 개수를 찍으세요
+z = (cyc - cyc.mean()) / cyc.std()
 #   ③ |z| 가 2 를 넘는 값들을 찍으세요 (실습 2 의 경계 밖 11개와 비교해 보세요)
+print(cyc[z.abs() > 2].tolist())
 #
 # [예상 결과]
 #   ① 평균 15012.03 / std 3989.32
@@ -177,12 +197,19 @@ print("예시 이름만 보면:", ed.drop_duplicates(subset=["이름"]).shape)  
 
 print("=" * 60)
 print("[실습 4] 중복 지우기")
-print("press 표 크기:", press.shape, "(설비 PRESS-01 ~ 12 가 한 번씩 찍히고, 그 뒤 6줄은 PRESS-01 이 다시 나옵니다)")
+print(
+    "press 표 크기:",
+    press.shape,
+    "(설비 PRESS-01 ~ 12 가 한 번씩 찍히고, 그 뒤 6줄은 PRESS-01 이 다시 나옵니다)",
+)
 
 # [문제]
 #   ① press 에서 완전히 같은 줄(앞에 이미 나온 줄)이 몇 줄인지 찍으세요
+print(press.duplicated().sum())
 #   ② 완전 중복을 지운 표의 크기(shape)를 찍으세요
+print(press.drop_duplicates().shape)
 #   ③ '설비ID' 만 같으면 같은 줄로 보고 지웠을 때 표의 크기를 찍으세요
+print(press.drop_duplicates(subset=["설비ID"]).shape)
 #
 # [예상 결과]
 #   ① 4
@@ -213,7 +240,9 @@ print("press 표 크기:", press.shape, "(설비 PRESS-01 ~ 12 가 한 번씩 �
 # [작은 예시]  (그대로 실행됩니다)
 ex5 = pd.DataFrame({"값": [10, 11, 12, 40]})
 ex5["이상"] = ex5["값"] > 20
-print("\n예시 표시 열 합계:", ex5["이상"].sum(), "/ 표시된 줄:", ex5[ex5["이상"]].shape)  # 1 / (1, 2)
+print(
+    "\n예시 표시 열 합계:", ex5["이상"].sum(), "/ 표시된 줄:", ex5[ex5["이상"]].shape
+)  # 1 / (1, 2)
 print("예시 clip:", ex5["값"].clip(8.5, 16.5).tolist())  # [10.0, 11.0, 12.0, 16.5]
 
 print("=" * 60)
@@ -222,8 +251,14 @@ print("[실습 5] 지우지 말고 표시하거나 경계로 누르기")
 
 # [문제]
 #   ① tool 표에 far 를 '이상' 열로 붙이고, 그 열의 참 개수를 찍으세요
+far = (cyc < low) | (cyc > high)
+tool["이상"] = far
+print(tool["이상"].sum())
 #   ② 이상이 참인 줄만 골라 그 표의 크기(shape)를 찍으세요
+print(tool[tool["이상"]].shape)
 #   ③ cyc 를 low ~ high 로 누른(clip) 뒤 최솟값과 최댓값을 찍으세요
+c = cyc.clip(low, high)
+print(c.min(), c.max())
 #
 # [예상 결과]  (정답 코드를 직접 돌려 얻은 값)
 #   ① 11
