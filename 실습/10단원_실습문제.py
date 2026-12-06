@@ -276,14 +276,14 @@ print(round(temp.corr(df["냉각효율"]), 3))  # ← 여기만 쓰세요
 #   [그림 확인] 53_두칸.png 왼쪽은 점이 넓게 퍼지고(0.284), 오른쪽은 왼쪽 위→오른쪽 아래로 거의 한 줄(-0.951)
 #              ★ 상관이 크다고 한쪽이 원인이라는 뜻은 아니에요. '같이 움직인다' 까지만.
 #
-# fig, axes = plt.subplots(1, 2, figsize=(9, 4))
-# axes[0].scatter(temp, pres)
-# axes[0].set_title("온도-압력")
-# ____                        # ← 여기만 쓰세요
-# axes[1].set_title("온도-냉각효율")
-# fig.tight_layout()
-# fig.savefig(os.path.join(OUT, "53_두칸.png"))
-# plt.close("all")
+fig, axes = plt.subplots(1, 2, figsize=(9, 4))
+axes[0].scatter(temp, pres)
+axes[0].set_title("온도-압력")
+axes[1].scatter(temp, df["냉각효율"])  # ← 여기만 쓰세요
+axes[1].set_title("온도-냉각효율")
+fig.tight_layout()
+fig.savefig(os.path.join(OUT, "53_두칸.png"))
+plt.close("all")
 #
 #   [정답 보기] axes[1].scatter(temp, df["냉각효율"])
 
@@ -292,13 +292,13 @@ print(round(temp.corr(df["냉각효율"]), 3))  # ← 여기만 쓰세요
 #   [힌트] 칸 하나가 아니라 도화지(fig) 전체 제목 → fig.suptitle
 #   [그림 확인] 54_전체제목.png 맨 위 가운데에 큰 제목이 생겼으면 성공
 #
-# fig, axes = plt.subplots(1, 2, figsize=(9, 4))
-# axes[0].scatter(temp, pres)
-# axes[1].scatter(temp, df["냉각효율"])
-# ____                        # ← 여기만 쓰세요
-# fig.tight_layout()
-# fig.savefig(os.path.join(OUT, "54_전체제목.png"))
-# plt.close("all")
+fig, axes = plt.subplots(1, 2, figsize=(9, 4))
+axes[0].scatter(temp, pres)
+axes[1].scatter(temp, df["냉각효율"])
+fig.suptitle("온도와 관계")  # ← 여기만 쓰세요
+fig.tight_layout()
+fig.savefig(os.path.join(OUT, "54_전체제목.png"))
+plt.close("all")
 #
 #   [정답 보기] fig.suptitle("온도와 관계")
 
@@ -322,8 +322,10 @@ plt.close("all")
 #   [힌트] 3-1 과 같은 모양. groupby 열은 "냉각기상태", 고를 열은 "냉각효율", 마지막에 .sort_values()
 #   [나와야 할 것] {'고장': 20.13, '저하': 27.24, '정상': 46.95}
 #
-# g = ____                    # ← 여기만 쓰세요
-# print(g.to_dict())
+g = (
+    df.groupby("냉각기상태")["냉각효율"].mean().round(2).sort_values()
+)  # ← 여기만 쓰세요
+print(g.to_dict())
 #
 #   [정답 보기] g = df.groupby("냉각기상태")["냉각효율"].mean().round(2).sort_values()
 
@@ -331,13 +333,13 @@ plt.close("all")
 # 문제 6-2. g 로 가로 막대를 그리고, 가로축 이름 '평균 냉각효율' 을 다세요.  (쓰는 줄: 2줄)
 #   [그림 확인] 62_가로막대.png 아래부터 고장 · 저하 · 정상 순으로 길어지면 성공. 고장(20)은 정상(47)의 절반도 안 돼요.
 #
-# fig, ax = plt.subplots(figsize=(5, 3))
-# ____                        # ← 여기 (가로 막대)
-# ____                        # ← 여기 (가로축 이름)
-# ax.set_title("상태별 냉각효율")
-# fig.tight_layout()
-# fig.savefig(os.path.join(OUT, "62_가로막대.png"))
-# plt.close("all")
+fig, ax = plt.subplots(figsize=(5, 3))
+ax.barh(g.index.tolist(), g.values.tolist())  # ← 여기 (가로 막대)
+ax.set_xlabel("평균 냉각효율")  # ← 여기 (가로축 이름)
+ax.set_title("상태별 냉각효율")
+fig.tight_layout()
+fig.savefig(os.path.join(OUT, "62_가로막대.png"))
+plt.close("all")
 #
 #   [정답 보기] ax.barh(g.index.tolist(), g.values.tolist())  /  ax.set_xlabel("평균 냉각효율")
 
@@ -356,13 +358,13 @@ plt.close("all")
 #              ★ 두 칸의 가로축 숫자를 보세요. 저부하 156~159, 고부하 158~181 로 범위가 달라요.
 #                칸마다 구간을 따로 잡기 때문이라, 막대 폭을 그대로 비교하면 안 됩니다.
 #
-# fig, axes = plt.subplots(1, 2, figsize=(8, 3))
-# ____                        # ← 여기 (왼쪽 칸)
-# ____                        # ← 여기 (오른쪽 칸)
-# axes[0].set_title("저부하")
-# axes[1].set_title("고부하")
-# fig.tight_layout()
-# fig.savefig(os.path.join(OUT, "71_부하별분포.png"))
-# plt.close("all")
+fig, axes = plt.subplots(1, 2, figsize=(8, 3))
+axes[0].hist(low, bins=5, edgecolor="white")  # ← 여기 (왼쪽 칸)
+axes[1].hist(high, bins=5, edgecolor="white")  # ← 여기 (오른쪽 칸)
+axes[0].set_title("저부하")
+axes[1].set_title("고부하")
+fig.tight_layout()
+fig.savefig(os.path.join(OUT, "71_부하별분포.png"))
+plt.close("all")
 #
 #   [정답 보기] axes[0].hist(low, bins=5, edgecolor="white")  /  axes[1].hist(high, bins=5, edgecolor="white")

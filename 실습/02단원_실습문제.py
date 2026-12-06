@@ -122,11 +122,11 @@ air, tq, fail = full[:, 1], full[:, 4], full[:, 6]
 
 # [문제] (실습 1 의 full · air 를 씁니다)
 #   ① 첫 줄과 마지막 줄을 찍으세요.
-# print(full[0], full[-1])
+print(full[0], full[-1])
 #   ② 공기온도 air 의 앞 5개를 찍고, 최솟값·최댓값도 찍으세요.
-# print(air[:5], np.max(air), np.min(air))
+print(air[:5], np.max(air), np.min(air))
 #   ③ 공정온도·회전속도 두 열(위 표의 2번, 3번 열)을 슬라이싱으로 꺼내 앞 5줄을 찍으세요.
-# print(full[:5, 2:4])
+print(full[:5, 2:4])
 #
 # [예상 결과]
 #   ① [1.000e+00 3.004e+02 3.099e+02 1.503e+03 4.200e+01 2.280e+02 0.000e+00]
