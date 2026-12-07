@@ -108,6 +108,12 @@ plt.title("예시 제목")  # ③ 제목
 plt.savefig(os.path.join(OUT, "00_예시_선.png"))  # ④ 저장
 plt.close("all")  # ④ 닫기
 
+# plt.figure(figsize=(4,3)) # 도화지
+# plt.plot([1,2,3],[4,5,6], marker = "o") # x,y,점 생성
+# plt.title("예시 제목")
+# plt.savefig(os.path.join(OUT,"00_예시_선.png"))
+# plt.close("all")
+
 # ---------------------------------------------------------------------
 # 문제 2-1. (② 연습) x, y 로 동그라미가 찍힌 선을 그리세요.  (쓰는 줄: 1줄)
 #   [힌트] 예제의 ② 줄에서 숫자 목록 자리에 x, y
@@ -117,6 +123,11 @@ plt.figure(figsize=(6, 3))
 plt.plot(x, y, marker="o")  # ← 여기만 쓰세요
 plt.savefig(os.path.join(OUT, "21_선.png"))
 plt.close("all")
+
+# plt.figure(figsize=(6,3))
+# plt.plot(x, y, marker="o")
+# plt.savefig(os.path.join(OUT,"21_선.png"))
+# plt.close("all")
 #
 #   [정답 보기] plt.plot(x, y, marker="o")
 
@@ -129,7 +140,13 @@ plt.plot(x, y, marker="o")
 plt.title("주간 소입로온도")  # ← 여기만 쓰세요
 plt.savefig(os.path.join(OUT, "22_제목.png"))
 plt.close("all")
-#
+
+# plt.figure(figsize=(6,3))
+# plt.plot(x,y,marker="o")
+# plt.title("주간 소입로온도")
+# plt.savefig(os.path.join(OUT, "22_제목.png"))
+# plt.close("all")
+# #
 #   [정답 보기] plt.title("주간 소입로온도")
 
 # ---------------------------------------------------------------------
@@ -144,6 +161,14 @@ plt.xlabel("측정 순서(회)")  # ← 여기 (가로축)
 plt.ylabel("소입로온도(℃)")  # ← 여기 (세로축)
 plt.savefig(os.path.join(OUT, "23_축이름.png"))
 plt.close("all")
+
+# plt.figure(figsize=(6,3))
+# plt.plot(x,y,marker="o")
+# plt.xlabel("측정순서")
+# plt.ylabel("소입로온도")
+# plt.title("제목예시")
+# plt.savefig(os.path.join(OUT,"23_축이름.png"))
+# plt.close("all")
 #
 #   [정답 보기] plt.xlabel("측정 순서(회)")  /  plt.ylabel("소입로온도(℃)")
 
@@ -158,6 +183,8 @@ path = os.path.join(OUT, "24_저장.png")
 plt.savefig(path)  # ← 여기만 쓰세요
 print(os.path.exists(path))
 plt.close("all")
+
+
 #
 #   [정답 보기] plt.savefig(path)
 
@@ -178,6 +205,12 @@ plt.legend()
 plt.savefig(os.path.join(OUT, "00_예시_범례.png"))
 plt.close("all")
 
+# plt.figure(figsize=(6,3))
+# plt.plot([1,2,3], [4,5,6], label = "가")
+# plt.plot([1,2,3], [2,1,2], label = "나")
+# plt.legend()
+# plt.savefig(os.path.join(OUT, "00_예시_범례.png"))
+# plt.close("all")
 # ---------------------------------------------------------------------
 # 문제 3-1. night 의 소입로온도 앞 10개를 리스트 y2 로 만드세요.  (쓰는 줄: 1줄)
 #   [힌트] 문제 1-2 와 똑같이, day 자리에 night
@@ -197,6 +230,8 @@ plt.plot(x, y, marker="o", label="주간")
 plt.plot(x, y2, marker="o", label="야간")  # ← 여기만 쓰세요
 plt.savefig(os.path.join(OUT, "32_선두개.png"))
 plt.close("all")
+
+
 #
 #   [정답 보기] plt.plot(x, y2, marker="o", label="야간")
 
@@ -231,6 +266,13 @@ plt.ylim(9.9, 10.6)
 plt.savefig(os.path.join(OUT, "00_예시_막대_자름.png"))
 plt.close("all")
 
+# plt.figure(figsize=(6,3))
+# plt.bar(["A","B"], [10.0, 10.5])
+# plt.savefig(os.path.join(OUT, ))
+# plt.ylim(9.9, 10.5)
+# plt.savefig(os.path.join(OUT, ))
+# plt.close("all")
+
 # ---------------------------------------------------------------------
 # 문제 4-1. 라인별 소입로온도 평균을 소수 둘째 자리로 반올림하고, 큰 것부터 정렬해 tm 으로 만드세요.  (쓰는 줄: 1줄)
 #   [힌트] HT.groupby("라인")["소입로온도"] 뒤에 .mean()  .round(2)  .sort_values(ascending=False) 를 차례로 이어 붙이기
@@ -252,6 +294,11 @@ plt.figure(figsize=(5, 3))
 plt.bar(tm.index.tolist(), tm.values.tolist())  # ← 여기만 쓰세요
 plt.savefig(os.path.join(OUT, "42_막대.png"))
 plt.close("all")
+
+# plt.figure(figsize=(6,3))
+# plt.bar(tm.index.tolist(), tm.values.tolist())
+# plt.savefig(os.path.join(OUT, ""))
+# plt.close("all")
 #
 #   [정답 보기] plt.bar(tm.index.tolist(), tm.values.tolist())
 
@@ -265,6 +312,12 @@ plt.bar(tm.index.tolist(), tm.values.tolist())
 plt.ylim(859.0, 859.8)  # ← 여기만 쓰세요
 plt.savefig(os.path.join(OUT, "43_막대_자름.png"))
 plt.close("all")
+
+# plt.figure(figsize=(6,3))
+# plt.bar(tm.index.tolist(), tm.values.tolist())
+# plt.ylim(859.0, 859.8)
+# plt.savefig(OUT, "")
+# plt.close("all")
 #
 #   [정답 보기] plt.ylim(859.0, 859.8)
 
@@ -281,13 +334,16 @@ plt.scatter([1, 2, 3, 4], [4, 3, 3, 1])
 plt.savefig(os.path.join(OUT, "00_예시_산점도.png"))
 plt.close("all")
 
+# plt.figure(figsize=(6,3))
+# plt.scatter([1,2,3,4], [4,3,3,1])
+# plt.savefig(os.path.join(OUT, ""))
+# plt.close("all")
+
 # ---------------------------------------------------------------------
 # 문제 5-1. AI 의 앞 20줄을 t 로 고르세요.  (쓰는 줄: 1줄)
 #   [나와야 할 것] 20
 #
 t = AI.head(20)  # ← 여기만 쓰세요
-print(len(t))
-#
 #   [정답 보기] t = AI.head(20)
 
 # ---------------------------------------------------------------------
@@ -300,6 +356,13 @@ plt.xlabel("회전속도_rpm")
 plt.ylabel("토크_Nm")
 plt.savefig(os.path.join(OUT, "52_산점도.png"))
 plt.close("all")
+
+# plt.figure(figsize=(6,3))
+# plt.scatter(t["회전속도_rpm"], t["토크_Nm"])
+# plt.xlabel("회전속도")
+# plt.ylabel("토크")
+# plt.savefig(os.path.join(OUT, ""))
+# plt.close("all")
 #
 #   [정답 보기] plt.scatter(t["회전속도_rpm"], t["토크_Nm"])
 
@@ -318,6 +381,9 @@ print("예시: 칸별 개수", [int(c) for c in _cnt])
 plt.savefig(os.path.join(OUT, "00_예시_히스토그램.png"))
 plt.close("all")
 
+plt.figure(figsize=(6, 3))
+
+
 # ---------------------------------------------------------------------
 # 문제 6-1. HT 의 CP값으로 5칸짜리 히스토그램을 그리세요.  (쓰는 줄: 1줄)
 #   [힌트] 예제 줄에서 숫자 목록 자리에 HT["CP값"],  bins=5
@@ -325,10 +391,15 @@ plt.close("all")
 #   [그림 확인] 61_CP값.png 에서 막대 하나만 우뚝(293개). 거의 다 한 구간에 몰려 있고 양 끝에 튀는 값이 몇 개 있어요.
 #
 plt.figure(figsize=(5, 3))
-counts, edges, _ = plt.hist(HT["CP값"], bins=5)  # ← 여기만 쓰세요
+counts, edges, _ = plt.hist(HT["CP값"], bins=5, edgecolor="white")  # ← 여기만 쓰세요
 print([int(c) for c in counts])
 plt.savefig(os.path.join(OUT, "61_CP값.png"))
 plt.close("all")
+
+# plt.figure(figsize=(6,3))
+# counts, edges, _ = plt.hist(HT["CP값"], bins=5, edgecolor = "white")
+# plt.savefig(os.path.join(OUT, "61_CP값.png"))
+# plt.close("all")
 
 #   [정답 보기] counts, edges, _ = plt.hist(HT["CP값"], bins=5)
 
@@ -363,5 +434,12 @@ plt.title("제품타입별 개수")  # ← 여기 (제목)
 plt.ylabel("개수(줄)")
 plt.savefig(os.path.join(OUT, "72_제품타입.png"))
 plt.close("all")
+
+# plt.figure(figsize=(6,3))
+# plt.bar(vc.index.tolist(), vc.values.tolist())
+# plt.title("제품타입별 개수")
+# plt.ylabel("개수")
+# plt.savefig(os.path.join())
+# plt.close("all")
 #
 #   [정답 보기] plt.bar(vc.index.tolist(), vc.values.tolist())  /  plt.title("제품타입별 개수")

@@ -14,14 +14,12 @@
 #
 # ★ 그림은 이 파일 옆 outputs_16단원 폴더에 png 로 저장됩니다. 열어서 눈으로 확인하세요.
 #
-# ★ 데이터 안내 (강의 원본과 다른 점)
-#   강의 16 파일은 data/24_cmapss_fd001_sample.csv · 24_engine1_timestamp.csv ·
-#   24_engine1_timestamp_missing.csv 세 개를 씁니다. 이 파일들이 없어서
-#   같은 NASA 엔진 자료인 data/20_cmapss_fd001_sample.csv (열 이름 unit_nr · s_1~s_21 로 같음) 하나만 씁니다.
-#     - 시각 표: 3장 준비 코드에서 엔진 1 에 '1 사이클 = 1시간' 으로 시각을 직접 입혀요.
-#     - 빈 시점 표: 그 시각 표에서 정해 둔 줄 8개를 지우고, seed 0 으로 고른 칸 15개를 비워요.
-#       (강의의 missing 파일과 '줄 8개 지움 · 칸 15개 비움' 개수만 같고 자리는 달라요)
-#   그래서 숫자는 강의 [실제 화면] 과 다릅니다. 이 파일의 [나와야 할 것] 을 기준으로 보세요.
+# ★ 데이터: 강의 16 파일과 같은 세 파일을 씁니다.
+#   data/24_cmapss_fd001_sample.csv        NASA 엔진 자료(C-MAPSS) 5대 분량. 1042줄 26열.
+#     unit_nr(엔진 번호 1~5) · time_cycles(작동 회차) · setting_1~3 · s_1 ~ s_21 (센서 21개)
+#   data/24_engine1_timestamp.csv          위 표의 엔진 1 에 시각을 입힌 것 (1 사이클 = 1시간). 192줄, 센서 8개
+#   data/24_engine1_timestamp_missing.csv  같은 파일에서 줄 8개를 지우고 칸 15개를 비운 것. 184줄 (3장)
+#   센서 단위·이름표는 파일에 없어요. 값은 '기록된 숫자' 로만 봅니다.
 import os
 
 import matplotlib
@@ -56,7 +54,7 @@ for font_name in ("Malgun Gothic", "AppleGothic", "NanumGothic"):
         break
 plt.rcParams["axes.unicode_minus"] = False
 
-df = pd.read_csv(dp("20_cmapss_fd001_sample.csv"), encoding="utf-8-sig")  # 엔진 5대 1116줄 26열
+df = pd.read_csv(dp("24_cmapss_fd001_sample.csv"), encoding="utf-8-sig")  # 엔진 5대 1042줄 26열
 sc = [f"s_{i}" for i in range(1, 22)]  # 센서 21개 이름 s_1 ~ s_21
 CORE = ["s_2", "s_4", "s_7", "s_11", "s_15", "s_21"]  # 강의에서 고른 핵심 센서 여섯
 e2 = df[df["unit_nr"] == 2].reset_index(drop=True)  # 엔진 2 (287줄) - 2·4·5장에서 씁니다
@@ -79,7 +77,7 @@ print("예시: transform", _d.groupby("엔진")["회차"].transform("max").tolis
 # ---------------------------------------------------------------------
 # 문제 1. (초급) df 에 RUL 열을 만드세요.  (쓰는 줄: 1줄)
 #   [힌트] 예제 결과 - df["time_cycles"]
-#   [나와야 할 것] [191, 286, 178, 188, 268] [0, 0, 0, 0, 0]
+#   [나와야 할 것] [191, 286, 178, 229, 153] [0, 0, 0, 0, 0]
 #                  엔진마다 첫 줄 RUL 이 (마지막 사이클 - 1), 마지막 줄은 모두 0
 #
 # ____                        # ← 여기만 쓰세요
@@ -117,19 +115,18 @@ print("예시: 죽은 것", _st[_st <= 0.01].index.tolist())  # ['a', 'c']
 # 3장. 빈 시점 채우고 '채점' 하기
 # #####################################################################
 # [설명]
-#   준비 코드가 엔진 1 에 시각(1시간 간격)을 입히고(truth = 정답 표), 거기서 줄 8개를 지우고 칸 15개를 비워 miss 를 만들어요.
-#   순서: miss.asfreq("h") 로 1시간 격자에 올리기 → 빠진 줄이 NaN 으로 드러남 → .interpolate() 로 채우기
+#   truth = 엔진 1 에 시각(1시간 간격)을 입힌 완전한 표(정답), miss = 거기서 줄 8개를 지우고 칸 15개를 비운 표예요.
+#   순서: miss.asfreq("h") 로 1시간 격자에 올리기 (강의처럼 sort_index 로 시간순 정렬은 먼저 해 둠) → 빠진 줄이 NaN 으로 드러남 → .interpolate() 로 채우기
 #   정답(truth)을 알고 있으니, 채운 칸만 골라 |채운 값 - 정답| 평균(오차)을 내면 채우기를 '채점' 할 수 있어요.
 #   현장에선 정답이 없죠. 그래서 이렇게 일부러 지워 보고 채점하는 연습이 의미가 있어요.
 
-# 준비 코드 (읽기만 하세요) - 강의의 24_engine1_timestamp_missing.csv 대신
-truth = df[df["unit_nr"] == 1].reset_index(drop=True)
-truth.index = pd.date_range("2024-01-01 00:00:00", periods=len(truth), freq="h")  # 사이클 1 = 1월 1일 0시
-truth = truth[CORE]  # 핵심 센서 여섯만
-miss = truth.drop(truth.index[[20, 21, 60, 61, 62, 120, 150, 151]])  # 줄 8개 지움 (정한 자리)
-rng = np.random.default_rng(0)  # seed 0 고정 → 늘 같은 칸
-for r, c in zip(rng.choice(len(miss), 15, replace=False), rng.integers(0, len(CORE), 15)):
-    miss.iloc[r, c] = np.nan  # 칸 15개 비움
+# 준비 코드 (읽기만 하세요) - 두 파일을 열어 시간 인덱스로 (15단원 4장과 같은 세 단계)
+truth = pd.read_csv(dp("24_engine1_timestamp.csv"), encoding="utf-8-sig")  # 정답 표 192줄
+truth["timestamp"] = pd.to_datetime(truth["timestamp"])
+truth = truth.set_index("timestamp")
+miss = pd.read_csv(dp("24_engine1_timestamp_missing.csv"), encoding="utf-8-sig")  # 빈 시점 표 184줄
+miss["timestamp"] = pd.to_datetime(miss["timestamp"])
+miss = miss.set_index("timestamp").sort_index()
 print("준비: truth", truth.shape, "/ miss", miss.shape, "/ miss 빈 칸", int(miss.isna().sum().sum()))
 
 # [예제]
@@ -139,16 +136,16 @@ print("예시: 격자+보간", _s.asfreq("h").interpolate().tolist())  # [1.0, 2
 # ---------------------------------------------------------------------
 # 문제 3. (중급) 1시간 격자에 올린 grid 의 빈 칸을 보간으로 채워 clean 으로 만드세요.  (쓰는 줄: 1줄)
 #   [힌트] 예제의 _s.asfreq("h") 자리에 grid
-#   [나와야 할 것] 192 63 0
-#                  {'s_2': 0.26, 's_4': 4.57, 's_7': 0.63, 's_11': 0.13, 's_15': 0.03, 's_21': 0.05}
-#                  격자 192줄, 채운 칸 63개(지운 줄 8개 x 센서 6 + 비운 칸 15), 남은 빈 칸 0.
-#                  둘째 줄은 센서별 평균 오차. 값 크기가 큰 s_4 가 오차도 커요 → 오차는 센서 크기와 같이 봐야 해요.
+#   [나와야 할 것] 192 79 0
+#                  {'s_2': 0.204, 's_3': 4.301, 's_4': 5.609, 's_7': 0.467, 's_11': 0.236, 's_12': 0.305, 's_15': 0.019, 's_21': 0.053}
+#                  격자 192줄, 채운 칸 79개(지운 줄 8개 x 센서 8 + 비운 칸 15), 남은 빈 칸 0.
+#                  둘째 줄은 센서별 평균 오차. 값 크기가 큰 s_3·s_4 가 오차도 커요 → 오차는 센서 크기와 같이 봐야 해요.
 #
 # grid = miss.asfreq("h")
 # filled = grid.isna()  # 채울 자리 표시 (True = 빈 칸)
 # clean = ____                # ← 여기만 쓰세요
 # print(len(clean), int(filled.sum().sum()), int(clean.isna().sum().sum()))
-# print((clean - truth).abs()[filled].mean().round(2).to_dict())
+# print((clean - truth).abs()[filled].mean().round(3).to_dict())
 #
 #   [정답 보기] clean = grid.interpolate()
 
@@ -170,13 +167,13 @@ print("예시: 줄마다 벗어난 수", (_z.abs() > 2).sum(axis=1).tolist())  #
 # ---------------------------------------------------------------------
 # 문제 4. (중급) z 에서 사이클마다 |z| > 2 인 센서 수를 세어 flag 로 만드세요.  (쓰는 줄: 1줄)
 #   [힌트] 예제의 _z 자리에 z
-#   [나와야 할 것] 6 [6, 13, 16, 31, 279, 284]
-#                  2개 이상 센서가 함께 벗어난 사이클 6곳. 4곳은 맨 앞(갓 나온 엔진), 2곳은 맨 끝(고장 직전)이에요.
-#                  앞쪽 4곳은 고장 신호가 아니라 '전체 평균' 을 기준으로 재서 생긴 숫자예요. 숫자의 기준부터 확인!
+#   [나와야 할 것] 3 / 9 [262, 269, 276, 278, 281, 283, 284, 286, 287]
+#                  한 사이클에 최대 3개 센서가 함께 벗어났고, 2개 이상 겹친 사이클은 9곳. 9곳 전부 수명 맨 끝(262~287)이에요.
+#                  센서 하나만 벗어난 줄은 앞쪽(갓 나온 엔진)에도 있어요. '전체 평균' 이 기준이라 생긴 숫자라, 합의로 걸러야 해요.
 #
 # z = (e2[CORE] - e2[CORE].mean()) / e2[CORE].std()
 # flag = ____                 # ← 여기만 쓰세요
-# print(int((flag >= 2).sum()), e2.loc[flag >= 2, "time_cycles"].tolist())
+# print(int(flag.max()), "/", int((flag >= 2).sum()), e2.loc[flag >= 2, "time_cycles"].tolist())
 #
 #   [정답 보기] flag = (z.abs() > 2).sum(axis=1)
 
@@ -196,8 +193,8 @@ print("예시: 변화량", _v.diff().round(1).tolist())  # [nan, 0.1, -0.1, 2.0,
 # ---------------------------------------------------------------------
 # 문제 5. (고급) 엔진 2 s_11 의 급변 기준 thr 과 급변 여부 jump(True/False)를 만드세요.  (쓰는 줄: 2줄)
 #   [힌트] thr = d.abs().mean() + 3 * d.abs().std()   그다음 jump 는 d.abs() 와 thr 비교
-#   [나와야 할 것] 기준 0.47 / 급변 3 곳: [13, 105, 183]
-#                  287 사이클 중 3곳만 한 번에 확 뛰었어요. 기준을 3배에서 2배로 낮추면 더 많이 잡혀요.
+#   [나와야 할 것] 기준 0.762 / 급변 1 곳: [251]
+#                  287 사이클 중 251 사이클 한 곳만 한 번에 확 뛰었어요. 기준을 3배에서 2배로 낮추면 더 많이 잡혀요.
 #   [그림 확인] 55_급변_밴드.png 위 칸: 회색 원본, 파란 이동평균, 하늘색 밴드. 아래 칸: 변화량과 빨간 급변 점
 #
 # d = e2["s_11"].diff()

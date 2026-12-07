@@ -125,6 +125,11 @@ fig, ax = plt.subplots(figsize=(6, 4))
 ax.hist(temp, bins=5, edgecolor="white")  # ← 여기만 쓰세요
 fig.savefig(os.path.join(OUT, "22_온도분포.png"))
 plt.close("all")
+
+# fig, ax = plt.subplots(figsize=(6,4))
+# ax.hist = plt.hist(temp, bins = 5, edgecolor = "white")
+# fig.savefig(os.path.joint(""))
+# plt.close("all")
 #
 #   [정답 보기] ax.hist(temp, bins=5, edgecolor="white")
 
@@ -137,6 +142,12 @@ ax.hist(temp, bins=5, edgecolor="white")
 ax.set_title("온도 분포")  # ← 여기만 쓰세요
 fig.savefig(os.path.join(OUT, "23_제목.png"))
 plt.close("all")
+
+# fig, ax = plt.subplots(figsize = (6,4))
+# ax.hist(temp, bins=5, edgecolor="white")
+# ax.set_title("온도분포")
+# fig.savefig(os.path.join(""))
+# plt.close("")
 #
 #   [정답 보기] ax.set_title("온도 분포")
 
@@ -180,6 +191,12 @@ ax.bar(loads, m.tolist(), yerr=s.tolist(), capsize=8)  # ← 여기만 쓰세요
 ax.set_title("부하별 평균 압력")
 fig.savefig(os.path.join(OUT, "33_평균막대.png"))
 plt.close("all")
+
+# fig, ax = plt.subplots(figsize = (5,4))
+# ax.bar(loads, m.tolist(), yerr=s.tolist(), capsize = 8)
+# ax.set_title("부하별 평균 압력")
+# fig.savefig(os.path.join(""))
+# plt.close("all")
 #
 #   [정답 보기] ax.bar(loads, m.tolist(), yerr=s.tolist(), capsize=8)
 
@@ -230,7 +247,13 @@ ax.boxplot([low, high], tick_labels=loads)  # ← 여기만 쓰세요
 ax.set_title("부하별 압력 분포")
 fig.savefig(os.path.join(OUT, "43_박스플롯.png"))
 plt.close("all")
-#
+
+# fig, ax = plt.subplots(figsieze=(5,4))
+# ax.boxplot([low, high], tick_labels=loads)
+# ax.set_title("부하별 압력 분포")
+# fig.savefig(os.path.join(""))
+# plt.close("all")
+# #
 #   [정답 보기] ax.boxplot([low, high], tick_labels=loads)
 
 
@@ -284,6 +307,14 @@ axes[1].set_title("온도-냉각효율")
 fig.tight_layout()
 fig.savefig(os.path.join(OUT, "53_두칸.png"))
 plt.close("all")
+
+# fig, axes = plt.subplots(1, 2, figsize = (9,4))
+# axes[0].scatter(temp, pres)
+# axes[0].set_title("온도-압력")
+# axes[1].scatter(temp, df["냉각효율"])
+# axse[1].set_title("온도-냉각효율")
+# fig.savefig(os.path.join(""))
+# plt.close("all")
 #
 #   [정답 보기] axes[1].scatter(temp, df["냉각효율"])
 
@@ -299,6 +330,15 @@ fig.suptitle("온도와 관계")  # ← 여기만 쓰세요
 fig.tight_layout()
 fig.savefig(os.path.join(OUT, "54_전체제목.png"))
 plt.close("all")
+
+# fig, axes = plt.subplots(1,2, figsize=(9,4))
+# axes[0].scatter(temp, pres)
+# axes[0].set_title("")
+# axes[1].scatter(temp, df["냉각효율"])
+# axes[1].set_title("")
+# fig.suptitle("온도와 관계")
+# fig.savefig(os.path.join(""))
+# plt.close("all")
 #
 #   [정답 보기] fig.suptitle("온도와 관계")
 
@@ -340,6 +380,14 @@ ax.set_title("상태별 냉각효율")
 fig.tight_layout()
 fig.savefig(os.path.join(OUT, "62_가로막대.png"))
 plt.close("all")
+
+# fig, ax = plt.subplots(figsize=(5,3))
+# ax.barh(g.index.tolist(), g.values.tolist())
+# ax.set_xlabel("평균 냉각효율")
+# ax.set_title("상태별 냉각효율")
+# fig.savefig(os.path.join(""))
+# plt.close("")
+
 #
 #   [정답 보기] ax.barh(g.index.tolist(), g.values.tolist())  /  ax.set_xlabel("평균 냉각효율")
 
@@ -366,5 +414,13 @@ axes[1].set_title("고부하")
 fig.tight_layout()
 fig.savefig(os.path.join(OUT, "71_부하별분포.png"))
 plt.close("all")
+
+# fig, axes = plt.subplots(1,2, figsize=(8,3))
+# axes[0].hist(low, bins=5, edgecolor = "white")
+# axes[0].set_title("저부하")
+# axes[1].hist(high, bins=5, edgecolor="white")
+# axes[1].set_title("고부하")
+# fig.savefig(os.path.join(""))
+# plt.close("all")
 #
 #   [정답 보기] axes[0].hist(low, bins=5, edgecolor="white")  /  axes[1].hist(high, bins=5, edgecolor="white")

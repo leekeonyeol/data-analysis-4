@@ -4,7 +4,7 @@
 # ★ 10단원과 같은 방식이에요. 위에서 아래로 읽으면서 순서대로 푸세요.
 #   - 장마다 [설명] → [예제](그대로 실행됨) → [문제]
 #   - 문제 하나에 내가 쓰는 코드는 1줄. 나머지 줄은 미리 써 뒀어요.
-#   - 17~19단원(머신러닝)을 아직 안 배웠어도 풀 수 있게 만들었어요. 모델 대신 '센서 규칙' 으로 예측합니다.
+#   - 17~19단원(머신러닝)을 아직 안 배웠어도 풀 수 있어요. 모델은 미리 학습해 두었고, 우리는 '채점' 만 합니다.
 #
 # ★ 문제 푸는 법
 #   1) 문제 아래 코드 줄들(빈 `#` 줄 사이)만 선택 → Ctrl + / 로 # 를 한 번에 풀기. [정답 보기] 줄은 선택하지 마세요.
@@ -13,22 +13,18 @@
 #
 # ★ 이 단원은 그림을 그리지 않아요. 숫자만 찍습니다.
 # ★ scikit-learn 이 없으면 `pip install scikit-learn`. ([나와야 할 것] 은 1.9.1 로 확인)
-#
-# ★ 원본 강의(20_분류평가와_혼동행렬.py)와 다른 점
-#   원본은 28_cmapss_fd001_sample.csv + 랜덤 포레스트 모델을 쓰지만, 그 파일이 없어서
-#   data/20_cmapss_fd001_sample.csv (엔진 5대, 1116줄) 로 바꿨어요.
-#   정답은 '남은 수명(RUL) 30 이하면 고장임박(1)', 예측은 '센서 s_11 이 기준선보다 크면 고장임박(1)' 이라는 간단한 규칙이에요.
-#   그래서 숫자는 원본과 다르지만, 배우는 개념(정확도의 함정 · 네 칸 · 정밀도/재현율 · 임계값)은 같아요.
 import os
 
 import numpy as np
 import pandas as pd
+from sklearn.ensemble import IsolationForest, RandomForestClassifier
 from sklearn.metrics import (accuracy_score, confusion_matrix, f1_score,
                              precision_score, recall_score)
+from sklearn.model_selection import train_test_split
 
 
 def dp(name):
-    """실행 위치가 어디든 data 폴더를 찾아 주는 도우미 (09·10단원 강의와 같은 함수)"""
+    """실행 위치가 어디든 data 폴더를 찾아 주는 도우미 (원본 강의와 같은 함수)"""
     here = os.path.dirname(os.path.abspath(__file__))
     for c in (
         os.path.join("data", name),
@@ -40,21 +36,24 @@ def dp(name):
     return os.path.join("data", name)
 
 
-df = pd.read_csv(dp("20_cmapss_fd001_sample.csv"))  # 엔진 5대의 사이클 기록 1116줄 26열
+df = pd.read_csv(dp("28_cmapss_fd001_sample.csv"))  # 엔진 센서 표 1000줄 8열
 
 # 표 생김새
-#    unit_nr      엔진 번호 1~5
-#    time_cycles  운전 회차(사이클). 엔진마다 '마지막 사이클 = 고장 난 때'
-#    s_1 ~ s_21   센서 21개 (단위는 파일에 없음)
+#    sensor_2 ~ sensor_15  센서 6개 (단위는 파일에 없음)
+#    RUL                   남은 수명(사이클). 0 ~ 149
+#    failure_soon          정답. RUL 이 30 이하면 1(고장임박), 아니면 0(정상)
 #
-# 미리 만들어 둔 것 (21단원에서 자세히 배워요. 지금은 '이런 열이 있구나' 만)
-#    RUL = 남은 수명 = 그 엔진의 마지막 사이클 - 지금 사이클
-#    y   = 정답.  RUL 이 30 이하면 1(고장임박), 아니면 0(정상)
-#    pred = 예측. 센서 s_11 이 48.1 보다 크면 1(고장임박), 아니면 0  ← 아주 단순한 '규칙 모델'
-df["RUL"] = df.groupby("unit_nr")["time_cycles"].transform("max") - df["time_cycles"]
-y = (df["RUL"] <= 30).astype(int)
-pred = (df["s_11"] > 48.1).astype(int)
-print("정답 1(고장임박) 개수:", int(y.sum()), "/ 전체", len(y))  # 155 / 1116
+# 미리 해 둔 것 (17~19단원에서 자세히 배워요. 지금은 '이런 게 있구나' 만)
+#    X = 센서 6개(문제지),  y = failure_soon(정답지)
+#    1000줄 중 70%(700줄)로 모델(랜덤 포레스트)을 공부시키고, 남은 30%(300줄)로 시험을 봐요.
+#    y_test = 시험 300줄의 정답,  y_pred = 모델이 낸 답안(0 또는 1)   ← 이 단원은 이 둘을 채점합니다
+feature_cols = ["sensor_2", "sensor_3", "sensor_4", "sensor_7", "sensor_11", "sensor_15"]
+X = df[feature_cols]
+y = df["failure_soon"]
+Xtr, X_test, ytr, y_test = train_test_split(X, y, test_size=0.3, random_state=42)
+model = RandomForestClassifier(random_state=42).fit(Xtr, ytr)
+y_pred = model.predict(X_test)
+print("시험", len(y_test), "줄 중 정답 1(고장임박):", int(y_test.sum()), "줄")  # 300 줄 중 60 줄
 
 
 # #####################################################################
@@ -71,20 +70,20 @@ ex_pred = [0, 0, 0, 1, 0, 1]
 print("예시: 정확도", round(accuracy_score(ex_true, ex_pred), 3))  # 0.833
 
 # ---------------------------------------------------------------------
-# 문제 1. 정답 y 와 예측 pred 로 정확도를 소수 셋째 자리까지 찍으세요.  (초급, 쓰는 줄: 1줄)
-#   [힌트] 예제에서 ex_true → y,  ex_pred → pred
-#   [나와야 할 것] 0.892   (89% 맞힘! ...정말 좋은 걸까요? 2장에서 확인)
+# 문제 1. 정답 y_test 와 예측 y_pred 로 정확도를 소수 셋째 자리까지 찍으세요.  (초급, 쓰는 줄: 1줄)
+#   [힌트] 예제에서 ex_true → y_test,  ex_pred → y_pred
+#   [나와야 할 것] 0.87   (300줄 중 261줄 맞힘! ...정말 좋은 걸까요? 2장에서 확인)
 #
 # print(____)                 # ← 여기만 쓰세요
 #
-#   [정답 보기] print(round(accuracy_score(y, pred), 3))
+#   [정답 보기] print(round(accuracy_score(y_test, y_pred), 3))
 
 
 # #####################################################################
 # 2장. 정확도의 함정 - '전부 정상' 이라고만 해도 높다
 # #####################################################################
 # [설명]
-#   고장임박은 1116줄 중 155줄(약 14%)뿐이에요. 한쪽이 훨씬 많은 걸 '불균형' 이라고 해요.
+#   고장임박은 시험 300줄 중 60줄(20%)뿐이에요. 한쪽이 훨씬 많은 걸 '불균형' 이라고 해요.
 #   이럴 땐 아무 생각 없이 "전부 0(정상)!" 이라고만 해도 정확도가 높게 나와요.
 #   이렇게 '아무것도 안 하는 예측' 의 점수를 베이스라인(기준선)이라 하고, 내 모델은 적어도 이걸 넘어야 해요.
 #   np.zeros(개수, dtype=int) 는 0 만 개수만큼 든 배열이에요.
@@ -95,13 +94,13 @@ print("예시: 전부 정상 정확도", accuracy_score(ex_true10, np.zeros(10, 
 
 # ---------------------------------------------------------------------
 # 문제 2. '전부 정상' 예측 all_zero 의 정확도를 소수 셋째 자리까지 찍으세요.  (초급, 쓰는 줄: 1줄)
-#   [힌트] 문제 1 의 pred 자리에 all_zero
-#   [나와야 할 것] 0.861   ← 문제 1 의 0.892 와 겨우 0.03 차이! 정확도 하나로는 잘했는지 알 수 없어요.
+#   [힌트] 문제 1 의 y_pred 자리에 all_zero
+#   [나와야 할 것] 0.8   ← 문제 1 의 0.87 과 겨우 0.07 차이! 정확도 하나로는 잘했는지 알 수 없어요.
 #
-# all_zero = np.zeros(len(y), dtype=int)
+# all_zero = np.zeros(len(y_test), dtype=int)
 # print(____)                 # ← 여기만 쓰세요
 #
-#   [정답 보기] print(round(accuracy_score(y, all_zero), 3))
+#   [정답 보기] print(round(accuracy_score(y_test, all_zero), 3))
 
 
 # #####################################################################
@@ -119,19 +118,19 @@ print("예시: 혼동행렬")
 print(confusion_matrix(ex_true, ex_pred))
 
 # ---------------------------------------------------------------------
-# 문제 3. y 와 pred 의 혼동행렬을 cm 으로 만드세요.  (초급, 쓰는 줄: 1줄)
+# 문제 3. y_test 와 y_pred 의 혼동행렬을 cm 으로 만드세요.  (초급, 쓰는 줄: 1줄)
 #   [힌트] 예제의 confusion_matrix(...) 에서 이름만 바꾸기
 #   [나와야 할 것]
-#       [[920  41]
-#        [ 79  76]]
-#       tn, fp, fn, tp = [920, 41, 79, 76]
-#   읽기: 고장임박 155대(79+76) 중 76대만 잡고 79대를 놓쳤어요. 정확도 89% 뒤에 숨어 있던 사실!
+#       [[225  15]
+#        [ 24  36]]
+#       tn, fp, fn, tp = [225, 15, 24, 36]
+#   읽기: 고장임박 60대(24+36) 중 36대만 잡고 24대를 놓쳤어요. 정확도 87% 뒤에 숨어 있던 사실!
 #
 # cm = ____                   # ← 여기만 쓰세요
 # print(cm)
 # print("tn, fp, fn, tp =", cm.ravel().tolist())
 #
-#   [정답 보기] cm = confusion_matrix(y, pred)
+#   [정답 보기] cm = confusion_matrix(y_test, y_pred)
 
 
 # #####################################################################
@@ -144,45 +143,59 @@ print(confusion_matrix(ex_true, ex_pred))
 #   함수: precision_score(정답, 예측) · recall_score(정답, 예측) · f1_score(정답, 예측)
 #   설비 정비에선 '놓침(FN)' 이 사고로 이어져서 보통 재현율을 먼저 봐요.
 
-# [예제] 설비 6대: TP 2, FP 0, FN 1 → 정밀도 2/2 = 1.0, 재현율 2/3 = 0.667
+# [예제 1] 설비 6대: TP 2, FP 0, FN 1 → 정밀도 2/2 = 1.0, 재현율 2/3 = 0.667
 print("예시: 정밀도", precision_score(ex_true, ex_pred), "/ 재현율", round(recall_score(ex_true, ex_pred), 3))
 
-# 정밀도와 F1 은 미리 찍어 둘게요.
-print("정밀도:", round(precision_score(y, pred), 3), "/ F1:", round(f1_score(y, pred), 3))  # 0.65 / 0.559
+# [예제 2] 같은 채점 도구는 '소리로 이상 찾기(이상탐지)' 에도 그대로 써요.
+#   설비 소리 800줄(28_mimii_features_sample.csv). label 이 정답(1 = 이상).
+#   IsolationForest 는 '튀는 줄' 을 -1 로 표시하는 모델이에요(18단원). -1 을 1(이상)로 바꿔서 채점합니다.
+sound = pd.read_csv(dp("28_mimii_features_sample.csv"))
+iso_pred = (IsolationForest(contamination=0.1, random_state=42)
+            .fit_predict(sound[["rms", "spectral_centroid", "zero_crossing_rate"]]) == -1).astype(int)
+print("예시(소리): 이상", int(sound["label"].sum()), "개 중 경보", int(iso_pred.sum()), "개 | 재현율",
+      round(recall_score(sound["label"], iso_pred), 3), "· 정밀도", round(precision_score(sound["label"], iso_pred), 3))
+# 173 개 중 경보 80 개 | 재현율 0.254 · 정밀도 0.55  → 경보를 80개만 내라고 했으니(10%) 이상 대부분을 놓쳐요
+
+# 엔진 모델의 정밀도와 F1 은 미리 찍어 둘게요.
+print("정밀도:", round(precision_score(y_test, y_pred), 3), "/ F1:", round(f1_score(y_test, y_pred), 3))  # 0.706 / 0.649
 
 # ---------------------------------------------------------------------
-# 문제 4. y 와 pred 의 재현율을 소수 셋째 자리까지 찍으세요.  (초급, 쓰는 줄: 1줄)
-#   [힌트] 예제의 recall_score(...) 에서 이름만 바꾸기.  손으로 하면 76 ÷ (76 + 79)
-#   [나와야 할 것] 0.49   ← 고장임박의 절반도 못 잡아요. 경보는 65% 믿을 만한데(정밀도), 놓치는 게 많아요.
+# 문제 4. y_test 와 y_pred 의 재현율을 소수 셋째 자리까지 찍으세요.  (초급, 쓰는 줄: 1줄)
+#   [힌트] 예제 1 의 recall_score(...) 에서 이름만 바꾸기.  손으로 하면 36 ÷ (36 + 24)
+#   [나와야 할 것] 0.6   ← 고장임박 10대 중 6대만 잡아요. 경보는 70% 믿을 만한데(정밀도), 놓치는 게 많아요.
 #
 # print(____)                 # ← 여기만 쓰세요
 #
-#   [정답 보기] print(round(recall_score(y, pred), 3))
+#   [정답 보기] print(round(recall_score(y_test, y_pred), 3))
 
 
 # #####################################################################
 # 5장. 임계값 - 기준선을 옮기면 숫자가 바뀐다
 # #####################################################################
 # [설명]
-#   임계값(threshold) = '여기부터 고장이라고 하자' 는 기준선. 지금은 s_11 > 48.1 이에요.
+#   모델은 0/1 만 내는 게 아니라 '고장일 확률'(0 ~ 1)도 낼 수 있어요.  model.predict_proba(X_test)[:, 1]
+#   임계값(threshold) = '이 확률 이상이면 고장이라고 하자' 는 기준선.  (proba >= 기준선).astype(int) 로 0/1 을 만들어요.
 #   기준선을 내리면 → 경보를 더 많이 냄 → 재현율↑(덜 놓침)  정밀도↓(헛경보 늘어남)
 #   기준선을 올리면 → 반대.  둘을 동시에 올리긴 어려워서 '무엇이 더 비싼 실수인가' 로 골라요.
-#   (원본 강의는 모델이 낸 '고장 확률' 에 0.3·0.5·0.7 기준선을 걸어요. 생각하는 법은 똑같아요.)
+#   (.astype(int) 는 True/False 를 1/0 으로 바꿔 줘요)
 
-# [예제] 기준선을 48.2 로 올리면: 경보가 줄어 재현율은 떨어지고 정밀도는 올라가요.
-ex_pred_up = (df["s_11"] > 48.2).astype(int)
-print("예시: 48.2 → 경보", int(ex_pred_up.sum()), "건 | 재현율", round(recall_score(y, ex_pred_up), 3),
-      "· 정밀도", round(precision_score(y, ex_pred_up), 3))  # 49건 | 0.271 · 0.857
+proba = model.predict_proba(X_test)[:, 1]  # 시험 300줄마다 '고장일 확률'
+print("확률 앞 5개:", proba[:5])  # [0.02 0.   0.03 0.76 0.31]
+
+# [예제] 기준선을 0.7 로 올리면: 경보가 줄어 재현율은 떨어지고 정밀도는 올라가요.
+ex_pred_up = (proba >= 0.7).astype(int)
+print("예시: 0.7 → 경보", int(ex_pred_up.sum()), "건 | 재현율", round(recall_score(y_test, ex_pred_up), 3),
+      "· 정밀도", round(precision_score(y_test, ex_pred_up), 3))  # 27건 | 0.383 · 0.852
 
 # ---------------------------------------------------------------------
-# 문제 5. 기준선을 48.0 으로 내린 예측 pred_low 를 만드세요.  (초급, 쓰는 줄: 1줄)
-#   [힌트] 맨 위 pred 만드는 줄에서 48.1 → 48.0
-#   [나와야 할 것] 48.0 → 경보 218 건 | 재현율 0.8 · 정밀도 0.569
-#   읽기: 48.1 일 때(재현율 0.49 · 정밀도 0.65)보다 고장을 훨씬 많이 잡지만, 헛경보도 늘었어요.
+# 문제 5. 기준선을 0.3 으로 내린 예측 pred_03 을 만드세요.  (초급, 쓰는 줄: 1줄)
+#   [힌트] 예제의 ex_pred_up 만드는 줄에서 0.7 → 0.3
+#   [나와야 할 것] 0.3 → 경보 86 건 | 재현율 0.817 · 정밀도 0.57
+#   읽기: 모델 기본 답(y_pred: 재현율 0.6 · 정밀도 0.706)보다 고장을 훨씬 많이 잡지만, 헛경보도 늘었어요.
 #         어느 기준선이 '정답' 인 게 아니라, 놓침과 헛경보 중 무엇이 더 비싼지로 정하는 '정책' 이에요.
 #
-# pred_low = ____             # ← 여기만 쓰세요
-# print("48.0 → 경보", int(pred_low.sum()), "건 | 재현율", round(recall_score(y, pred_low), 3),
-#       "· 정밀도", round(precision_score(y, pred_low), 3))
+# pred_03 = ____              # ← 여기만 쓰세요
+# print("0.3 → 경보", int(pred_03.sum()), "건 | 재현율", round(recall_score(y_test, pred_03), 3),
+#       "· 정밀도", round(precision_score(y_test, pred_03), 3))
 #
-#   [정답 보기] pred_low = (df["s_11"] > 48.0).astype(int)
+#   [정답 보기] pred_03 = (proba >= 0.3).astype(int)

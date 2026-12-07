@@ -294,6 +294,15 @@ todos = ["보고서 초안", "메일 회신", "회의록 정리", "비품 신청
 line = "  우유 ,2,2800"
 
 # TODO: 여기에 코드를 쓰세요
+# rows = line.split(",")
+# result = []
+# for row in rows:
+#     try:
+#         result.append(int(row.strip()))
+#     except:
+#         result.append(row.strip())
+# print(result)
+# print(f"{result[0]} {result[1]}개 x {result[2]}원 = {result[1]*result[2]}원")
 
 
 # ---------------------------------------------------------------------
@@ -323,8 +332,17 @@ line = "  우유 ,2,2800"
 total = 12900 + 8900 + 8200
 member = False
 
-# TODO: 여기에 코드를 쓰세요
 
+# TODO: 여기에 코드를 쓰세요
+# def data(row, member):
+#     if row >= 30000 or member == True:
+
+#         return f"합계 {row}, 결제 금액{row}"
+#     else:
+#         return f"합계 {row}, 결제 금액{row+3000}"
+
+
+# print(data(total, member))
 
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
@@ -354,9 +372,20 @@ member = False
 #
 weight = 10
 
-# TODO: 여기에 코드를 쓰세요
+
+# # TODO: 여기에 코드를 쓰세요
+# def box(weight):
+#     if weight <= 5:
+#         return f"{weight}kg: {3000}"
+#     elif weight <= 10:
+#         return f"{weight}kg: {4500}"
+#     elif weight <= 20:
+#         return f"{weight}kg: {6000}"
+#     else:
+#         return f"접수불가"
 
 
+# print(box(weight))
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    10kg: 4,500원
@@ -384,7 +413,12 @@ weight = 10
 lunches = [8500, 9000, 7500, 12000, 8000, 6500, 11000]
 
 # TODO: 여기에 코드를 쓰세요
-
+# count = 0
+# total = 0
+# for row in lunches:
+#     count += 1
+#     total += row
+# print(f"점심 {count} / 합계 {total}")
 
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
@@ -412,6 +446,11 @@ lunches = [8500, 9000, 7500, 12000, 8000, 6500, 11000]
 raw_names = ["김민수", "", "  이서연 ", "   ", "박지훈 "]
 
 # TODO: 여기에 코드를 쓰세요
+# name = []
+# for row in raw_names:
+#     if row.strip() != "":
+#         name.append(row)
+# print(name)
 
 
 # ---------------------------------------------------------------------
@@ -444,8 +483,11 @@ daily = 4000
 goal = 30000
 
 # TODO: 여기에 코드를 쓰세요
-
-
+# count = 0
+# while saved < goal:
+#     saved += daily
+#     count += 1
+# print(f"{count}일 뒤 {saved}원 ")
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    5일 뒤 30,000원
@@ -472,7 +514,17 @@ goal = 30000
 #  ── 힌트 ── 입력받는 줄도 되풀이 안에 있어야 매번 묻습니다.
 #
 # TODO: 여기에 코드를 쓰세요
+# count = 0
+# total = 0
+# while True:
+#     a = input("금액:")
+#     if a == "끝":
+#         break
+#     else:
+#         count += 1
+#         total += int(a)
 
+# print(f"영수증 {count} / 합계 {total}")
 
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
@@ -508,7 +560,10 @@ goal = 30000
 menu = {"아메리카노": 4500, "라떼": 5000, "녹차": 4800}
 
 # TODO: 여기에 코드를 쓰세요
-
+# print(menu["라떼"])
+# menu["라떼"] = 5500
+# menu["레몬에이드"] = 6000
+# print(menu)
 
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
@@ -535,7 +590,11 @@ menu = {"아메리카노": 4500, "라떼": 5000, "녹차": 4800}
 votes = ["화", "목", "화", "금", "목", "화", "월", "목"]
 
 # TODO: 여기에 코드를 쓰세요
+# date = {}
+# for row in votes:
+#     date[row] = date.get(row, 0) + 1
 
+# print(date)
 
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
@@ -564,8 +623,16 @@ votes = ["화", "목", "화", "금", "목", "화", "월", "목"]
 #  ── 힌트 ── 함수 안에서 print 만 하면 바깥에서 합계를 낼 수 없습니다.
 #
 # TODO: 여기에 코드를 쓰세요
+# data = {"아메리카노": 4500, "라떼": 5000}
 
 
+# def menu(text, count):
+
+#     return f"{text} {count}잔 {data[text]*count - count*300}"
+
+
+# print(menu("아메리카노", 2))
+# print(menu("라떼", 3))
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
 #    아메리카노 2잔: 8,400원
@@ -594,6 +661,16 @@ votes = ["화", "목", "화", "금", "목", "화", "월", "목"]
 #  ── 힌트 ── 읽은 줄 끝에는 줄바꿈 글자가 붙어 있습니다.
 #
 # TODO: 여기에 코드를 쓰세요
+# with open("shopping.txt", "r", encoding="utf-8-sig") as f:
+#     r = f.readlines()
+
+# data = []
+# count = 0
+# for row in r:
+#     count += 1
+#     data.append((count, row.strip()))
+
+# print(data)
 
 
 # ---------------------------------------------------------------------
@@ -627,7 +704,10 @@ people = 23
 per_box = 6
 
 # TODO: 여기에 코드를 쓰세요
-
+# if people % per_box != 0:
+#     print(f"{people//per_box + 1} / 남는 간식 {(people//per_box + 1)*per_box % people}")
+# elif people % per_box == 0:
+#     print(f"{people//per_box} / 남는 간식 {people % per_box}")
 
 # ---------------------------------------------------------------------
 # ^^ 여기까지 치고 실행 -- 이렇게 나오면 맞습니다
@@ -653,6 +733,28 @@ per_box = 6
 #  ── 힌트 ── 파일에서 읽은 수량·단가는 아직 문자열입니다.
 #
 # TODO: 여기에 코드를 쓰세요
+# with open("shopping.txt", "r", encoding="utf-8-sig") as f:
+#     r = f.readlines()
+
+# r_1 = []
+# for row in r:
+#     r_1.append(row.strip())
+
+
+# def data(text):
+#     result = []
+#     for row in text:
+#         result.append(row.split(","))
+
+#     end = []
+#     count = 0
+#     for i in result:
+#         end.append((i[0], int(i[1]) * int(i[2])))
+#         count += int(i[1]) * int(i[2])
+#     return end, count
+
+
+# print(data(r_1))
 
 
 # ---------------------------------------------------------------------

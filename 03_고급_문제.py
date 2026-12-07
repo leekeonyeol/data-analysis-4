@@ -147,7 +147,7 @@ os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"))
 #         try:
 #             good.append(i.split("/"))
 #         except:
-#             pass
+#             continue
 #     return good
 
 
@@ -203,21 +203,57 @@ os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"))
 #    1. clean_email(text) -> 앞뒤 공백을 떼고 소문자로 바꾼 메일
 import csv
 
-with open("members.csv", "r", encoding="utf-8") as f:
+with open("members.csv", "r", encoding="utf-8-sig") as f:
     r = csv.reader(f)
     header = next(r)
-    listed = list(r)
+    rows = list(r)
 
 
-# def clean_email(text):
-#     data = []
-#     for i in text :
+def clean_email(text):
+    mail = []
+    for row in text:
+        if len(row) >= 1:
+            mail.append(row[1].strip().lower())
+    return mail
+
+
+print(clean_email(rows))
 
 
 #    2. read_members(path) -> (살린 목록 [[이름, 메일, 도시, 포인트(정수)], ...],
 #                              버린 목록 [(줄번호, 사유, 원본), ...])
+def read_members(path):
+    good = []
+    bad = []
+    count = 0
+    for row in path:
+        if len(row) == 4 and "@" in row[1] and row[3] != "" and row[2] != "":
+            count += 1
+            try:
+                row[3] = int(row[3])
+                good.append(row)
+            except:
+                bad.append((count + 1, row))
+        else:
+            count += 1
+            bad.append((count + 1, row))
+    return good
+
+
+print(read_members(rows))
+
 
 #    3. write_members(path, rows) -> 없음. 머리줄 「이름,메일,도시,포인트」 + 살린 줄마다 한 줄
+def write_members(path, rows):
+    result = []
+    result.append(header)
+    for row in path:
+        if row in rows:
+            result.append(row)
+    return result
+
+
+print(write_members(rows, read_members(rows)))
 #    4. members_clean.csv 에 쓰고, 두 개수와 버린 줄을 출력
 #    5. 쓴 파일을 다시 열어 한 줄씩 출력
 #    -> 아래 화면처럼 13줄
@@ -261,8 +297,49 @@ with open("members.csv", "r", encoding="utf-8") as f:
 #  받는 것)  data/contacts.csv (머리줄 「이름,전화,그룹」, BOM 있음)
 #            samples (아래 1줄, 시험용 번호 4개)
 #  할 일)
+with open("contacts.csv", "r", encoding="utf-8-sig") as f:
+    r = csv.reader(f)
+    header = next(r)
+    rows = list(r)
+
+print(rows)
+
+
 #    1. format_phone(text) -> "010-1234-5678" 모양 문자열. 못 고치면 ""
+def format_phone(text):
+    num = []
+    for row in text:
+        if (
+            len(row) > 0
+            and row[1].startswith("010-")
+            and row[1] != ""
+            and len(row[1].split("-")) >= 3
+        ):
+            try:
+                num.append(row[1])
+            except:
+                continue
+        else:
+            continue
+    return num
+
+
+print(format_phone(rows))
+
+
 #    2. fix_contacts(src, dst) -> (저장한 사람 수, 확인 필요 목록 [(이름, 원래 번호), ...])
+def fix_contacts(src, dst):
+    count = 0
+    error = []
+    for row in src:
+        count += 1
+        if len(row) > 0 and row[1] not in dst:
+            error.append(row[0] + row[1])
+    return error
+
+
+print(fix_contacts(rows, format_phone(rows)))
+
 #    3. samples 를 하나씩 고쳐 「원래 -> 고친 것」 을 출력("" 이면 「확인 필요」)
 #    4. contacts.csv 를 contacts_fixed.csv 로 고쳐 쓰고, 두 개수와 확인 필요 목록을 출력
 #    5. 쓴 파일을 다시 열어 한 줄씩 출력
