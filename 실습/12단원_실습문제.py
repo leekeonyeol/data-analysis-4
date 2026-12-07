@@ -1,0 +1,224 @@
+# =====================================================================
+#  12단원 (교재형) - 시계열 데이터와 시간 인덱스: 순서도 데이터다
+# =====================================================================
+# ★ 09·10단원과 같은 방식이에요. 위에서 아래로 읽으면서 순서대로 푸세요.
+#   - 장마다 [설명] → [예제](그대로 실행됨) → [문제]
+#   - 문제 하나에 내가 쓰는 코드는 1~2줄(고급은 3줄까지). 나머지 줄은 미리 써 뒀어요.
+#   - 문제는 5개: 초급 2 · 중급 2 · 고급 1
+#
+# ★ 문제 푸는 법
+#   1) 문제 아래 코드 줄들(빈 `#` 줄 사이)만 선택 → Ctrl + / 로 # 를 한 번에 풀기. [정답 보기] 줄은 선택하지 마세요.
+#   2) `____` 자리만 채웁니다.
+#   3) 실행해서 [나와야 할 것] 과 같으면 다음 문제로!   4) 막히면 [힌트] → [정답 보기]
+#
+# ★ 그림은 이 파일 옆 outputs_12단원 폴더에 png 로 저장됩니다. 열어서 눈으로 확인하세요.
+# ★ matplotlib 이 없으면 `pip install matplotlib`.
+import os
+
+import matplotlib
+
+matplotlib.use("Agg")  # 창을 띄우지 않고 파일로만 그리는 모드 (pyplot 보다 먼저)
+import matplotlib.pyplot as plt
+import pandas as pd
+from matplotlib import font_manager
+
+
+def dp(name):
+    """실행 위치가 어디든 data 폴더를 찾아 주는 도우미 (09·10단원 강의와 같은 함수)"""
+    here = os.path.dirname(os.path.abspath(__file__))
+    for c in (
+        os.path.join("data", name),
+        os.path.join(here, "data", name),
+        os.path.join(here, "..", "data", name),
+    ):
+        if os.path.exists(c):
+            return c
+    return os.path.join("data", name)
+
+
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "outputs_12단원")
+os.makedirs(OUT, exist_ok=True)  # 그림 저장 폴더 만들기 (이미 있으면 그냥 넘어감)
+
+# 한글 글꼴 설정 (안 하면 한글이 □□ 로 깨져요)
+for font_name in ("Malgun Gothic", "AppleGothic", "NanumGothic"):
+    if font_name in {f.name for f in font_manager.fontManager.ttflist}:
+        plt.rcParams["font.family"] = font_name
+        break
+plt.rcParams["axes.unicode_minus"] = False
+
+df = pd.read_csv(dp("20_cmapss_fd001_sample.csv"))  # 엔진 5대 사이클 표 1116줄 26열
+
+# 표 생김새 (빈 칸 0개)
+#    unit_nr      엔진 번호(1~5). 엔진 5대가 한 표에 세로로 쌓여 있어요
+#    time_cycles  작동 회차. '진짜 시각' 이 아니라 '몇 번째 가동이냐'
+#    s_1 ~ s_21   센서 21개 (단위는 파일에 없어서 '기록된 숫자' 로만 봅니다)
+e1 = df[df["unit_nr"] == 1].sort_values("time_cycles").reset_index(drop=True)  # 엔진 1 (192회차)
+
+# ── 시각 표 만들기 (강의의 20_engine01_timestamp_sample.csv 대신) ──
+#   강의 원본의 시각 표 파일이 없어서, 엔진 1 로 똑같은 모양을 직접 만듭니다. (무작위 없음)
+#     · 1회차 = 2024-03-01 00:00, 한 회차 = 한 시간  → 192시간
+#     · 강의 표처럼 10개 회차(11·12·26·41·42·43·78·91·121·122)를 빼서 182줄로 만듭니다 = '측정이 빠진 시각'
+#     · 센서 이름표도 강의 표와 같게: temp_out=s_2, temp_core=s_4, pressure=s_7, vibration=s_11, flow=s_15
+#     · timestamp 는 일부러 '글자' 로 만들어 둡니다. CSV 를 읽으면 시각이 글자로 들어오는 것과 같아요.
+#   (강의 표의 빈 칸 5개는 위치를 알 수 없어서 넣지 않았어요. 이 시각 표는 빈 칸 0개입니다.)
+_gone = [11, 12, 26, 41, 42, 43, 78, 91, 121, 122]
+ts_raw = e1[~e1["time_cycles"].isin(_gone)].copy()
+ts_raw["timestamp"] = (
+    pd.Timestamp("2024-03-01") + pd.to_timedelta(ts_raw["time_cycles"] - 1, unit="h")
+).dt.strftime("%Y-%m-%d %H:%M:%S")
+ts_raw = ts_raw[["timestamp", "s_2", "s_4", "s_7", "s_11", "s_15"]].rename(
+    columns={"s_2": "temp_out", "s_4": "temp_core", "s_7": "pressure", "s_11": "vibration", "s_15": "flow"}
+).reset_index(drop=True)  # 182줄 6열
+
+
+# #####################################################################
+# 1장. 시계열 표 - 순서가 정보다, 대상별로 끊어 본다
+# #####################################################################
+# [설명]
+#   시계열 = 시간 순서대로 쌓인 표. 줄을 섞으면 평균은 같아도 '올라가고 있다' 는 정보가 사라져요.
+#   이 표에는 엔진 5대가 섞여 있어서, 엔진마다 끊어서(unit_nr 별로) 봐야 해요.
+#   df.groupby("열").size() 는 그 열의 값마다 줄이 몇 개인지 세어 줍니다.
+
+# [예제] 섞어도 평균은 같다 → 순서 정보만 사라진다
+_s = pd.Series([80.1, 80.3, 80.6])
+_mixed = _s.sample(frac=1, random_state=0)  # 무작위로 섞기 (seed 고정)
+print("예시: 평균", round(_s.mean(), 2), round(_mixed.mean(), 2))  # 80.33 80.33
+print("예시: 순서", _s.tolist(), _mixed.tolist())  # 원래는 계속 오름, 섞으면 아님
+
+# ---------------------------------------------------------------------
+# 문제 1. (초급) 엔진(unit_nr)마다 회차가 몇 줄인지 세어 cnt 로 만드세요.  (쓰는 줄: 1줄)
+#   [힌트] df.groupby("unit_nr") 뒤에 .size()
+#   [나와야 할 것] {1: 192, 2: 287, 3: 179, 4: 189, 5: 269}   (합 1116 = 전체 줄 수)
+#
+# cnt = ____                  # ← 여기만 쓰세요
+# print(cnt.to_dict())
+#
+#   [정답 보기] cnt = df.groupby("unit_nr").size()
+
+
+# #####################################################################
+# 2장. 글자를 시각으로 - pd.to_datetime 과 .dt
+# #####################################################################
+# [설명]
+#   CSV 에서 읽은 시각은 '글자(str)' 예요. 글자로 정렬하면 "2024-3-10" 이 "2024-3-2" 보다 앞에 와요.
+#   pd.to_datetime(열) 로 바꾸면 진짜 시각(Timestamp)이 되고, .dt.day · .dt.hour 처럼 꺼낼 수 있어요.
+
+# [예제] 글자 정렬 vs 시각 정렬
+_d = pd.Series(["2024-3-10", "2024-3-2"])
+print("예시: 글자로 정렬", sorted(_d.tolist()))  # ['2024-3-10', '2024-3-2']  ← 10일이 앞! (오류 없이 틀림)
+print("예시: 시각으로 정렬", pd.to_datetime(_d).sort_values().dt.day.tolist())  # [2, 10]
+print("예시: 지금 timestamp 첫 칸의 종류 →", type(ts_raw["timestamp"].iloc[0]).__name__)  # str
+
+# ---------------------------------------------------------------------
+# 문제 2. (초급) ts_raw 의 timestamp 열을 시각으로 바꿔서 같은 열에 다시 넣으세요.  (쓰는 줄: 1줄)
+#   [힌트] ts_raw["timestamp"] = pd.to_datetime(...)
+#   [나와야 할 것] Timestamp 8      (종류가 바뀌었고, .dt.day 로 날짜가 8일치인 걸 셀 수 있어요)
+#
+# ____                        # ← 여기만 쓰세요
+# print(type(ts_raw["timestamp"].iloc[0]).__name__, ts_raw["timestamp"].dt.day.nunique())
+#
+#   [정답 보기] ts_raw["timestamp"] = pd.to_datetime(ts_raw["timestamp"])
+
+
+# #####################################################################
+# 3장. 시간 인덱스와 resample - 하루 단위로 다시 묶기
+# #####################################################################
+# [설명]
+#   set_index("timestamp") 로 시각을 행 이름표(인덱스)로 올리면
+#     ts.loc["2024-03-02"]  처럼 날짜만 적어도 그날 줄이 다 골라져요.
+#     ts.resample("D").mean()  은 '하루(D)' 칸으로 다시 묶어 평균을 내요. (시간당이면 "h")
+#   groupby 와 다른 점: resample 은 달력 눈금으로 묶어서, 기록이 없는 날도 칸이 생겨요.
+#   아래 준비 줄은 2장 정답과 같은 일을 따로 해 둔 거예요. (2장을 안 풀어도 3장부터 돌아가게)
+ts = ts_raw.copy()
+ts["timestamp"] = pd.to_datetime(ts["timestamp"])
+ts = ts.set_index("timestamp")
+
+# [예제] .loc 에 날짜 넣기
+print("예시: 3월 2일 줄 수", len(ts.loc["2024-03-02"]))  # 20  ← 24시간인데 20줄! (4시간 빠짐)
+print("예시: 3월 1일 0~2시", ts.loc["2024-03-01 00:00":"2024-03-01 02:00", "temp_out"].tolist())
+
+# ---------------------------------------------------------------------
+# 문제 3. (중급) temp_out 을 하루 단위로 묶은 평균을 소수 둘째 자리로 반올림해 day 로 만드세요.  (쓰는 줄: 1줄)
+#   [힌트] ts["temp_out"] 뒤에 .resample("D")  .mean()  .round(2)
+#   [나와야 할 것] 8 [641.07, 641.34, 641.56, 641.68, 641.84, 642.1, 642.2, 642.35]
+#   [그림 확인] 3_시간당과_일별.png 들쭉날쭉한 시간당 선 위에, 일별 평균 점 8개가 계단처럼 꾸준히 올라가요.
+#              시간당 선만 보면 흔들림에 묻혀서 '오르고 있다' 가 잘 안 보여요. → 묶어 보는 이유
+#
+# day = ____                  # ← 여기만 쓰세요
+# print(len(day), day.tolist())
+# fig, ax = plt.subplots(figsize=(8, 4))
+# ax.plot(ts.index, ts["temp_out"], lw=0.8, alpha=0.5, label="시간당")
+# ax.plot(day.index + pd.Timedelta(hours=12), day, "o-", label="일별 평균")  # 점을 그날 한가운데(12시)에
+# ax.set_title("temp_out 시간당과 일별 평균")
+# ax.legend()
+# fig.tight_layout()
+# fig.savefig(os.path.join(OUT, "3_시간당과_일별.png"))
+# plt.close("all")
+#
+#   [정답 보기] day = ts["temp_out"].resample("D").mean().round(2)
+
+
+# #####################################################################
+# 4장. 간격의 구멍 찾기 - 182줄인데 192시간
+# #####################################################################
+# [설명]
+#   처음 시각 ~ 마지막 시각이 8일 x 24시간 = 192시간인데 줄은 182개. 10시간은 측정이 없어요.
+#   pd.date_range(시작, 끝, freq="h") 로 '있어야 할 시각 명단' 을 만들고,
+#   명단.difference(있는 시각) 로 '명단엔 있는데 표엔 없는' 시각만 골라요.
+
+# [예제] 작은 명단으로 구멍 찾기
+_all = pd.date_range("2024-01-01 00:00", "2024-01-01 04:00", freq="h")  # 0~4시, 5개
+_have = pd.to_datetime(["2024-01-01 00:00", "2024-01-01 01:00", "2024-01-01 04:00"])
+print("예시: 빠진 시각", _all.difference(_have).strftime("%H:%M").tolist())  # ['02:00', '03:00']
+
+# ---------------------------------------------------------------------
+# 문제 4. (중급) 명단 full 은 만들어 뒀어요. ts 에 없는 시각만 missing 으로 고르세요.  (쓰는 줄: 1줄)
+#   [힌트] 예제의 _all → full,  _have → ts.index
+#   [나와야 할 것] 192 10
+#                ['03-01 10:00', '03-01 11:00', '03-02 01:00', '03-02 16:00', '03-02 17:00',
+#                 '03-02 18:00', '03-04 05:00', '03-04 18:00', '03-06 00:00', '03-06 01:00']
+#                (3월 2일에 4개 → 3장 예제의 20줄과 맞아요)
+#
+# full = pd.date_range(ts.index.min(), ts.index.max(), freq="h")
+# missing = ____              # ← 여기만 쓰세요
+# print(len(full), len(missing))
+# print(missing.strftime("%m-%d %H:%M").tolist())
+#
+#   [정답 보기] missing = full.difference(ts.index)
+
+
+# #####################################################################
+# 5장. 변화 추적 - diff 와 급변 구간
+# #####################################################################
+# [설명]
+#   사이클 표(e1)로 돌아와요. 시계열은 '값' 보다 '직전과 얼마나 달라졌나' 가 중요할 때가 많아요.
+#     s.shift(1)   한 칸 아래로 밀기 (직전 값)          s.diff()  = s - s.shift(1)  (직전과의 차이)
+#     s.pct_change() * 100   직전 대비 몇 % 변했나      s.rolling(3).mean()  최근 3개 이동평균
+#   첫 줄은 직전이 없어서 diff 가 NaN 이에요.
+#   '급변' 기준선은 데이터로 정해요: 변화량 크기(절댓값)의 평균 + 2 x 표준편차.
+
+# [예제] shift · diff · pct_change 한눈에
+_x = pd.Series([10.0, 12.0, 11.0, 15.0])
+print("예시: shift ", _x.shift(1).tolist())  # [nan, 10.0, 12.0, 11.0]
+print("예시: diff  ", _x.diff().tolist())  # [nan, 2.0, -1.0, 4.0]
+print("예시: pct % ", (_x.pct_change() * 100).round(1).tolist())  # [nan, 20.0, -8.3, 36.4]
+print("예시: rolling(3)", _x.rolling(3).mean().round(2).tolist())  # [nan, nan, 11.0, 12.67]
+
+# ---------------------------------------------------------------------
+# 문제 5. (고급) 엔진 1 의 s_4 에서 급변 회차를 찾으세요.  (쓰는 줄: 3줄)
+#   ① d   = s_4 의 변화량(diff)
+#   ② th  = d 절댓값의 평균 + 2 x d 절댓값의 표준편차
+#   ③ big = d 절댓값이 th 보다 큰 줄의 time_cycles
+#   [힌트] d.abs() 가 절댓값.  ③ 은 e1["time_cycles"][조건] 모양 (조건으로 줄 고르기)
+#   [나와야 할 것] 10.435 [8, 24, 41, 46, 120, 128, 136, 140, 174]
+#                전반부(1~96) 4 / 후반부(97~192) 5
+#                ★ 9곳뿐이라 "후반부에 급변이 더 많다" 고 말하기엔 근거가 얇아요. 13단원에서 191개를 다 쓰는 법을 배워요.
+#
+# s = e1["s_4"]
+# d = ____                    # ← 여기 ①
+# th = ____                   # ← 여기 ②
+# big = ____                  # ← 여기 ③
+# print(round(th, 3), big.tolist())
+# print("전반부(1~96)", int((big <= 96).sum()), "/ 후반부(97~192)", int((big > 96).sum()))
+#
+#   [정답 보기] d = s.diff()  /  th = d.abs().mean() + 2 * d.abs().std()  /  big = e1["time_cycles"][d.abs() > th]
