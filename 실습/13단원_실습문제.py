@@ -47,13 +47,25 @@ for font_name in ("Malgun Gothic", "AppleGothic", "NanumGothic"):
         break
 plt.rcParams["axes.unicode_minus"] = False
 
-df = pd.read_csv(dp("21_cmapss_fd001_sample.csv"))  # 사이클 표: 엔진 5대 1031줄 10열, 빈 칸 0개
-e1 = df[df["unit_nr"] == 1].sort_values("time_cycles").reset_index(drop=True)  # 엔진 1 (192회차)
-S = ["s_2", "s_3", "s_4", "s_7", "s_11"]  # 이 단원에서 보는 센서 5개 (21_ 표에 든 센서 전부)
+df = pd.read_csv(
+    dp("21_cmapss_fd001_sample.csv")
+)  # 사이클 표: 엔진 5대 1031줄 10열, 빈 칸 0개
+e1 = (
+    df[df["unit_nr"] == 1].sort_values("time_cycles").reset_index(drop=True)
+)  # 엔진 1 (192회차)
+S = [
+    "s_2",
+    "s_3",
+    "s_4",
+    "s_7",
+    "s_11",
+]  # 이 단원에서 보는 센서 5개 (21_ 표에 든 센서 전부)
 
 # 시각 표: 위 표의 엔진 1 을 시각으로 적은 것. 2024-01-01 00:00 부터 한 시간에 한 줄, 192줄, 빠진 시각 없음
 #   parse_dates 로 읽으면서 바로 시각으로 바꾸고(12단원 2장), 시각을 인덱스로 올려요(12단원 3장).
-ts = pd.read_csv(dp("21_engine1_timestamp_sample.csv"), parse_dates=["timestamp"]).set_index("timestamp")
+ts = pd.read_csv(
+    dp("21_engine1_timestamp_sample.csv"), parse_dates=["timestamp"]
+).set_index("timestamp")
 # ★ 12단원의 20_ 표와 이름은 비슷해도 다른 표예요. 엔진 1 의 센서값이 달라서 12단원 숫자와 안 맞아요.
 
 
@@ -67,7 +79,9 @@ ts = pd.read_csv(dp("21_engine1_timestamp_sample.csv"), parse_dates=["timestamp"
 
 # [예제] 손 계산과 맞춰 보기
 _x = pd.Series([10.0, 12.0, 15.0, 14.0, 18.0])
-print("예시: rolling(3)", _x.rolling(3).mean().round(4).tolist())  # [nan, nan, 12.3333, 13.6667, 15.6667]
+print(
+    "예시: rolling(3)", _x.rolling(3).mean().round(4).tolist()
+)  # [nan, nan, 12.3333, 13.6667, 15.6667]
 #   3번째 칸 = (10+12+15)/3 = 12.33,  4번째 칸 = (12+15+14)/3 = 13.67  → 창이 한 칸씩 옆으로
 
 # ---------------------------------------------------------------------
@@ -76,7 +90,8 @@ print("예시: rolling(3)", _x.rolling(3).mean().round(4).tolist())  # [nan, nan
 #   [나와야 할 것] 19 1586.282 1586.282
 #                (NaN 19개 = 창 크기 - 1.  20번째 이동평균 = 앞 20개를 손으로 평균 낸 값과 같아요)
 #
-# ma = ____                   # ← 여기만 쓰세요
+# ma = e1["s_3"].rolling(20).mean()  # ← 여기만 쓰세요
+# print(int(ma.isna().sum()), round(ma.iloc[19], 4), round(e1["s_3"].head(20).mean(), 4))
 # print(int(ma.isna().sum()), round(ma.iloc[19], 4), round(e1["s_3"].head(20).mean(), 4))
 #
 #   [정답 보기] ma = e1["s_3"].rolling(20).mean()
@@ -91,7 +106,13 @@ print("예시: rolling(3)", _x.rolling(3).mean().round(4).tolist())  # [nan, nan
 
 # [예제] s_2 는 오르나 내리나
 _m = e1["s_2"].rolling(20).mean().dropna()
-print("예시: s_2", round(_m.iloc[0], 4), "→", round(_m.iloc[-1], 4), "상승" if _m.iloc[-1] > _m.iloc[0] else "하강")
+print(
+    "예시: s_2",
+    round(_m.iloc[0], 4),
+    "→",
+    round(_m.iloc[-1], 4),
+    "상승" if _m.iloc[-1] > _m.iloc[0] else "하강",
+)
 # 641.3605 → 646.656 상승
 
 # ---------------------------------------------------------------------
@@ -99,7 +120,8 @@ print("예시: s_2", round(_m.iloc[0], 4), "→", round(_m.iloc[-1], 4), "상승
 #   [힌트] 예제 첫 줄에서 "s_2" 만 "s_7" 로
 #   [나와야 할 것] s_7 553.7435 → 550.197 하강      (다섯 센서 중 s_7 만 내려가요. 창을 5~50 으로 바꿔도 판정은 같아요)
 #
-# m7 = ____                   # ← 여기만 쓰세요
+m7 = e1["s_7"].rolling(20).mean().dropna()  # ← 여기만 쓰세요
+print(round(m7.iloc[0], 4), round(m7.iloc[-1], 4))
 # print("s_7", round(m7.iloc[0], 4), "→", round(m7.iloc[-1], 4), "상승" if m7.iloc[-1] > m7.iloc[0] else "하강")
 #
 #   [정답 보기] m7 = e1["s_7"].rolling(20).mean().dropna()
@@ -118,15 +140,21 @@ print("예시: s_2", round(_m.iloc[0], 4), "→", round(_m.iloc[-1], 4), "상승
 #   그림에선 ax.fill_between(x, 아래, 위) 로 '이동평균 ± 2 x 이동표준편차' 띠를, ax.axvline 으로 변화점 세로선을 그려요.
 
 # [예제 1] 4토막 나누기
-print("예시: array_split", [a.tolist() for a in np.array_split(np.arange(1, 9), 4)])  # [[1, 2], [3, 4], [5, 6], [7, 8]]
+print(
+    "예시: array_split", [a.tolist() for a in np.array_split(np.arange(1, 9), 4)]
+)  # [[1, 2], [3, 4], [5, 6], [7, 8]]
 
 # [예제 2] 12단원 5장 다시 재기 - 급변 6곳 대신 변화량 191개 전부로
 #   12단원 표(20_)의 s_11 에서 '급변 6곳 중 5곳이 전반부' 였어요. 191개를 다 쓰면?
 _old = pd.read_csv(dp("20_cmapss_fd001_sample.csv"))
 _o1 = _old[_old["unit_nr"] == 1].sort_values("time_cycles").reset_index(drop=True)
 _d = _o1["s_11"].diff().abs()
-print("예시: 12단원 s_11 변화량 절댓값 평균 - 전반", round(_d[_o1["time_cycles"] <= 96].mean(), 4),
-      "/ 후반", round(_d[_o1["time_cycles"] > 96].mean(), 4))  # 전반 0.1589 / 후반 0.138  ← 후반이 오히려 13% 작아요
+print(
+    "예시: 12단원 s_11 변화량 절댓값 평균 - 전반",
+    round(_d[_o1["time_cycles"] <= 96].mean(), 4),
+    "/ 후반",
+    round(_d[_o1["time_cycles"] > 96].mean(), 4),
+)  # 전반 0.1589 / 후반 0.138  ← 후반이 오히려 13% 작아요
 
 # ---------------------------------------------------------------------
 # 문제 3. (중급) s_11 의 이동표준편차(창 20)를 rs 로, 그 '평소'(NaN 버린 rs 의 앞 50개 평균)를 base 로 만드세요.  (쓰는 줄: 2줄)
@@ -141,8 +169,8 @@ print("예시: 12단원 s_11 변화량 절댓값 평균 - 전반", round(_d[_o1[
 #   [그림 확인] 3_추세와_변동성띠.png 회색 원본 선 위로 이동평균(진한 선)이 오른쪽 위로 올라가고,
 #              맨 오른쪽에서 띠 폭이 확 넓어지고, 빨간 세로선(변화점)이 그 넓어지는 자리에 서면 성공.
 #
-# rs = ____                   # ← 여기 (이동표준편차)
-# base = ____                 # ← 여기 (평소)
+rs = e1["s_11"].rolling(20).std()  # ← 여기 (이동표준편차)
+base = rs.dropna().iloc[:50].mean()  # nan값을 뺀 50개
 # q = np.array_split(rs.dropna().values, 4)
 # qm = [round(float(a.mean()), 4) for a in q]
 # print(qm, round(qm[-1] / qm[0], 2))
@@ -176,7 +204,9 @@ print("예시: 12단원 s_11 변화량 절댓값 평균 - 전반", round(_d[_o1[
 
 # [예제] 음성대조 - 주기 없는 직선
 _line = pd.Series(np.arange(192.0))
-print("예시: 직선의 autocorr(24)", round(_line.autocorr(24), 4))  # 1.0  ← 주기 없는데 1!
+print(
+    "예시: 직선의 autocorr(24)", round(_line.autocorr(24), 4)
+)  # 1.0  ← 주기 없는데 1!
 
 # ---------------------------------------------------------------------
 # 문제 4. (중급) 시각 표 ts 의 s_3 에서 추세를 걷어낸 잔차 res 를 만드세요.  (쓰는 줄: 1줄)
@@ -184,10 +214,10 @@ print("예시: 직선의 autocorr(24)", round(_line.autocorr(24), 4))  # 1.0  �
 #   [나와야 할 것] 원본 0.9617 / 잔차 -0.0837
 #                (원본 0.96 은 '주기' 가 아니라 '추세' 때문. 걷어내면 0 근처 → 하루 주기 없음)
 #
-# s = ts["s_3"]
-# res = ____                  # ← 여기만 쓰세요
-# print("원본", round(s.autocorr(24), 4), "/ 잔차", round(res.autocorr(24), 4))
-#
+s = ts["s_3"]
+res = s - s.rolling(24, center=True).mean()  # ← 여기만 쓰세요
+print("원본", round(s.autocorr(24), 4), "/ 잔차", round(res.autocorr(24), 4))
+# 추세를 빼고 / 잔차를 통해 주기(아침엔 커지고 저녁에 줄어든다는)를 얻기 위함이다.
 #   [정답 보기] res = s - s.rolling(24, center=True).mean()
 
 
@@ -203,7 +233,12 @@ print("예시: 직선의 autocorr(24)", round(_line.autocorr(24), 4))  # 1.0  �
 # [예제] 둘 다 오르기만 하는 두 줄 - 원본 상관 vs 변화량 상관
 _a = pd.Series([1.0, 2.5, 2.0, 4.5, 4.0, 6.0])
 _b = pd.Series([10.0, 10.5, 12.5, 12.0, 14.5, 14.0])
-print("예시: 원본 상관", round(_a.corr(_b), 3), "/ 변화량 상관", round(_a.diff().corr(_b.diff()), 3))
+print(
+    "예시: 원본 상관",
+    round(_a.corr(_b), 3),
+    "/ 변화량 상관",
+    round(_a.diff().corr(_b.diff()), 3),
+)
 # 0.738 / -0.981  ← 원본은 '같이 오름' 으로 높은데, 변화량은 오히려 엇갈려 움직여요
 
 # ---------------------------------------------------------------------
@@ -214,12 +249,13 @@ print("예시: 원본 상관", round(_a.corr(_b), 3), "/ 변화량 상관", roun
 #                |원본 상관| >= 0.8 인 쌍: 10 / 10   |변화량 상관| >= 0.5 인 쌍: 1 / 10
 #                (원본만 보면 10쌍 모두 '단단히 얽혔다' 지만, 추세를 걷어내면 s_2-s_4 한 쌍만 같이 움직여요)
 #
-# c = ____                    # ← 여기 (원본 상관)
-# dc = ____                   # ← 여기 (변화량 상관)
+c = e1[S].corr()  # ← 여기 (원본 상관)
+dc = e1[S].diff().corr()  # ← 여기 (변화량 상관)
 # print("s_2-s_4 원본", round(c.loc["s_2", "s_4"], 4), "/ 변화량", round(dc.loc["s_2", "s_4"], 4))
 # print("s_4-s_7 원본", round(c.loc["s_4", "s_7"], 4), "/ 변화량", round(dc.loc["s_4", "s_7"], 4))
 # up = np.triu_indices(len(S), 1)  # 대각선 위쪽 칸 = 센서 쌍 10개 (같은 쌍을 두 번 세지 않게)
 # print("|원본 상관| >= 0.8 인 쌍:", int((np.abs(c.values[up]) >= 0.8).sum()), "/", len(up[0]),
 #       "  |변화량 상관| >= 0.5 인 쌍:", int((np.abs(dc.values[up]) >= 0.5).sum()), "/", len(up[0]))
 #
+print(c.loc["s_2", "s_4"], dc.loc["s_2", "s_4"])  # 원본의 상관 / 변화량의 상관
 #   [정답 보기] c = e1[S].corr()  /  dc = e1[S].diff().corr()

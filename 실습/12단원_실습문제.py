@@ -46,8 +46,12 @@ for font_name in ("Malgun Gothic", "AppleGothic", "NanumGothic"):
         break
 plt.rcParams["axes.unicode_minus"] = False
 
-df = pd.read_csv(dp("20_cmapss_fd001_sample.csv"))  # 사이클 표: 엔진 5대 1116줄 26열, 빈 칸 0개
-ts_raw = pd.read_csv(dp("20_engine01_timestamp_sample.csv"))  # 시각 표: 엔진 1 을 시각으로 적은 표 182줄 6열, 빈 칸 5개
+df = pd.read_csv(
+    dp("20_cmapss_fd001_sample.csv")
+)  # 사이클 표: 엔진 5대 1116줄 26열, 빈 칸 0개
+ts_raw = pd.read_csv(
+    dp("20_engine01_timestamp_sample.csv")
+)  # 시각 표: 엔진 1 을 시각으로 적은 표 182줄 6열, 빈 칸 5개
 
 # 표 생김새
 #   사이클 표 df
@@ -58,7 +62,9 @@ ts_raw = pd.read_csv(dp("20_engine01_timestamp_sample.csv"))  # 시각 표: 엔�
 #     timestamp    측정 시각. 2024-03-01 00:00 ~ 03-08 23:00, 한 시간에 한 줄 (CSV 라서 '글자' 로 들어와요)
 #     temp_out · temp_core · pressure · vibration · flow   센서 5개 (= 엔진 1 의 s_2 · s_4 · s_7 · s_11 · s_15)
 #     192시간인데 182줄 → 빠진 시각이 있어요(4장).  빈 칸 5개는 pressure 2 · vibration 3
-e1 = df[df["unit_nr"] == 1].sort_values("time_cycles").reset_index(drop=True)  # 엔진 1 (192회차)
+e1 = (
+    df[df["unit_nr"] == 1].sort_values("time_cycles").reset_index(drop=True)
+)  # 엔진 1 (192회차)
 
 
 # #####################################################################
@@ -80,7 +86,10 @@ print("예시: 순서", _s.tolist(), _mixed.tolist())  # 원래는 계속 오름
 #   [힌트] df.groupby("unit_nr") 뒤에 .size()
 #   [나와야 할 것] {1: 192, 2: 287, 3: 179, 4: 189, 5: 269}   (합 1116 = 전체 줄 수)
 #
-# cnt = ____                  # ← 여기만 쓰세요
+cnt = df["unit_nr"].value_counts().sort_index()  # ← 여기만 쓰세요
+print(cnt.to_dict())
+cnt = df.groupby("unit_nr").size()
+print(cnt.to_dict())
 # print(cnt.to_dict())
 #
 #   [정답 보기] cnt = df.groupby("unit_nr").size()
@@ -95,16 +104,26 @@ print("예시: 순서", _s.tolist(), _mixed.tolist())  # 원래는 계속 오름
 
 # [예제] 글자 정렬 vs 시각 정렬
 _d = pd.Series(["2024-3-10", "2024-3-2"])
-print("예시: 글자로 정렬", sorted(_d.tolist()))  # ['2024-3-10', '2024-3-2']  ← 10일이 앞! (오류 없이 틀림)
-print("예시: 시각으로 정렬", pd.to_datetime(_d).sort_values().dt.day.tolist())  # [2, 10]
-print("예시: 지금 timestamp 첫 칸의 종류 →", type(ts_raw["timestamp"].iloc[0]).__name__)  # str
+print(
+    "예시: 글자로 정렬", sorted(_d.tolist())
+)  # ['2024-3-10', '2024-3-2']  ← 10일이 앞! (오류 없이 틀림)
+print(
+    "예시: 시각으로 정렬", pd.to_datetime(_d).sort_values().dt.day.tolist()
+)  # [2, 10]
+print(
+    "예시: 지금 timestamp 첫 칸의 종류 →", type(ts_raw["timestamp"].iloc[0]).__name__
+)  # str
 
 # ---------------------------------------------------------------------
 # 문제 2. (초급) ts_raw 의 timestamp 열을 시각으로 바꿔서 같은 열에 다시 넣으세요.  (쓰는 줄: 1줄)
 #   [힌트] ts_raw["timestamp"] = pd.to_datetime(...)
 #   [나와야 할 것] Timestamp 8      (종류가 바뀌었고, .dt.day 로 날짜가 8일치인 걸 셀 수 있어요)
 #
-# ____                        # ← 여기만 쓰세요
+# ts_raw["timestamp"] = pd.to_datetime(
+#     ts_raw["timestamp"]
+# ).sort_values()  # ← 여기만 쓰세요
+# print(ts_raw["timestamp"].dt.day)
+# print(type(ts_raw["timestamp"].iloc[0]).__name__, ts_raw["timestamp"].dt.day.nunique())
 # print(type(ts_raw["timestamp"].iloc[0]).__name__, ts_raw["timestamp"].dt.day.nunique())
 #
 #   [정답 보기] ts_raw["timestamp"] = pd.to_datetime(ts_raw["timestamp"])
@@ -124,8 +143,13 @@ ts["timestamp"] = pd.to_datetime(ts["timestamp"])
 ts = ts.set_index("timestamp")
 
 # [예제] .loc 에 날짜 넣기
-print("예시: 3월 2일 줄 수", len(ts.loc["2024-03-02"]))  # 20  ← 24시간인데 20줄! (4시간 빠짐)
-print("예시: 3월 1일 0~2시", ts.loc["2024-03-01 00:00":"2024-03-01 02:00", "temp_out"].tolist())
+print(
+    "예시: 3월 2일 줄 수", len(ts.loc["2024-03-02"])
+)  # 20  ← 24시간인데 20줄! (4시간 빠짐)
+print(
+    "예시: 3월 1일 0~2시",
+    ts.loc["2024-03-01 00:00":"2024-03-01 02:00", "temp_out"].tolist(),
+)
 
 # ---------------------------------------------------------------------
 # 문제 3. (중급) temp_out 을 하루 단위로 묶은 평균을 소수 둘째 자리로 반올림해 day 로 만드세요.  (쓰는 줄: 1줄)
@@ -133,13 +157,29 @@ print("예시: 3월 1일 0~2시", ts.loc["2024-03-01 00:00":"2024-03-01 02:00", 
 #   [나와야 할 것] 8 [641.07, 641.34, 641.56, 641.68, 641.84, 642.1, 642.2, 642.35]
 #   [그림 확인] 3_시간당과_일별.png 들쭉날쭉한 시간당 선 위에, 일별 평균 점 8개가 계단처럼 꾸준히 올라가요.
 #              시간당 선만 보면 흔들림에 묻혀서 '오르고 있다' 가 잘 안 보여요. → 묶어 보는 이유
-#
-# day = ____                  # ← 여기만 쓰세요
-# print(len(day), day.tolist())
-# fig, ax = plt.subplots(figsize=(8, 4))
-# ax.plot(ts.index, ts["temp_out"], lw=0.8, alpha=0.5, label="시간당")
-# ax.plot(day.index + pd.Timedelta(hours=12), day, "o-", label="일별 평균")  # 점을 그날 한가운데(12시)에
-# ax.set_title("temp_out 시간당과 일별 평균")
+
+
+day = (
+    ts["temp_out"].resample("D").mean().round(2)
+)  # groupby은 있는 값만 해결, resample은 시계열을 빈 날 없이 일정 간격으로 해결
+print(len(day), day.tolist())
+fig, ax = plt.subplots(figsize=(8, 4))
+ax.plot(
+    ts.index, ts["temp_out"], lw=0.8, alpha=0.5, label="시간당"
+)  # lw = 선 굵기, alpha = 투명도(1 = 불투명)
+ax.plot(
+    day.index + pd.Timedelta(hours=12), day, "o-", label="일별 평균"
+)  # 점을 그날 한가운데(12시)에 맞춰 00시로 데이터가 밀리는 걸 방지
+ax.set_title("temp_out 시간당과 일별 평균")
+ax.legend()
+fig.tight_layout()  # 그래프의 다양한 부분들을 이쁘게 정리 (여백정리)
+fig.savefig(os.path.join(OUT, "3_시간당과_일별.png"))
+plt.close("all")
+
+# day = ts["temp_out"].resample("D").mean().round(2)
+# fig, ax = plt.subplots(figsize= (8,4))
+# ax.plot(ts.index, ts["temp_out"], lw = 0.8, alpha = 0.5, label = "시간당")
+# ax.plot(day.index + pd.Timedelta(hours=12), day, "o-", label = "일별 평균" )
 # ax.legend()
 # fig.tight_layout()
 # fig.savefig(os.path.join(OUT, "3_시간당과_일별.png"))
@@ -163,14 +203,23 @@ print("예시: 3월 1일 0~2시", ts.loc["2024-03-01 00:00":"2024-03-01 02:00", 
 # [예제 1] 작은 명단으로 구멍 찾기
 _all = pd.date_range("2024-01-01 00:00", "2024-01-01 04:00", freq="h")  # 0~4시, 5개
 _have = pd.to_datetime(["2024-01-01 00:00", "2024-01-01 01:00", "2024-01-01 04:00"])
-print("예시: 빠진 시각", _all.difference(_have).strftime("%H:%M").tolist())  # ['02:00', '03:00']
+print(
+    "예시: 빠진 시각", _all.difference(_have).strftime("%H:%M").tolist()
+)  # ['02:00', '03:00'] # strftime("%H:%M") 시간을 원하는 문자열로 돌려줌
 
 # [예제 2] dropna 로 지우면 1시간 간격이 몇 개 남나  (간격 = 인덱스의 diff)
 _one = pd.Timedelta("1h")
 _dropped = ts.dropna()
-print("예시: 줄 수", len(ts), "->", len(_dropped),
-      "/ 1시간 간격", int((pd.Series(ts.index).diff() == _one).sum()), "->",
-      int((pd.Series(_dropped.index).diff() == _one).sum()))  # 182 -> 177 / 175 -> 166  ← 5줄 지웠는데 간격 9개가 깨짐
+print(
+    "예시: 줄 수",
+    len(ts),
+    "->",
+    len(_dropped),
+    "/ 1시간 간격",
+    int((pd.Series(ts.index).diff() == _one).sum()),
+    "->",
+    int((pd.Series(_dropped.index).diff() == _one).sum()),
+)  # 182 -> 177 / 175 -> 166  ← 5줄 지웠는데 간격 9개가 깨짐
 
 # ---------------------------------------------------------------------
 # 문제 4. (중급) 명단 full 은 만들어 뒀어요. ts 에 없는 시각을 missing 으로, 열별 빈 칸 수를 nan 으로 만드세요.  (쓰는 줄: 2줄)
@@ -181,12 +230,12 @@ print("예시: 줄 수", len(ts), "->", len(_dropped),
 #                {'temp_out': 0, 'temp_core': 0, 'pressure': 2, 'vibration': 3, 'flow': 0} 5
 #                (3월 2일에 4개 → 3장 예제의 20줄과 맞아요.  리포트엔 "빈 칸 5개 + 없는 시각 10개" 둘 다 적어요)
 #
-# full = pd.date_range(ts.index.min(), ts.index.max(), freq="h")
-# missing = ____              # ← 여기 (줄이 없는 결측)
-# nan = ____                  # ← 여기 (칸이 빈 결측)
-# print(len(full), len(missing))
-# print(missing.strftime("%m-%d %H:%M").tolist())
-# print(nan.to_dict(), int(nan.sum()))
+full = pd.date_range(ts.index.min(), ts.index.max(), freq="h")  # ts.index는 숫자열
+missing = full.difference(ts.index)  # 측정이 안된 시각을 나타냄
+nan = ts.isna().sum()  # ← 여기 (칸이 빈 결측)
+print(len(full), len(missing))
+print(missing.strftime("%m-%d %H:%M").tolist())
+print(nan.to_dict(), int(nan.sum()))
 #
 #   [정답 보기] missing = full.difference(ts.index)  /  nan = ts.isna().sum()
 
@@ -206,8 +255,12 @@ print("예시: 줄 수", len(ts), "->", len(_dropped),
 _x = pd.Series([10.0, 12.0, 11.0, 15.0])
 print("예시: shift ", _x.shift(1).tolist())  # [nan, 10.0, 12.0, 11.0]
 print("예시: diff  ", _x.diff().tolist())  # [nan, 2.0, -1.0, 4.0]
-print("예시: pct % ", (_x.pct_change() * 100).round(1).tolist())  # [nan, 20.0, -8.3, 36.4]
-print("예시: rolling(3)", _x.rolling(3).mean().round(2).tolist())  # [nan, nan, 11.0, 12.67]
+print(
+    "예시: pct % ", (_x.pct_change() * 100).round(1).tolist()
+)  # [nan, 20.0, -8.3, 36.4]
+print(
+    "예시: rolling(3)", _x.rolling(3).mean().round(2).tolist()
+)  # [nan, nan, 11.0, 12.67]
 
 # ---------------------------------------------------------------------
 # 문제 5. (고급) 엔진 1 의 s_11 에서 급변 회차를 찾으세요.  (쓰는 줄: 3줄)
@@ -220,11 +273,11 @@ print("예시: rolling(3)", _x.rolling(3).mean().round(2).tolist())  # [nan, nan
 #                ★ "뒤로 갈수록 급변이 늘 것" 이라는 예상과 반대예요. 하지만 6곳뿐이라 근거가 얇아요.
 #                  기준선을 2 → 1 배로 낮추면 29곳, 3 배로 올리면 2곳. 13단원에서 191개를 다 쓰는 법을 배워요.
 #
-# s = e1["s_11"]
-# d = ____                    # ← 여기 ①
-# th = ____                   # ← 여기 ②
-# big = ____                  # ← 여기 ③
-# print(round(th, 4), big.tolist())
-# print("전반부(1~96)", int((big <= 96).sum()), "/ 후반부(97~192)", int((big > 96).sum()))
-#
+s = e1["s_11"]
+d = s.diff()  # ← 여기 ①
+th = d.abs().mean() + 2 * d.abs().std()  # ← 여기 ②
+big = e1["time_cycles"][d.abs() > th]  # ← 여기 ③
+print(round(th, 4), big.tolist())
+print("전반부(1~96)", int((big <= 96).sum()), "/ 후반부(97~192)", int((big > 96).sum()))
+
 #   [정답 보기] d = s.diff()  /  th = d.abs().mean() + 2 * d.abs().std()  /  big = e1["time_cycles"][d.abs() > th]

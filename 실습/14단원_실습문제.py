@@ -57,7 +57,9 @@ plt.rcParams["axes.unicode_minus"] = False
 raw = pd.read_csv(dp("22_열처리.csv"), encoding="utf-8-sig")  # 188줄 4열
 raw["timestamp"] = pd.to_datetime(raw["timestamp"])  # STEP 1 글자 -> 시간
 SENSORS = ["제어출력", "소입로온도"]  # 이 단원에서 볼 센서 두 개
-df = raw.set_index("timestamp").sort_index()[SENSORS]  # STEP 2 인덱스로 · STEP 3 시간순 정렬 (파일이 시간순이 아니에요)
+df = raw.set_index("timestamp").sort_index()[
+    SENSORS
+]  # STEP 2 인덱스로 · STEP 3 시간순 정렬 (파일이 시간순이 아니에요)
 print("준비: 기록", len(df), "줄 /", df.index[0], "~", df.index[-1])  # 188 줄
 
 
@@ -71,8 +73,12 @@ print("준비: 기록", len(df), "줄 /", df.index[0], "~", df.index[-1])  # 188
 #   대부분이 10초면 측정 주기는 10초. 20초·80초처럼 크게 벌어진 건 '그 사이에 기록이 빠졌다' 는 뜻이에요.
 
 # [예제]
-_t = pd.to_datetime(["2024-01-01 00:00:00", "2024-01-01 00:00:10", "2024-01-01 00:00:30"])
-print("예시: 간격(초)", _t.to_series().diff().dt.total_seconds().tolist())  # [nan, 10.0, 20.0]
+_t = pd.to_datetime(
+    ["2024-01-01 00:00:00", "2024-01-01 00:00:10", "2024-01-01 00:00:30"]
+)
+print(
+    "예시: 간격(초)", _t.to_series().diff().dt.total_seconds().tolist()
+)  # [nan, 10.0, 20.0] / dt 접근자를 위해 to_series()
 
 # ---------------------------------------------------------------------
 # 문제 1. (초급) df 의 기록 간격을 초 단위로 구해 gaps 로 만드세요.  (쓰는 줄: 1줄)
@@ -81,9 +87,12 @@ print("예시: 간격(초)", _t.to_series().diff().dt.total_seconds().tolist()) 
 #                  간격 187개 중 10초가 169번 → 측정 주기는 10초. 3·5·7·13초 같은 건 시각이 어긋난 기록,
 #                  20초 5번은 기록을 하나 건너뛴 자리, 80초 한 번은 통째로 빈 공백이에요.
 #
-# gaps = ____                 # ← 여기만 쓰세요
-# print(gaps.value_counts().sort_index().to_dict())
-#
+gaps = df.index.to_series().diff().dt.total_seconds()  # ← 여기만 쓰세요
+print(
+    gaps.value_counts().sort_index().to_dict()
+)  # 기록 간격을 초 단위로 구해 빠진 시간대를 추정한다.
+
+
 #   [정답 보기] gaps = df.index.to_series().diff().dt.total_seconds()
 
 
@@ -96,8 +105,12 @@ print("예시: 간격(초)", _t.to_series().diff().dt.total_seconds().tolist()) 
 #   ★ 어긋난 기록(09:05:11 같은)은 눈금(09:05:10)에 딱 맞지 않아서 버려지고, 그 눈금도 NaN 이 돼요.
 
 # [예제]
-_s = pd.Series([1.0, 2.0, 4.0], index=_t)
-print("예시: asfreq", _s.asfreq("10s").tolist())  # [1.0, 2.0, nan, 4.0]  ← 00:00:20 이 빈 칸
+_s = pd.Series(
+    [1.0, 2.0, 4.0], index=_t
+)  # index(지표)에 [1.0, 2.0, 4.0]라는 이름표 부여
+print(
+    "예시: asfreq", _s.asfreq("10s").tolist()
+)  # [1.0, 2.0, nan, 4.0]  ← 00:00:20 이 빈 칸 / _s를 10초 간격으로 해당 눈금에 해당하는 값을 뱉는다.
 
 # ---------------------------------------------------------------------
 # 문제 2. (초급) df 를 10초 격자에 올려 norm 으로 만드세요.  (쓰는 줄: 1줄)
@@ -105,7 +118,11 @@ print("예시: asfreq", _s.asfreq("10s").tolist())  # [1.0, 2.0, nan, 4.0]  ← 
 #                  09:00:00 ~ 09:33:10 에 10초 눈금이 200개라 200줄. 그중 22칸이 빈 칸(값이 올라간 칸은 178)
 #                  원본 188줄 중 10줄은 시각이 눈금에서 어긋나 버려졌어요.
 #
-# norm = ____                 # ← 여기만 쓰세요
+norm = df.asfreq(
+    "10s"
+)  # df는 to_datetime()으로 설정된 숫자를 set_index()하고 sort_index()해서 두 열을 꺼낸 값
+print(norm.to_string())
+print(len(norm))
 # print(len(norm), int(norm["제어출력"].isna().sum()))
 #
 #   [정답 보기] norm = df.asfreq("10s")
@@ -123,7 +140,12 @@ print("예시: asfreq", _s.asfreq("10s").tolist())  # [1.0, 2.0, nan, 4.0]  ← 
 
 # [예제]
 print("예시: resample", _s.resample("10s").mean().tolist())  # [1.0, 2.0, nan, 4.0]
-print("예시: 1분 평균", round(df["제어출력"].resample("1min").mean().iloc[0], 2), "/ 1분 칸 수", len(df.resample("1min").mean()))
+print(
+    "예시: 1분 평균",
+    round(df["제어출력"].resample("1min").mean().iloc[0], 2),
+    "/ 1분 칸 수",
+    len(df.resample("1min").mean()),
+)
 
 # ---------------------------------------------------------------------
 # 문제 3. (중급) df 를 10초 칸으로 resample 해서 평균을 내 r 로 만드세요.  (쓰는 줄: 1줄)
@@ -131,8 +153,9 @@ print("예시: 1분 평균", round(df["제어출력"].resample("1min").mean().il
 #   [나와야 할 것] 200 16
 #                  같은 200칸인데 빈 칸은 16개. asfreq(22개)보다 6칸 적어요 = 어긋난 기록이 칸 안에 들어가 살았어요.
 #
-# r = ____                    # ← 여기만 쓰세요
-# print(len(r), int(r["제어출력"].isna().sum()))
+r = df.resample("10s").mean()  #
+print(r.to_string())
+print(len(r), int(r["제어출력"].isna().sum()))
 #
 #   [정답 보기] r = df.resample("10s").mean()
 
@@ -147,7 +170,9 @@ print("예시: 1분 평균", round(df["제어출력"].resample("1min").mean().il
 
 # [예제]
 print("예시: ffill", _s.asfreq("10s").ffill().tolist())  # [1.0, 2.0, 2.0, 4.0]
-print("예시: 보간", _s.asfreq("10s").interpolate(method="time").tolist())  # [1.0, 2.0, 3.0, 4.0]
+print(
+    "예시: 보간", _s.asfreq("10s").interpolate(method="time").tolist()
+)  # [1.0, 2.0, 3.0, 4.0]
 
 # ---------------------------------------------------------------------
 # 문제 4. (중급) norm 의 빈 칸을 시간 보간으로 채워 restored 로 만드세요.  (쓰는 줄: 1줄)
@@ -156,16 +181,19 @@ print("예시: 보간", _s.asfreq("10s").interpolate(method="time").tolist())  #
 #                  남은 빈 칸 0개. 80초 공백 한가운데(09:10:30)의 제어출력이 앞(0.404)과 뒤(0.43) 사이 값으로 채워졌어요.
 #   [그림 확인] 44_보간복원.png 회색 선 위에 빨간 점(채운 자리) 22개가 찍혀 있으면 성공
 #
-# ____                        # ← 여기만 쓰세요
-# print(int(restored.isna().sum().sum()), round(restored.loc["2024-03-01 09:10:30", "제어출력"], 3))
-# fig, ax = plt.subplots(figsize=(9, 3))
-# ax.plot(restored.index, restored["제어출력"], color="gray", linewidth=1)
-# was_na = norm["제어출력"].isna()  # 원래 빈 칸이었던 자리
-# ax.scatter(restored.index[was_na], restored["제어출력"][was_na], color="red", zorder=3)
-# ax.set_title("제어출력 시간 보간 (빨간 점 = 채운 자리)")
-# fig.tight_layout()
-# fig.savefig(os.path.join(OUT, "44_보간복원.png"))
-# plt.close("all")
+restored = norm.interpolate(method="time")  # ← 여기만 쓰세요
+print(
+    int(restored.isna().sum().sum()),
+    round(restored.loc["2024-03-01 09:10:30", "제어출력"], 3),
+)
+fig, ax = plt.subplots(figsize=(9, 3))
+ax.plot(restored.index, restored["제어출력"], color="gray", linewidth=1)
+was_na = norm["제어출력"].isna()  # 원래 빈 칸이었던 자리
+ax.scatter(restored.index[was_na], restored["제어출력"][was_na], color="red", zorder=3)
+ax.set_title("제어출력 시간 보간 (빨간 점 = 채운 자리)")
+fig.tight_layout()
+fig.savefig(os.path.join(OUT, "44_보간복원.png"))
+plt.close("all")
 #
 #   [정답 보기] restored = norm.interpolate(method="time")
 
@@ -184,7 +212,9 @@ print("예시: 보간", _s.asfreq("10s").interpolate(method="time").tolist())  #
 # [예제]
 _m = pd.Series([False, True, True, False, True])
 _g = (_m != _m.shift()).cumsum()
-print("예시: 묶음번호", _g.tolist(), "/ 덩어리 길이", _m.groupby(_g).sum().tolist())  # [1,2,2,3,4] / [0,2,0,1]
+print(
+    "예시: 묶음번호", _g.tolist(), "/ 덩어리 길이", _m.groupby(_g).sum().tolist()
+)  # [1,2,2,3,4] / [0,2,0,1]
 
 # ---------------------------------------------------------------------
 # 문제 5. (고급) 제어출력 빈 칸의 덩어리 번호(groups), 덩어리 길이(runs), 2칸까지만 채운 값(limited)을 만드세요.  (쓰는 줄: 3줄)
@@ -193,11 +223,17 @@ print("예시: 묶음번호", _g.tolist(), "/ 덩어리 길이", _m.groupby(_g).
 #                  10칸 덩어리는 2칸만 채우고 8칸, 7칸 덩어리는 5칸이 남아요. (8 + 5 = 13)  한 칸짜리 5곳은 다 채워져요.
 #                  ★ 그런데 10칸(09:05:00~09:06:30) 사이엔 어긋난 원본 기록이 9개 있었어요. 진짜 공백은 7칸(80초) 쪽이에요.
 #
-# isna = norm["제어출력"].isna()
-# ____                        # ← 여기 (groups)
-# ____                        # ← 여기 (runs)
-# ____                        # ← 여기 (limited)
-# print("가장 긴 덩어리:", int(runs.max()), "칸 / 길이별 덩어리 수:", runs[runs > 0].value_counts().sort_index().to_dict(),
-#       "/ limit=2 뒤 남은 빈 칸:", int(limited.isna().sum()))
-#
+isna = norm["제어출력"].isna()
+groups = (isna != isna.shift()).cumsum()  # ← 여기 (groups)
+runs = isna.groupby(groups).sum()  # ← 여기 (runs)
+limited = norm["제어출력"].interpolate(limit=2)  # ← 여기 (limited)
+print(
+    "가장 긴 덩어리:",
+    int(runs.max()),
+    "칸 / 길이별 덩어리 수:",
+    runs[runs > 0].value_counts().sort_index().to_dict(),
+    "/ limit=2 뒤 남은 빈 칸:",
+    int(limited.isna().sum()),
+)
+
 #   [정답 보기] groups = (isna != isna.shift()).cumsum()  /  runs = isna.groupby(groups).sum()  /  limited = norm["제어출력"].interpolate(limit=2)
