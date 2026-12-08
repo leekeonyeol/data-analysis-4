@@ -1,0 +1,434 @@
+
+======================================================================
+1. 기본 정보: 행·열·자료형·결측·중복·상수 열
+======================================================================
+행 수: 1055 / 열 수: 48
+자료형별 열 수: {'float64': 34, 'int64': 13, 'str': 1}
+숫자 아닌 열: ['Machining_Process']
+결측 칸 수(전체): 0
+완전 중복 행 수: 0
+Z_OutputPower 열 존재: False
+축별 열 수: {'X': 11, 'Y': 11, 'Z': 10, 'S': 12}
+
+상수 열(값이 하나뿐) 6개:
+   Z_CurrentFeedback          값 = 0 (전부 0)
+   Z_DCBusVoltage             값 = 0 (전부 0)
+   Z_OutputCurrent            값 = 0 (전부 0)
+   Z_OutputVoltage            값 = 0 (전부 0)
+   S_SystemInertia            값 = 16 
+   M_CURRENT_PROGRAM_NUMBER   값 = 1 
+
+속도·가속도 열에서 값이 정확히 4인 비율:
+Z_SetAcceleration       0.973
+Z_SetVelocity           0.915
+Z_ActualVelocity        0.700
+Z_ActualAcceleration    0.655
+S_SetAcceleration       0.641
+Y_SetAcceleration       0.634
+X_SetAcceleration       0.632
+Y_SetVelocity           0.441
+X_SetVelocity           0.267
+Y_ActualVelocity        0.136
+Y_ActualAcceleration    0.121
+X_ActualAcceleration    0.038
+S_SetVelocity           0.029
+X_ActualVelocity        0.019
+S_ActualVelocity        0.009
+S_ActualAcceleration    0.006
+
+분석에 쓰는 숫자 열(상수 열 제외): 41 개
+
+======================================================================
+2. Machining_Process: 행 수와 공정 흐름(순서)
+======================================================================
+Machining_Process
+Layer 2 Up       203
+Layer 3 Up       194
+Layer 1 Up       172
+Layer 1 Down     148
+Layer 3 Down     142
+Layer 2 Down     132
+Prep              30
+Repositioning     25
+end                8
+Starting           1
+
+연속 구간(파일 줄 순서 기준, 행 번호는 0부터):
+           공정  시작행   끝행  행수 이송속도  seq_최소  seq_최대
+     Starting    0    0   1   50       0       0
+         Prep    1   30  30   50       2       9
+   Layer 1 Up   31  202 172    6       2      32
+ Layer 1 Down  203  350 148    6       2      48
+Repositioning  351  362  12   50       2      54
+   Layer 2 Up  363  565 203    6       2      75
+ Layer 2 Down  566  697 132    6       2      89
+Repositioning  698  710  13   50       2      94
+   Layer 3 Up  711  904 194    6       2     115
+ Layer 3 Down  905 1046 142    6       2     130
+          end 1047 1054   8   50     130     132
+
+흐름: Starting -> Prep -> Layer 1 Up -> Layer 1 Down -> Repositioning -> Layer 2 Up -> Layer 2 Down -> Repositioning -> Layer 3 Up -> Layer 3 Down -> end
+M_sequence_number 단조 증가 여부: False
+  앞 줄보다 작아진 줄: 102개, 그 줄의 값 분포: {2: 102}
+  작아진 줄 사이 간격(줄 수) 분포: {10: 77, 11: 21, 8: 1, 15: 1, 14: 1}
+
+======================================================================
+3. 축별 추종 오차 = Actual - Set
+======================================================================
+축           항목      평균     표준편차  평균절대오차  절대오차_95%  최대절대오차  오차0_비율
+X     Position -0.0009   0.2066  0.0427     0.000    1.00  0.9573
+X     Velocity  0.0011   0.6273  0.1806     0.250    7.55  0.0569
+X Acceleration  4.1777 119.0155 52.4562    93.760 1519.00  0.0190
+Y     Position  0.0036   0.0942  0.0243     0.100    1.00  0.8341
+Y     Velocity -0.0274   0.5767  0.1720     0.333    6.20  0.1621
+Y Acceleration  0.4336 106.0806 42.2835    93.700 1631.00  0.1062
+Z     Position  0.0043   0.0834  0.0172     0.100    1.00  0.9384
+Z     Velocity -0.0076   0.6810  0.0832     0.100    8.50  0.7213
+Z Acceleration -0.7626  37.7940  8.9327    33.160  790.50  0.6540
+S     Position -0.4331   1.4515  0.4331     1.000   10.00  0.7137
+S     Velocity  0.0785   1.5844  0.1115     0.200   51.40  0.4464
+S Acceleration  1.0976  33.2083 25.5879    65.400   95.00  0.0057
+
+위치 오차가 '유효숫자 3자리 눈금' 1칸 이하인 줄의 비율 (눈금 = 10^(floor(log10|Set|)-2)):
+  X: 전체 줄 기준 1.0000 / 오차 0 아닌 줄 기준 1.0000  (오차 0 아닌 줄 45개 중 1칸 이하 45개)
+  Y: 전체 줄 기준 0.9905 / 오차 0 아닌 줄 기준 0.9429  (오차 0 아닌 줄 175개 중 1칸 이하 165개)
+  Z: 전체 줄 기준 0.9611 / 오차 0 아닌 줄 기준 0.3692  (오차 0 아닌 줄 65개 중 1칸 이하 24개)
+  S: 전체 줄 기준 0.9280 / 오차 0 아닌 줄 기준 0.7483  (오차 0 아닌 줄 302개 중 1칸 이하 226개)
+
+유효숫자 자리수 분포 (csv 글자 그대로, 값 0은 자리수 0):
+  X_ActualPosition  {1: 1, 2: 74, 3: 980}
+  X_SetPosition     {1: 1, 2: 72, 3: 982}
+  Y_ActualPosition  {1: 4, 2: 123, 3: 879, 4: 49}
+  Y_SetPosition     {1: 3, 2: 111, 3: 889, 4: 52}
+  Z_ActualPosition  {1: 1, 2: 8, 3: 1045, 4: 1}
+  Z_SetPosition     {1: 1, 2: 10, 3: 1043, 4: 1}
+  S_ActualPosition  {1: 4, 2: 42, 3: 576, 4: 433}
+  S_SetPosition     {1: 6, 2: 60, 3: 557, 4: 432}
+  숫자 열 47개 전체 칸 49585개: {0: 4380, 1: 9807, 2: 4832, 3: 27938, 4: 2167, 5: 10, 6: 14, 7: 9, 8: 54, 10: 374}
+  3자리 이하 칸 비율: 0.9470 / 4자리 이상: 0.0530
+
+S 위치 오차 부호: <0 302줄, =0 753줄, >0 0줄 / 0 이하 비율 1.0000 / 오차 0 아닌 줄 중 음수 비율 1.0000
+
+Z 위치 오차 0 아닌 줄의 위치:
+  비가공  n=  64  오차≠0  46줄 (구간 안 비율 0.7188)  평균절대오차 0.2531  최대 1
+  가공   n= 991  오차≠0  19줄 (구간 안 비율 0.0192)  평균절대오차 0.0019  최대 0.1
+  오차≠0 줄 중 비가공 비중: 0.7077
+
+위치 추종 오차의 평균절대오차, 공정별 (행 수 n 포함):
+                       X      Y      Z      S    n
+Machining_Process                                 
+Starting           0.000  0.000  0.000  0.000    1
+Prep               0.100  0.217  0.243  0.000   30
+Layer 1 Up         0.041  0.017  0.001  0.437  172
+Layer 1 Down       0.074  0.025  0.000  0.405  148
+Repositioning      0.040  0.028  0.252  0.400   25
+Layer 2 Up         0.020  0.018  0.000  0.591  203
+Layer 2 Down       0.076  0.020  0.000  0.455  132
+Layer 3 Up         0.015  0.019  0.009  0.395  194
+Layer 3 Down       0.042  0.013  0.000  0.366  142
+end                0.000  0.000  0.325  0.375    8
+
+======================================================================
+4. 주요 변수의 공정별 통계
+======================================================================
+
+[X_CurrentFeedback]
+                   count    mean   std   min  median   max
+Machining_Process                                         
+Starting               1    0.18   NaN  0.18    0.18  0.18
+Prep                  30  -5.906 2.803 -10.9  -6.265  1.17
+Layer 1 Up           172  0.4849 5.253  -8.1   2.085  17.1
+Layer 1 Down         148  -1.173 5.106 -13.2  -3.755  7.82
+Repositioning         25   1.121 6.846 -8.17  0.0391    19
+Layer 2 Up           203  0.1481 4.601 -7.88    0.55  17.5
+Layer 2 Down         132  -1.114 4.947   -17  -3.265   7.9
+Layer 3 Up           194  0.4947 4.372  -7.2    1.12   8.9
+Layer 3 Down         142 -0.8346 4.646 -8.07    -2.7  14.7
+end                    8  -3.131 1.039 -4.23  -3.285 -1.85
+
+[Y_CurrentFeedback]
+                   count   mean    std   min  median   max
+Machining_Process                                         
+Starting               1  0.539    NaN 0.539   0.539 0.539
+Prep                  30 -9.246  3.983 -14.6  -10.08  1.18
+Layer 1 Up           172  2.403  4.598 -8.56   3.485  15.6
+Layer 1 Down         148 -2.576  4.543  -9.7   -4.15  11.7
+Repositioning         25 -1.226  3.977 -10.1   0.237  2.38
+Layer 2 Up           203  2.177  4.527   -11    2.15  26.8
+Layer 2 Down         132 -3.312  4.238  -9.2   -4.59  12.3
+Layer 3 Up           194  1.959  4.538 -8.52    1.93  27.9
+Layer 3 Down         142 -2.431  4.319 -9.07   -3.61  9.19
+end                    8  1.184 0.3741 0.471   1.235  1.69
+
+[S_CurrentFeedback]
+                   count  mean   std    min  median   max
+Machining_Process                                        
+Starting               1 0.524   NaN  0.524   0.524 0.524
+Prep                  30 2.185 10.95 -0.694  0.1175  60.1
+Layer 1 Up           172  22.2 6.453   9.37   21.65    62
+Layer 1 Down         148 20.55 3.144   12.7    20.6  26.2
+Repositioning         25 20.24 3.364     13    19.9  26.6
+Layer 2 Up           203 20.78 3.426   12.2    20.9  28.9
+Layer 2 Down         132 21.05 3.387   14.1   21.25  31.2
+Layer 3 Up           194 21.34 3.537   13.5   21.65  29.9
+Layer 3 Down         142 20.63 3.521   12.6    20.5  31.4
+end                    8 17.37 7.552 0.0819    19.8  24.3
+
+[X_OutputPower]
+                   count      mean       std       min     median       max
+Machining_Process                                                          
+Starting               1 -1.42e-06       NaN -1.42e-06  -1.42e-06 -1.42e-06
+Prep                  30  0.004014  0.001496 -1.44e-05   0.004525   0.00533
+Layer 1 Up           172 0.0007404 0.0005234 -4.96e-05   0.000895   0.00211
+Layer 1 Down         148 0.0007788 0.0005496 -2.33e-05   0.001025   0.00198
+Repositioning         25  0.002494  0.005919  -0.00481   2.76e-06    0.0175
+Layer 2 Up           203 0.0006921 0.0005239  -3.8e-05   0.000849   0.00221
+Layer 2 Down         132 0.0007317 0.0005574 -3.51e-05  0.0009245   0.00193
+Layer 3 Up           194 0.0006778 0.0005261 -2.51e-05  0.0008615   0.00152
+Layer 3 Down         142 0.0006889 0.0005238  -0.00012  0.0009045   0.00155
+end                    8 3.799e-06 2.626e-05 -2.07e-05 -1.035e-05  4.66e-05
+
+[Y_OutputPower]
+                   count      mean       std       min    median      max
+Machining_Process                                                        
+Starting               1  6.43e-07       NaN  6.43e-07  6.43e-07 6.43e-07
+Prep                  30   0.01051  0.004016 -1.54e-06   0.01195   0.0144
+Layer 1 Up           172 0.0005552 0.0006286 -6.24e-05  0.000253  0.00207
+Layer 1 Down         148 0.0005968 0.0006717 -2.46e-05 0.0003165  0.00248
+Repositioning         25   0.00123  0.002629 -8.59e-06  5.04e-07  0.00841
+Layer 2 Up           203 0.0005407 0.0006875 -6.04e-05  0.000158  0.00411
+Layer 2 Down         132 0.0006421 0.0007111 -4.83e-05   0.00033  0.00263
+Layer 3 Up           194 0.0005323 0.0006834 -2.54e-05  6.53e-05  0.00423
+Layer 3 Down         142 0.0006054 0.0006718 -7.25e-05 0.0003225  0.00214
+end                    8 -8.45e-07 4.946e-06 -1.17e-05         0 4.88e-06
+
+[S_OutputPower]
+                   count     mean     std       min   median      max
+Machining_Process                                                    
+Starting               1 6.96e-07     NaN  6.96e-07 6.96e-07 6.96e-07
+Prep                  30 0.001921 0.01052 -1.06e-06        0   0.0576
+Layer 1 Up           172   0.1805 0.03195    0.0746    0.177    0.441
+Layer 1 Down         148   0.1747 0.01881     0.138    0.178    0.211
+Repositioning         25    0.175 0.01826     0.136    0.177    0.205
+Layer 2 Up           203    0.176 0.01911     0.138    0.179    0.214
+Layer 2 Down         132   0.1765 0.02027     0.136    0.179    0.212
+Layer 3 Up           194   0.1792  0.0189     0.131     0.18    0.214
+Layer 3 Down         142    0.176 0.01884     0.134   0.1775    0.213
+end                    8   0.1529 0.06433  0.000977   0.1785    0.192
+
+[S_ActualVelocity]
+                   count  mean     std   min  median   max
+Machining_Process                                         
+Starting               1 4.001     NaN 4.001   4.001 4.001
+Prep                  30 4.191   1.046 3.997       4  9.73
+Layer 1 Up           172 56.79   3.784  19.8    57.3  57.7
+Layer 1 Down         148 57.34 0.08009  57.1    57.3  57.5
+Repositioning         25 57.37 0.06782  57.3    57.4  57.5
+Layer 2 Up           203 57.34 0.07956  57.2    57.3  57.5
+Layer 2 Down         132 57.33 0.08318  57.1    57.3  57.5
+Layer 3 Up           194 57.34 0.07185  57.2    57.4  57.5
+Layer 3 Down         142 57.34 0.07165  57.2    57.3  57.5
+end                    8 57.12  0.7005  55.4   57.35  57.5
+
+[M_CURRENT_FEEDRATE]
+                   count  mean  std  min  median  max
+Machining_Process                                    
+Starting               1    50  NaN   50      50   50
+Prep                  30    50    0   50      50   50
+Layer 1 Up           172     6    0    6       6    6
+Layer 1 Down         148     6    0    6       6    6
+Repositioning         25    50    0   50      50   50
+Layer 2 Up           203     6    0    6       6    6
+Layer 2 Down         132     6    0    6       6    6
+Layer 3 Up           194     6    0    6       6    6
+Layer 3 Down         142     6    0    6       6    6
+end                    8    50    0   50      50   50
+
+스핀들 상태 (전체 줄, 가공 구간 S_ActualVelocity 중앙값 57.3의 95% = 54.43 이상이면 정속, 4±0.01이면 정지):
+col_0              변속   정속  정지
+Machining_Process             
+Starting            0    0   1
+Prep                1    0  29
+Layer 1 Up          4  168   0
+Layer 1 Down        0  148   0
+Repositioning       0   25   0
+Layer 2 Up          0  203   0
+Layer 2 Down        0  132   0
+Layer 3 Up          0  194   0
+Layer 3 Down        0  142   0
+end                 0    8   0
+변속 줄: [30, 31, 32, 33, 34]
+과도 구간(변속 줄 + 직후 정속 1줄): [30, 31, 32, 33, 34, 35]
+   Machining_Process  S_ActualVelocity  S_CurrentFeedback  S_OutputPower
+29              Prep           4.00225            -0.0997         0.0000
+30              Prep           9.73000            60.1000         0.0576
+31        Layer 1 Up          19.80000            56.7000         0.1500
+32        Layer 1 Up          30.30000            54.7000         0.2310
+33        Layer 1 Up          39.90000            62.0000         0.3410
+34        Layer 1 Up          49.90000            59.0000         0.4410
+35        Layer 1 Up          57.70000             9.3700         0.0746
+
+end 구간 (행 1047~1054) 스핀들 값 - 감속이 기록됐는지 확인:
+     Machining_Process  S_ActualVelocity  S_CurrentFeedback  S_OutputPower  S_SetVelocity  Z_ActualPosition
+1047               end              57.4            19.1000       0.190000           57.3              31.6
+1048               end              57.4            16.2000       0.154000           57.3              35.8
+1049               end              57.3            20.6000       0.191000           57.3              41.0
+1050               end              57.4            20.5000       0.179000           57.3              45.8
+1051               end              57.5            15.8000       0.138000           57.3              51.0
+1052               end              57.3            24.3000       0.192000           57.3              56.0
+1053               end              57.3            22.4000       0.178000           57.3              59.5
+1054               end              55.4             0.0819       0.000977            4.0              59.5
+
+Layer 1 Up S_CurrentFeedback 표준편차: 전체 6.453 (n=172) / 과도 구간 뺀 뒤 3.171 (n=167)
+
+가공 구간 안에서 Z가 그 Layer 최저 위치보다 위인 줄 (Z 하강 중 추정):
+  Layer 1 Up    n=172  최저 Z=33.5  위인 줄  1개  행 31~31 (구간 시작행 31)
+  Layer 1 Down  n=148  최저 Z=33.5  위인 줄  0개  - (구간 시작행 203)
+  Layer 2 Up    n=203  최저 Z=32.5  위인 줄 18개  행 363~380 (구간 시작행 363)
+  Layer 2 Down  n=132  최저 Z=32.5  위인 줄  0개  - (구간 시작행 566)
+  Layer 3 Up    n=194  최저 Z=31.5  위인 줄 18개  행 711~728 (구간 시작행 711)
+  Layer 3 Down  n=142  최저 Z=31.5  위인 줄  0개  - (구간 시작행 905)
+
+가공(정상) 줄 = Layer 991 - Z 접근 37 - 과도 5 (겹침 1) = 950
+
+스핀들 신호 비교 (과도 줄 제외, Z 접근 = Z 접근 줄 - 과도 줄):
+                  S_ActualVelocity                      S_CurrentFeedback                    S_OutputPower                      
+                             count  mean median     std             count  mean median   std         count   mean median     std
+가공(정상)                         950 57.33   57.3 0.07915               950 20.95   21.2 3.378           950 0.1768 0.1785 0.01936
+Z 접근                            36 57.34   57.3 0.06522                36 21.63   21.5 3.485            36 0.1804  0.181 0.01718
+Repositioning(정속)               25 57.37   57.4 0.06782                25 20.24   19.9 3.364            25  0.175  0.177 0.01826
+  S_CurrentFeedback  평균 차(가공-Repositioning) 0.7131 / 가공 표준편차 3.378 / 차÷표준편차 0.211
+  S_OutputPower      평균 차(가공-Repositioning) 0.001754 / 가공 표준편차 0.01936 / 차÷표준편차 0.091
+  판정(평균 차 < 0.5×표준편차): 스핀들 신호로는 절삭 부하가 구분되지 않는다
+
+가공(정상) 줄만, 방향별 (Up n=528 / Down n=422) - 줄들은 시계열이라 서로 독립이 아님:
+  X_CurrentFeedback  중앙값 Up 1.645 / Down -3.175 | 평균 Up 0.39 / Down -1.041 | 표준편차 Up 4.874 / Down 4.896 | 평균차 1.431, 평균차÷큰 표준편차 0.292 | Up 양수 비율 0.532, Down 음수 비율 0.566
+  Y_CurrentFeedback  중앙값 Up 3.185 / Down -4.145 | 평균 Up 2.335 / Down -2.758 | 표준편차 Up 4.675 / Down 4.38 | 평균차 5.093, 평균차÷큰 표준편차 1.089 | Up 양수 비율 0.742, Down 음수 비율 0.780
+
+======================================================================
+5. 이상치 후보: |Z| > 3 (열 전체 평균·표준편차 기준)
+======================================================================
+열별 이상치 후보 개수 (0개인 열 생략):
+M_CURRENT_FEEDRATE      64
+Z_ActualVelocity        47
+Z_SetVelocity           46
+S_CurrentFeedback       36
+S_DCBusVoltage          36
+S_OutputPower           34
+S_SetVelocity           33
+S_OutputVoltage         33
+X_OutputCurrent         33
+S_ActualVelocity        32
+Y_ActualVelocity        31
+Y_OutputVoltage         30
+Y_SetVelocity           30
+Y_OutputPower           29
+X_OutputVoltage         22
+X_OutputPower           21
+Z_ActualPosition        19
+Z_SetPosition           19
+Y_ActualAcceleration    17
+Y_SetAcceleration       15
+X_ActualAcceleration    15
+X_ActualPosition        13
+X_SetPosition           13
+X_SetAcceleration       12
+Y_SetPosition           11
+Y_ActualPosition        11
+Z_SetAcceleration       10
+Y_OutputCurrent         10
+X_DCBusVoltage          10
+Z_ActualAcceleration     9
+X_CurrentFeedback        6
+X_ActualVelocity         5
+X_SetVelocity            5
+S_OutputCurrent          5
+S_SetAcceleration        5
+Y_DCBusVoltage           4
+Y_CurrentFeedback        3
+S_ActualAcceleration     1
+
+이상치 후보가 하나라도 있는 행: 106 / 1055
+
+공정별 이상치 후보 행 (n=공정 행 수):
+                     n  후보행  후보행_비율
+Machining_Process                  
+Starting             1    1   1.000
+Prep                30   30   1.000
+Layer 1 Up         172   10   0.058
+Layer 1 Down       148    8   0.054
+Repositioning       25   25   1.000
+Layer 2 Up         203    5   0.025
+Layer 2 Down       132    7   0.053
+Layer 3 Up         194    5   0.026
+Layer 3 Down       142    7   0.049
+end                  8    8   1.000
+
+공정 경계 ±1줄 안의 행: 41개 중 후보 22개 (53.7%)
+그 밖의 행        : 1014개 중 후보 84개 (8.3%)
+
+[5-2] 가공 구간만 (991줄, 그 안의 평균·표준편차 기준, 가공 구간에서 상수인 열 제외 40열):
+  후보 행: 85 / 991 (8.6%)
+  우연 기대 비율(열 40개 독립·정규 가정, 1-0.9973^40): 10.3%
+  그중 과도 구간 줄: 5 / 5, Z 접근 줄: 37 / 37
+  공정별 후보 행: {'Layer 1 Up': 13, 'Layer 1 Down': 9, 'Layer 2 Up': 25, 'Layer 2 Down': 8, 'Layer 3 Up': 23, 'Layer 3 Down': 7}
+  열별 후보 개수 상위 10:
+Z_ActualVelocity        38
+Z_SetVelocity           37
+Z_ActualAcceleration    25
+Z_ActualPosition        20
+Z_SetPosition           20
+Y_ActualAcceleration    14
+X_ActualAcceleration    12
+Y_SetAcceleration       10
+X_DCBusVoltage           7
+X_SetAcceleration        6
+
+[5-3] 5-2 후보에서 Z 접근·과도 줄을 뺀 나머지: 44 / 950줄 (4.6%)
+  공정별: {'Layer 1 Up': 8, 'Layer 1 Down': 9, 'Layer 2 Up': 7, 'Layer 2 Down': 8, 'Layer 3 Up': 5, 'Layer 3 Down': 7}
+  걸린 열(개수): {'Y_ActualAcceleration': 14, 'X_ActualAcceleration': 12, 'Y_SetAcceleration': 10, 'X_DCBusVoltage': 7, 'X_SetAcceleration': 6, 'Y_DCBusVoltage': 5, 'X_CurrentFeedback': 4, 'X_OutputCurrent': 3, 'Y_CurrentFeedback': 3, 'Y_OutputPower': 3}
+  줄당 걸린 열 수 분포: {1: 30, 2: 7, 3: 5, 4: 2}
+
+[5-4] 가공(정상) 950줄, 연속형 열 25개만 (뺀 열 16개: 값 20종 이하 또는 IQR=0)
+  뺀 열: ['X_SetAcceleration', 'X_OutputCurrent', 'Y_SetAcceleration', 'Y_OutputCurrent', 'Z_ActualPosition', 'Z_ActualVelocity', 'Z_ActualAcceleration', 'Z_SetPosition', 'Z_SetVelocity', 'Z_SetAcceleration', 'S_ActualVelocity', 'S_SetVelocity', 'S_SetAcceleration', 'S_OutputCurrent', 'S_OutputVoltage', 'M_CURRENT_FEEDRATE']
+  평균·표준편차 |Z|>3      후보 행  33 / 950 (3.5%), 우연 기대 6.5% | 상위 열 {'Y_ActualAcceleration': 14, 'X_ActualAcceleration': 12, 'X_DCBusVoltage': 8, 'Y_DCBusVoltage': 5, 'X_CurrentFeedback': 4}
+  중앙값·MAD |Z|>3      후보 행 153 / 950 (16.1%), 우연 기대 6.5% | 상위 열 {'X_OutputVoltage': 70, 'Y_OutputPower': 62, 'Y_ActualAcceleration': 28, 'X_ActualAcceleration': 16, 'X_DCBusVoltage': 11}
+
+참고: IQR이 0이라 IQR 규칙을 쓸 수 없는 열 10개: ['X_SetAcceleration', 'X_OutputCurrent', 'Y_SetAcceleration', 'Z_ActualVelocity', 'Z_ActualAcceleration', 'Z_SetVelocity', 'Z_SetAcceleration', 'S_SetVelocity', 'S_SetAcceleration', 'M_CURRENT_FEEDRATE']
+
+======================================================================
+6. 강한 상관 쌍: |Pearson r| >= 0.9 (상수 열 제외)
+======================================================================
+전체 12쌍 (그중 같은 신호의 Set-Actual 짝 9쌍)
+                  열1                열2      r           비고
+    S_ActualPosition     S_SetPosition 1.0000 Set-Actual 짝
+    Y_ActualPosition     Y_SetPosition 1.0000 Set-Actual 짝
+    Z_ActualPosition     Z_SetPosition 1.0000 Set-Actual 짝
+    X_ActualPosition     X_SetPosition 0.9997 Set-Actual 짝
+    Z_ActualVelocity     Z_SetVelocity 0.9970 Set-Actual 짝
+    Y_ActualVelocity     Y_SetVelocity 0.9959 Set-Actual 짝
+       S_SetVelocity   S_OutputVoltage 0.9947             
+    X_ActualVelocity     X_SetVelocity 0.9943 Set-Actual 짝
+    S_ActualVelocity     S_SetVelocity 0.9851 Set-Actual 짝
+    S_ActualVelocity   S_OutputVoltage 0.9793             
+     Y_OutputVoltage     Y_OutputPower 0.9144             
+Z_ActualAcceleration Z_SetAcceleration 0.9121 Set-Actual 짝
+
+Set-Actual 짝이 아닌 쌍, 줄 범위를 줄여 다시 계산한 r:
+  (A 전체 n=1055 / B Layer n=991 / C Layer-과도 n=986 / D 가공(정상) n=950)
+  S_SetVelocity      ~ S_OutputVoltage    A 0.9947 / B 0.8194 / C 상수-정의안됨 / D 상수-정의안됨
+  S_ActualVelocity   ~ S_OutputVoltage    A 0.9793 / B 0.8107 / C -0.2398 / D -0.2403
+  Y_OutputVoltage    ~ Y_OutputPower      A 0.9144 / B 0.8969 / C 0.8969 / D 0.8974
+  가공(정상) 줄의 S_SetVelocity 값 종류: {57.3: 950}
+
+======================================================================
+7. 그래프 저장
+======================================================================
+저장 폴더: C:\Users\이건열\Desktop\agent\분석\cnc_experiment_01\figs
+   01_공정흐름_축위치.png
+   02_위치추종오차.png
+   03_공정별_스핀들전류_전력.png
+   04_상관히트맵.png
+   05_행별_이상치후보.png
+
+자가 점검 통과

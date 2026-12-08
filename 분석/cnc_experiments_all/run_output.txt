@@ -1,0 +1,318 @@
+======================================================================
+[1] 기본 점검
+  파일 25개, 데이터 행 합계 32048 (헤더 제외)
+  열 48개, 25개 파일 헤더 동일
+  결측 셀 합계: 0
+  축별 DCBusVoltage 평균 (exp01~18 전체 행, 단위 미상): X 0.0660, Y 0.0640, Z 0.0000, S 0.6693
+  축별 DCBusVoltage 평균 (25개 전체 행, 복사·파생본 포함, 참고용): X 0.0642, Y 0.0625, Z 0.0000, S 0.6348
+  25개 전체에서 값이 전부 0인 열: ['Z_CurrentFeedback', 'Z_DCBusVoltage', 'Z_OutputCurrent', 'Z_OutputVoltage']
+  Machining_Process 라벨 빈도(원본 그대로):
+Machining_Process
+    Layer 1 Up       5344
+    Repositioning    4541
+    Layer 2 Up       3853
+    Layer 1 Down     3548
+    Layer 3 Up       3335
+    End              3207
+    Layer 2 Down     3012
+    Layer 3 Down     2805
+    Prep             2394
+    end                 8
+    Starting            1
+======================================================================
+[2] 실험별 요약표 (신호 통계는 실험 전체 행 기준, main_feedrate는 Layer 구간 기준)
+     rows  main_feedrate  main_feedrate_share  main_feedrate_allrows feedrates program_numbers system_inertia  n_process  layer_ratio  S_OutputPower_mean  S_CurrentFeedback_mean  X_poserr_layer_absmean
+exp                                                                                                                                                                                                      
+1    1055              6                1.000                      6      6/50               1             16         10        0.939              0.1719                 20.5088                  0.0414
+2    1668             20                0.899                     20   6/20/50           0/1/4             16          9        0.641              0.0380                  4.0123                  0.0524
+3    1521              6                1.000                      6      6/50               1             15          9        0.705              0.1187                 14.3346                  0.0271
+4     532              6                1.000                      6      6/50               1             16          3        0.727              0.0506                  6.8356                  0.0103
+5     462             20                0.562                      6   6/20/50               1             15          3        0.156              0.0213                  2.8213                  0.0972
+6    1296              6                1.000                      6      6/50               1             17          9        0.799              0.1402                 16.4887                  0.0232
+7     565             20                1.000                     20     20/50               1             17          6        0.579              0.0958                 11.8569                  0.0581
+8     605             20                1.000                     20     20/50               1             15          9        0.681              0.1094                 12.9775                  0.0971
+9     740             15                1.000                     15     15/50               1             15          9        0.845              0.1110                 13.3851                  0.0656
+10   1301             12                1.000                     12     12/50               1             17          9        0.764              0.0741                  9.0706                  0.0211
+11   2314              3                1.000                      3      3/50               1             15          9        0.695              0.1534                 18.2870                  0.0112
+12   2276              3                1.000                      3      3/50               1             17          9        0.665              0.1550                 18.2947                  0.0112
+13   2233              3                1.000                      3      3/50               1             17          9        0.701              0.1558                 18.5302                  0.0185
+14   2332              3                1.000                      3      3/50               1             17          9        0.790              0.1481                 17.7412                  0.0174
+15   1381              6                1.000                      6      6/50               1             17          9        0.557              0.1266                 15.7040                  0.0247
+16    602             20                1.000                     20     20/50               1             17          5        0.354              0.0373                  5.0275                  0.0329
+17   2150              3                1.000                      3      3/50               1             17          9        0.618              0.1575                 18.9288                  0.0181
+18   2253              3                0.947                      3   3/20/50               1             15          9        0.751              0.1519                 18.0402                  0.0189
+19    565             20                1.000                     20     20/50               1             17          6        0.579              0.0958                 11.8569                  0.0352
+20    605             20                1.000                     20     20/50               1             15          9        0.681              0.1094                 12.9775                  0.0704
+21   1668             20                0.899                     20   6/20/50           0/1/4           15.5          9        0.641              0.0380                  4.0123                  0.0309
+22    565             20                1.000                     20     20/50               1             17          6        0.579              0.0958                 11.8569                  0.0321
+23    462             20                0.562                      6   6/20/50               1             16          3        0.156              0.0213                  2.8213                  0.0556
+24   2332              3                1.000                      3      3/50               1             17          9        0.790              0.1481                 17.7412                  0.0174
+25    565             20                1.000                     20     20/50               1             17          6        0.579              0.0958                 11.8569                  0.0352
+
+  [2-1] 공정별 FEEDRATE=50 비율 (exp01~18, end->End 통일)
+                   rows  feed50_ratio
+Machining_Process                    
+End                2593         0.287
+Layer 1 Down       2655         0.245
+Layer 1 Up         4085         0.256
+Layer 2 Down       2528         0.233
+Layer 2 Up         3104         0.176
+Layer 3 Down       2354         0.184
+Layer 3 Up         2794         0.249
+Prep               1795         0.328
+Repositioning      3377         0.285
+Starting              1         1.000
+
+  [2-2] 50 말고 FEEDRATE가 여러 값 섞인 실험: 전체 행 기준 vs Layer 구간 기준 최빈값
+    exp02: 전체 {20: 325, 6: 51} -> 20 / Layer {20: 240, 6: 27} -> 20 (점유율 0.899) [그룹 유지]
+    exp05: 전체 {6: 261, 20: 48} -> 6 / Layer {20: 27, 6: 21} -> 20 (점유율 0.562) [그룹 바뀜]
+    exp18: 전체 {3: 1967, 20: 100} -> 3 / Layer {3: 1443, 20: 80} -> 3 (점유율 0.947) [그룹 유지]
+    exp21: 전체 {20: 325, 6: 51} -> 20 / Layer {20: 240, 6: 27} -> 20 (점유율 0.899) [그룹 유지]
+    exp23: 전체 {6: 261, 20: 48} -> 6 / Layer {20: 27, 6: 21} -> 20 (점유율 0.562) [그룹 바뀜]
+======================================================================
+[3] 중복·유사 실험 판정
+  (a) md5 완전 중복 쌍: [(14, 24), (19, 25)]
+  (b) 행 수가 같은 쌍(완전 중복 제외)의 열별 비교 — 전기 신호 19열 + 메타 5열 + 모션 나머지
+   exp02 vs exp21: 같은 열 23/48 (전기 19/19), 다른 열 25개, 다른 행 1668/1668
+      다른 열: ['X_ActualPosition', 'X_ActualVelocity', 'X_ActualAcceleration', 'X_SetPosition', 'X_SetVelocity', 'X_SetAcceleration', 'Y_ActualPosition', 'Y_ActualVelocity', 'Y_ActualAcceleration', 'Y_SetPosition', 'Y_SetVelocity', 'Y_SetAcceleration', 'Z_ActualPosition', 'Z_ActualVelocity', 'Z_ActualAcceleration', 'Z_SetPosition', 'Z_SetVelocity', 'Z_SetAcceleration', 'S_ActualPosition', 'S_ActualVelocity', 'S_ActualAcceleration', 'S_SetPosition', 'S_SetVelocity', 'S_SetAcceleration', 'S_SystemInertia']
+      X_ActualPosition: |차이| 평균 17.29, 최대 29.00, 상관계수 0.824  (exp02 평균 188.88 / exp21 평균 173.73)
+      Y_ActualPosition: |차이| 평균 26.18, 최대 43.30, 상관계수 0.821  (exp02 평균 142.27 / exp21 평균 119.26)
+      Z_ActualPosition: |차이| 평균 31.50, 최대 46.25, 상관계수 0.826  (exp02 평균 100.25 / exp21 평균 70.77)
+      S_ActualPosition: |차이| 평균 685.99, 최대 2139.50, 상관계수 0.696  (exp02 평균 -140.09 / exp21 평균 -218.62)
+      S_ActualVelocity: |차이| 평균 18.64, 최대 27.25, 상관계수 0.780  (exp02 평균 15.65 / exp21 평균 32.60)
+   exp05 vs exp23: 같은 열 23/48 (전기 19/19), 다른 열 25개, 다른 행 462/462
+      다른 열: ['X_ActualPosition', 'X_ActualVelocity', 'X_ActualAcceleration', 'X_SetPosition', 'X_SetVelocity', 'X_SetAcceleration', 'Y_ActualPosition', 'Y_ActualVelocity', 'Y_ActualAcceleration', 'Y_SetPosition', 'Y_SetVelocity', 'Y_SetAcceleration', 'Z_ActualPosition', 'Z_ActualVelocity', 'Z_ActualAcceleration', 'Z_SetPosition', 'Z_SetVelocity', 'Z_SetAcceleration', 'S_ActualPosition', 'S_ActualVelocity', 'S_ActualAcceleration', 'S_SetPosition', 'S_SetVelocity', 'S_SetAcceleration', 'S_SystemInertia']
+      X_ActualPosition: |차이| 평균 16.22, 최대 27.50, 상관계수 0.767  (exp05 평균 190.90 / exp23 평균 175.75)
+      Y_ActualPosition: |차이| 평균 23.83, 최대 41.80, 상관계수 0.770  (exp05 평균 146.61 / exp23 평균 123.77)
+      Z_ActualPosition: |차이| 평균 28.08, 최대 44.65, 상관계수 0.755  (exp05 평균 105.88 / exp23 평균 80.88)
+      S_ActualPosition: |차이| 평균 724.53, 최대 1791.00, 상관계수 0.207  (exp05 평균 -1417.87 / exp23 평균 -726.29)
+      S_ActualVelocity: |차이| 평균 15.64, 최대 27.75, 상관계수 0.485  (exp05 평균 9.22 / exp23 평균 21.60)
+   exp07 vs exp19: 같은 열 24/48 (전기 19/19), 다른 열 24개, 다른 행 565/565
+      다른 열: ['X_ActualPosition', 'X_ActualVelocity', 'X_ActualAcceleration', 'X_SetPosition', 'X_SetVelocity', 'X_SetAcceleration', 'Y_ActualPosition', 'Y_ActualVelocity', 'Y_ActualAcceleration', 'Y_SetPosition', 'Y_SetVelocity', 'Y_SetAcceleration', 'Z_ActualPosition', 'Z_ActualVelocity', 'Z_ActualAcceleration', 'Z_SetPosition', 'Z_SetVelocity', 'Z_SetAcceleration', 'S_ActualPosition', 'S_ActualVelocity', 'S_ActualAcceleration', 'S_SetPosition', 'S_SetVelocity', 'S_SetAcceleration']
+      X_ActualPosition: |차이| 평균 11.43, 최대 28.50, 상관계수 0.892  (exp07 평균 174.77 / exp19 평균 166.52)
+      Y_ActualPosition: |차이| 평균 16.70, 최대 42.80, 상관계수 0.889  (exp07 평균 120.28 / exp19 평균 107.45)
+      Z_ActualPosition: |차이| 평균 20.55, 최대 45.75, 상관계수 0.894  (exp07 평균 74.44 / exp19 평균 58.19)
+      S_ActualPosition: |차이| 평균 623.16, 최대 1665.00, 상관계수 0.400  (exp07 평균 -513.23 / exp19 평균 -349.05)
+      S_ActualVelocity: |차이| 평균 13.76, 최대 26.75, 상관계수 0.814  (exp07 평균 32.07 / exp19 평균 41.62)
+   exp07 vs exp22: 같은 열 24/48 (전기 19/19), 다른 열 24개, 다른 행 565/565
+      다른 열: ['X_ActualPosition', 'X_ActualVelocity', 'X_ActualAcceleration', 'X_SetPosition', 'X_SetVelocity', 'X_SetAcceleration', 'Y_ActualPosition', 'Y_ActualVelocity', 'Y_ActualAcceleration', 'Y_SetPosition', 'Y_SetVelocity', 'Y_SetAcceleration', 'Z_ActualPosition', 'Z_ActualVelocity', 'Z_ActualAcceleration', 'Z_SetPosition', 'Z_SetVelocity', 'Z_SetAcceleration', 'S_ActualPosition', 'S_ActualVelocity', 'S_ActualAcceleration', 'S_SetPosition', 'S_SetVelocity', 'S_SetAcceleration']
+      X_ActualPosition: |차이| 평균 11.64, 최대 28.50, 상관계수 0.960  (exp07 평균 174.77 / exp22 평균 165.78)
+      Y_ActualPosition: |차이| 평균 18.50, 최대 42.80, 상관계수 0.948  (exp07 평균 120.28 / exp22 평균 105.72)
+      Z_ActualPosition: |차이| 평균 21.36, 최대 45.75, 상관계수 0.986  (exp07 평균 74.44 / exp22 평균 55.03)
+      S_ActualPosition: |차이| 평균 542.35, 최대 1650.00, 상관계수 0.451  (exp07 평균 -513.23 / exp22 평균 -299.05)
+      S_ActualVelocity: |차이| 평균 14.34, 최대 26.75, 상관계수 0.901  (exp07 평균 32.07 / exp22 평균 43.73)
+   exp08 vs exp20: 같은 열 24/48 (전기 19/19), 다른 열 24개, 다른 행 605/605
+      다른 열: ['X_ActualPosition', 'X_ActualVelocity', 'X_ActualAcceleration', 'X_SetPosition', 'X_SetVelocity', 'X_SetAcceleration', 'Y_ActualPosition', 'Y_ActualVelocity', 'Y_ActualAcceleration', 'Y_SetPosition', 'Y_SetVelocity', 'Y_SetAcceleration', 'Z_ActualPosition', 'Z_ActualVelocity', 'Z_ActualAcceleration', 'Z_SetPosition', 'Z_SetVelocity', 'Z_SetAcceleration', 'S_ActualPosition', 'S_ActualVelocity', 'S_ActualAcceleration', 'S_SetPosition', 'S_SetVelocity', 'S_SetAcceleration']
+      X_ActualPosition: |차이| 평균 11.54, 최대 28.50, 상관계수 0.717  (exp08 평균 164.26 / exp20 평균 164.66)
+      Y_ActualPosition: |차이| 평균 16.51, 최대 42.80, 상관계수 0.731  (exp08 평균 105.76 / exp20 평균 106.09)
+      Z_ActualPosition: |차이| 평균 19.01, 최대 45.65, 상관계수 0.693  (exp08 평균 58.82 / exp20 평균 58.42)
+      S_ActualPosition: |차이| 평균 862.44, 최대 2095.00, 상관계수 0.844  (exp08 평균 468.63 / exp20 평균 -298.46)
+      S_ActualVelocity: |차이| 평균 14.77, 최대 26.80, 상관계수 0.650  (exp08 평균 34.98 / exp20 평균 35.71)
+   exp19 vs exp22: 같은 열 24/48 (전기 19/19), 다른 열 24개, 다른 행 565/565
+      다른 열: ['X_ActualPosition', 'X_ActualVelocity', 'X_ActualAcceleration', 'X_SetPosition', 'X_SetVelocity', 'X_SetAcceleration', 'Y_ActualPosition', 'Y_ActualVelocity', 'Y_ActualAcceleration', 'Y_SetPosition', 'Y_SetVelocity', 'Y_SetAcceleration', 'Z_ActualPosition', 'Z_ActualVelocity', 'Z_ActualAcceleration', 'Z_SetPosition', 'Z_SetVelocity', 'Z_SetAcceleration', 'S_ActualPosition', 'S_ActualVelocity', 'S_ActualAcceleration', 'S_SetPosition', 'S_SetVelocity', 'S_SetAcceleration']
+      X_ActualPosition: |차이| 평균 5.70, 최대 28.50, 상관계수 0.841  (exp19 평균 166.52 / exp22 평균 165.78)
+      Y_ActualPosition: |차이| 평균 7.16, 최대 42.80, 상관계수 0.873  (exp19 평균 107.45 / exp22 평균 105.72)
+      Z_ActualPosition: |차이| 평균 5.07, 최대 45.75, 상관계수 0.879  (exp19 평균 58.19 / exp22 평균 55.03)
+      S_ActualPosition: |차이| 평균 726.56, 최대 1805.00, 상관계수 0.190  (exp19 평균 -349.05 / exp22 평균 -299.05)
+      S_ActualVelocity: |차이| 평균 4.24, 최대 26.75, 상관계수 0.760  (exp19 평균 41.62 / exp22 평균 43.73)
+  (c) 파생 구조 확인: 다른 열이 '(원본 + 01~18 중 한 실험의 앞 N행) / 2' 와 일치하는지 (허용오차 1e-6)
+   exp21 = exp02의 전기·메타 열 그대로 + 모션 25열은 (exp02 + exp11 앞 1668행)/2 -> 25/25열 일치
+   exp23 = exp05의 전기·메타 열 그대로 + 모션 25열은 (exp05 + exp10 앞 462행)/2 -> 25/25열 일치
+   exp19 = exp07의 전기·메타 열 그대로 + 모션 24열은 (exp07 + exp12 앞 565행)/2 -> 24/24열 일치
+   exp22 = exp07의 전기·메타 열 그대로 + 모션 24열은 (exp07 + exp17 앞 565행)/2 -> 24/24열 일치
+   exp20 = exp08의 전기·메타 열 그대로 + 모션 24열은 (exp08 + exp09 앞 605행)/2 -> 24/24열 일치
+======================================================================
+[3-2] 중단 판정 교차 확인 (exp01~18)
+  근거 4가지: Layer 3 Down 라벨 / M_sequence_number 최대·마지막 / Z 저점 높이 종류 수 / PROGRAM_NUMBER
+     rows  n_process  has_layer3_down  seq_max  seq_last  z_low_levels program_numbers  main_feedrate  label_runs  seq_drops_gt50   tier
+exp                                                                                                                                     
+1    1055         10             True      132       132             3               1              6          11              67     완결
+2    1668          9             True      132         0             3           0/1/4             20          10              24  확인 필요
+3    1521          9             True      134         0             3               1              6          10              70     완결
+4     532          3            False       29         0             1               1              6           3               0  중단 의심
+5     462          3            False       29         0             1               1             20           3               0  중단 의심
+6    1296          9             True      131        87             3               1              6          10              68     완결
+7     565          6            False      106         0             3               1             20           6              17  중단 의심
+8     605          9             True      132         0             3               1             20          10              25     완결
+9     740          9             True      132       124             3               1             15          10              30     완결
+10   1301          9             True      131        96             3               1             12          10              36     완결
+11   2314          9             True      134        36             3               1              3          10             135     완결
+12   2276          9             True      131       106             3               1              3          10             128     완결
+13   2233          9             True      135       123             3               1              3          10             132     완결
+14   2332          9             True      133         7             3               1              3          10             135     완결
+15   1381          9             True      131       108             3               1              6          10              69     완결
+16    602          5            False       52         0             1               1             20           5               1  중단 의심
+17   2150          9             True      132        89             3               1              3          10             134     완결
+18   2253          9             True      132        57             3               1              3          10             134     완결
+  판정 규칙: PROGRAM_NUMBER가 1 하나가 아니면 '확인 필요'. Layer 3 Down이 없고 seq_max < 131(Layer 3 Down 있는 실험의 seq_max 최솟값)이면 '중단 의심'. 나머지는 '완결'
+  주의: label_runs = 라벨 종류 수라서 라벨은 연속 구간이다. 반면 sequence 번호는 행 순서대로 늘지 않는다(seq_drops_gt50 참고). 그래서 seq_last는 근거로 쓰지 않고 seq_max만 쓴다
+  exp04 라벨 누락 가설 확인: seq_max 29 (exp05 29, 완결 최소 131), Z 저점 높이 1종 (exp01 3종)
+    완결: [1, 3, 6, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18]
+    중단 의심: [4, 5, 7, 16]
+    확인 필요: [2]
+======================================================================
+[4] 실험 조건(main_feedrate, Layer 기준)으로 묶은 신호 차이
+  단위: 실험 1개 = 표본 1개. 신호·추종오차는 각 실험 Layer* 구간 평균
+
+  (A 18개 전체, n=18) 그룹별 실험 번호:
+    feedrate 3: n=6 -> [11, 12, 13, 14, 17, 18]
+    feedrate 6: n=5 -> [1, 3, 4, 6, 15]
+    feedrate 12: n=1 -> [10]
+    feedrate 15: n=1 -> [9]
+    feedrate 20: n=5 -> [2, 5, 7, 8, 16]
+  (A 18개 전체) 그룹별 평균 (5개 그룹 모두, 실험 평균들의 평균):
+main_feedrate             3          6          12        15        20
+layer_rows         1592.1667   851.0000   994.0000  625.0000  418.6000
+total_rows         2259.6667  1157.0000  1301.0000  740.0000  780.4000
+X_CurrentFeedback    -0.3643    -0.4542    -1.1924   -0.5870   -0.5825
+Y_CurrentFeedback    -0.2537     0.2507     0.0778   -0.1270    0.1103
+S_CurrentFeedback    18.1786    15.2165     9.2952   14.6631   10.5126
+X_OutputPower         0.0004     0.0007     0.0007    0.0016    0.0015
+Y_OutputPower         0.0004     0.0006     0.0008    0.0015    0.0015
+S_OutputPower         0.1525     0.1256     0.0763    0.1220    0.0859
+S_ActualVelocity     51.3101    42.4917    28.2117   39.0369   28.4928
+X_ActualVelocity      4.1384     4.1537     4.3599    2.1635    3.2934
+Y_ActualVelocity      3.9730     4.3979     4.3226    2.0175    3.9243
+X_poserr_layer        0.0159     0.0253     0.0211    0.0656    0.0675
+Y_poserr_layer        0.0118     0.0181     0.0218    0.0424    0.0367
+Z_poserr_layer        0.0083     0.0118     0.0127    0.0242    0.0280
+S_poserr_layer        0.3910     0.3383     0.1600    0.3695    0.2248
+n_exp                 6.0000     5.0000     1.0000    1.0000    5.0000
+
+  (B 중단의심 제외, n=14) 그룹별 실험 번호:
+    feedrate 3: n=6 -> [11, 12, 13, 14, 17, 18]
+    feedrate 6: n=4 -> [1, 3, 6, 15]
+    feedrate 12: n=1 -> [10]
+    feedrate 15: n=1 -> [9]
+    feedrate 20: n=2 -> [2, 8]
+  (B 중단의심 제외) 그룹별 평균 (5개 그룹 모두, 실험 평균들의 평균):
+main_feedrate             3          6          12        15         20
+layer_rows         1592.1667   967.0000   994.0000  625.0000   740.5000
+total_rows         2259.6667  1313.2500  1301.0000  740.0000  1136.5000
+X_CurrentFeedback    -0.3643    -0.4685    -1.1924   -0.5870    -0.5069
+Y_CurrentFeedback    -0.2537    -0.0036     0.0778   -0.1270    -0.0542
+S_CurrentFeedback    18.1786    17.0723     9.2952   14.6631     9.6185
+X_OutputPower         0.0004     0.0006     0.0007    0.0016     0.0014
+Y_OutputPower         0.0004     0.0006     0.0008    0.0015     0.0011
+S_OutputPower         0.1525     0.1424     0.0763    0.1220     0.0836
+S_ActualVelocity     51.3101    47.8376    28.2117   39.0369    27.7155
+X_ActualVelocity      4.1384     3.9659     4.3599    2.1635     2.8626
+Y_ActualVelocity      3.9730     4.0339     4.3226    2.0175     2.7451
+X_poserr_layer        0.0159     0.0291     0.0211    0.0656     0.0747
+Y_poserr_layer        0.0118     0.0201     0.0218    0.0424     0.0296
+Z_poserr_layer        0.0083     0.0096     0.0127    0.0242     0.0169
+S_poserr_layer        0.3910     0.3772     0.1600    0.3695     0.1803
+n_exp                 6.0000     4.0000     1.0000    1.0000     2.0000
+
+  (C B에서 02까지 제외, n=13) 그룹별 실험 번호:
+    feedrate 3: n=6 -> [11, 12, 13, 14, 17, 18]
+    feedrate 6: n=4 -> [1, 3, 6, 15]
+    feedrate 12: n=1 -> [10]
+    feedrate 15: n=1 -> [9]
+    feedrate 20: n=1 -> [8]
+  (C B에서 02까지 제외) 그룹별 평균 (5개 그룹 모두, 실험 평균들의 평균):
+main_feedrate             3          6          12        15        20
+layer_rows         1592.1667   967.0000   994.0000  625.0000  412.0000
+total_rows         2259.6667  1313.2500  1301.0000  740.0000  605.0000
+X_CurrentFeedback    -0.3643    -0.4685    -1.1924   -0.5870   -0.7924
+Y_CurrentFeedback    -0.2537    -0.0036     0.0778   -0.1270   -0.0606
+S_CurrentFeedback    18.1786    17.0723     9.2952   14.6631   14.6890
+X_OutputPower         0.0004     0.0006     0.0007    0.0016    0.0020
+Y_OutputPower         0.0004     0.0006     0.0008    0.0015    0.0015
+S_OutputPower         0.1525     0.1424     0.0763    0.1220    0.1249
+S_ActualVelocity     51.3101    47.8376    28.2117   39.0369   38.5303
+X_ActualVelocity      4.1384     3.9659     4.3599    2.1635    2.0610
+Y_ActualVelocity      3.9730     4.0339     4.3226    2.0175    2.0310
+X_poserr_layer        0.0159     0.0291     0.0211    0.0656    0.0971
+Y_poserr_layer        0.0118     0.0201     0.0218    0.0424    0.0408
+Z_poserr_layer        0.0083     0.0096     0.0127    0.0242    0.0243
+S_poserr_layer        0.3910     0.3772     0.1600    0.3695    0.2306
+n_exp                 6.0000     4.0000     1.0000    1.0000    1.0000
+
+  그룹 내 표준편차 (A 기준, n=1 그룹은 NaN):
+main_feedrate            3         6   12  15        20
+layer_rows         173.1744  284.9061 NaN NaN  385.3107
+total_rows          65.1665  388.2725 NaN NaN  499.5501
+X_CurrentFeedback    0.1631    0.1534 NaN NaN    0.3107
+Y_CurrentFeedback    0.1661    0.7102 NaN NaN    0.8538
+S_CurrentFeedback    0.5243    4.8865 NaN NaN    3.8750
+X_OutputPower        0.0000    0.0001 NaN NaN    0.0006
+Y_OutputPower        0.0001    0.0001 NaN NaN    0.0007
+S_OutputPower        0.0049    0.0441 NaN NaN    0.0314
+S_ActualVelocity     1.9950   13.6561 NaN NaN    8.6386
+X_ActualVelocity     1.1226    0.9758 NaN NaN    1.0773
+Y_ActualVelocity     1.1490    1.1483 NaN NaN    1.4676
+X_poserr_layer       0.0037    0.0111 NaN NaN    0.0286
+Y_poserr_layer       0.0015    0.0046 NaN NaN    0.0126
+Z_poserr_layer       0.0028    0.0074 NaN NaN    0.0185
+S_poserr_layer       0.0285    0.1003 NaN NaN    0.0565
+
+  main_feedrate와의 스피어만 상관: 3개 버전 나란히 (순열 5000회 양측 p, leave-one-out 최소~최대)
+  다중비교: 버전마다 지표 15개, 전체 45회 검정 -> Bonferroni 기준 p < 0.0033 (버전 내)
+                   A_rho     A_p        A_loo  B_rho     B_p        B_loo  C_rho     C_p        C_loo  Bonf통과         판정
+지표                                                                                                                      
+layer_rows        -0.842  0.0002  -0.91~-0.82 -0.837  0.0008  -0.91~-0.81 -0.907  0.0002  -0.92~-0.88       3  함께 움직임(-)
+total_rows        -0.797  0.0002  -0.88~-0.77 -0.814  0.0006  -0.91~-0.78 -0.907  0.0002  -0.92~-0.88       3  함께 움직임(-)
+X_CurrentFeedback -0.390  0.1060  -0.56~-0.31 -0.371  0.1826  -0.64~-0.25 -0.643  0.0200  -0.77~-0.55       0        불안정
+Y_CurrentFeedback  0.359  0.1400    0.28~0.56  0.491  0.0774    0.44~0.59  0.472  0.0966    0.43~0.61       0        불안정
+S_CurrentFeedback -0.771  0.0006  -0.83~-0.75 -0.786  0.0012  -0.91~-0.74 -0.737  0.0062  -0.90~-0.68       2  함께 움직임(-)
+X_OutputPower      0.926  0.0002    0.92~0.95  0.941  0.0002    0.93~0.95  0.936  0.0002    0.92~0.95       3  함께 움직임(+)
+Y_OutputPower      0.903  0.0002    0.89~0.95  0.906  0.0002    0.89~0.94  0.936  0.0002    0.92~0.95       3  함께 움직임(+)
+S_OutputPower     -0.730  0.0010  -0.79~-0.70 -0.700  0.0076  -0.82~-0.63 -0.634  0.0238  -0.78~-0.57       1  함께 움직임(-)
+S_ActualVelocity  -0.771  0.0004  -0.83~-0.74 -0.746  0.0026  -0.87~-0.68 -0.684  0.0120  -0.84~-0.61       2  함께 움직임(-)
+X_ActualVelocity  -0.475  0.0468  -0.59~-0.40 -0.524  0.0626  -0.67~-0.41 -0.555  0.0518  -0.69~-0.42       0        불안정
+Y_ActualVelocity  -0.116  0.6483  -0.28~-0.00 -0.436  0.1224  -0.57~-0.31 -0.446  0.1224  -0.58~-0.29       0        불안정
+X_poserr_layer     0.829  0.0002    0.81~0.89  0.895  0.0002    0.87~0.93  0.877  0.0002    0.84~0.92       3  함께 움직임(+)
+Y_poserr_layer     0.807  0.0002    0.79~0.87  0.830  0.0006    0.81~0.93  0.930  0.0002    0.91~0.94       3  함께 움직임(+)
+Z_poserr_layer     0.679  0.0030    0.64~0.76  0.547  0.0428    0.45~0.65  0.628  0.0230    0.52~0.78       1  함께 움직임(+)
+S_poserr_layer    -0.699  0.0012  -0.75~-0.66 -0.628  0.0180  -0.74~-0.53 -0.534  0.0648  -0.67~-0.41       1  함께 움직임(-)
+  판정 규칙: 3개 버전 중 2개 이상에서 |rho| >= 0.5, 부호 같음, 순열 p < 0.05 이면 '함께 움직임'. Bonf통과 = Bonferroni(p < 0.0033)를 넘은 버전 수(0~3)
+======================================================================
+[5] 이상 실험 후보 (feedrate 그룹 효과를 뺀 잔차 기준)
+  특성 15개: ['layer_rows', 'total_rows', 'X_CurrentFeedback', 'Y_CurrentFeedback', 'S_CurrentFeedback', 'X_OutputPower', 'Y_OutputPower', 'S_OutputPower', 'S_ActualVelocity', 'X_ActualVelocity', 'Y_ActualVelocity', 'X_poserr_layer', 'Y_poserr_layer', 'Z_poserr_layer', 'S_poserr_layer']
+  기준 집합 = '완결' 실험 [1, 3, 6, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18]
+  잔차 = 값 − (같은 feedrate의 완결 실험 중앙값). 완결 실험이 3개 이상인 그룹 [3, 6]만 판정 (그룹별 완결 수 {3: 6, 6: 4, 12: 1, 15: 1, 20: 1})
+  수정 z = 0.6745*(잔차 − 기준 잔차 중앙값)/기준 잔차 MAD, |z| > 3.5 이면 후보. 중단 의심·확인 필요 실험도 같은 기준값으로 계산해 따로 표시
+   구분  exp  feedrate                특성    잔차z          값  그룹 완결 중앙값
+   완결    1         6        total_rows  -4.16 1055.00000 1338.50000
+   완결    1         6 S_CurrentFeedback   4.85   21.11581   16.17702
+   완결    1         6     S_OutputPower   4.24    0.17728    0.13582
+   완결    1         6    X_poserr_layer   8.87    0.04137    0.02588
+   완결   11         3  Y_ActualVelocity  -5.53    2.63163    4.58877
+   완결   11         3    X_poserr_layer  -3.74    0.01119    0.01772
+   완결   12         3    X_poserr_layer  -3.72    0.01123    0.01772
+   완결   15         6 Y_CurrentFeedback  -4.87   -0.71490    0.15690
+   완결   15         6     Y_OutputPower   4.19    0.00073    0.00059
+   완결   18         3  Y_ActualVelocity  -6.24    2.37786    4.58877
+중단 의심    4         6        layer_rows  -6.40  387.00000 1013.50000
+중단 의심    4         6        total_rows -11.83  532.00000 1338.50000
+중단 의심    4         6 Y_CurrentFeedback   6.20    1.26778    0.15690
+중단 의심    4         6 S_CurrentFeedback  -8.23    7.79316   16.17702
+중단 의심    4         6     Y_OutputPower   7.38    0.00084    0.00059
+중단 의심    4         6     S_OutputPower  -7.91    0.05848    0.13582
+중단 의심    4         6  S_ActualVelocity  -6.30   21.10814   47.03349
+중단 의심    4         6  Y_ActualVelocity   5.15    5.85384    4.02882
+중단 의심    4         6    X_poserr_layer  -8.90    0.01034    0.02588
+중단 의심    4         6    Y_poserr_layer  -9.41    0.01008    0.02025
+중단 의심    4         6    Z_poserr_layer   4.07    0.02093    0.00957
+중단 의심    4         6    S_poserr_layer  -4.31    0.18282    0.36994
+  판정 불가(같은 feedrate 완결 실험 3개 미만): [2, 5, 7, 8, 9, 10, 16]
+  실험별 |잔차z|>기준 특성 개수:
+1      4
+3      0
+4     12
+6      0
+11     2
+12     1
+13     0
+14     0
+15     2
+17     0
+18     1
+======================================================================
+[6] 그래프 저장
+   C:\Users\이건열\Desktop\agent\분석\cnc_experiments_all\figs\01_rows_by_experiment.png
+   C:\Users\이건열\Desktop\agent\분석\cnc_experiments_all\figs\02_process_mix.png
+   C:\Users\이건열\Desktop\agent\분석\cnc_experiments_all\figs\03_feedrate_groups.png
+   C:\Users\이건열\Desktop\agent\분석\cnc_experiments_all\figs\04_near_duplicate_07_19_22.png
+   C:\Users\이건열\Desktop\agent\분석\cnc_experiments_all\figs\05_outlier_zscore.png
