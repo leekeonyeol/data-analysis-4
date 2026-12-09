@@ -1,0 +1,39 @@
+[FD001] 엔진 1대 안 Spearman(cycle, rul) = -1.000 (정의상 -1)
+[FD002] 엔진 1대 안 Spearman(cycle, rul) = -1.000 (정의상 -1)
+[FD003] 엔진 1대 안 Spearman(cycle, rul) = -1.000 (정의상 -1)
+[FD004] 엔진 1대 안 Spearman(cycle, rul) = -1.000 (정의상 -1)
+
+서브셋별 |Spearman| 상위 5 (경보선 0.95):
+subset      feature  abs_spearman_rul  abs_spearman_capped    경보
+ FD001        cycle             0.790                0.781 False
+ FD001  sensor_4_m5             0.753                0.754 False
+ FD001 sensor_15_m5             0.746                0.749 False
+ FD001 sensor_11_m5             0.749                0.749 False
+ FD001 sensor_17_m5             0.741                0.745 False
+subset      feature  abs_spearman_rul  abs_spearman_capped    경보
+ FD002        cycle             0.770                0.761 False
+ FD002  sensor_4_m5             0.755                0.757 False
+ FD002 sensor_11_m5             0.756                0.757 False
+ FD002 sensor_15_m5             0.745                0.748 False
+ FD002 sensor_17_m5             0.734                0.739 False
+subset      feature  abs_spearman_rul  abs_spearman_capped    경보
+ FD003 sensor_11_m5             0.803                0.776 False
+ FD003 sensor_17_m5             0.798                0.769 False
+ FD003  sensor_3_m5             0.794                0.765 False
+ FD003  sensor_4_m5             0.791                0.763 False
+ FD003 sensor_3_m30             0.794                0.760 False
+subset       feature  abs_spearman_rul  abs_spearman_capped    경보
+ FD004  sensor_11_m5             0.767                0.743 False
+ FD004   sensor_4_m5             0.755                0.731 False
+ FD004  sensor_17_m5             0.751                0.731 False
+ FD004   sensor_3_m5             0.740                0.724 False
+ FD004 sensor_17_m30             0.738                0.715 False
+
+cycle 피처:
+subset feature  abs_spearman_rul  abs_spearman_capped    경보
+ FD001   cycle             0.790                0.781 False
+ FD002   cycle             0.770                0.761 False
+ FD003   cycle             0.583                0.592 False
+ FD004   cycle             0.656                0.636 False
+
+경보 걸린 피처: 없음

@@ -1,0 +1,5 @@
+subset                         model  cv_rmse_mean  cv_rmse_std  cv_rmse_with_cycle  skill_with  skill_without  누수 의심(기술점수 절반 넘게 감소)
+ FD001 hgb_lr0.05_leaves15 (cycle 뺌)        14.019        1.029              13.349       0.680          0.664                 False
+ FD002 hgb_lr0.05_leaves15 (cycle 뺌)        17.201        0.710              15.933       0.626          0.596                 False
+ FD003  hgb_lr0.1_leaves15 (cycle 뺌)        14.549        2.244              13.016       0.693          0.656                 False
+ FD004  hgb_lr0.1_leaves15 (cycle 뺌)        15.640        0.728              14.552       0.660          0.634                 False

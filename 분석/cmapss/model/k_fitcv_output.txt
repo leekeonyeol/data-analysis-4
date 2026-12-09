@@ -1,0 +1,41 @@
+fit 행 128042 / 엔진 567 (val·test 안 읽음)
+[FD001] 완료 28s
+[FD002] 완료 72s
+[FD003] 완료 94s
+[FD004] 완료 156s
+자체 점검 통과: HGB·Ridge CV RMSE가 cv_results.csv와 일치 (8줄)
+
+=== K2(a) (HGB - Ridge) CV RMSE 차이, 엔진 단위 부트스트랩 1,000회 SEED 42 (겹 밖 컷 전체를 모아 계산) ===
+subset  engines  cuts  rmse_hgb_pooled  rmse_ridge_pooled   diff  ci_lo  ci_hi  share_diff_ge0
+ FD001       80   400           13.458             18.415 -4.957 -6.059 -3.845             0.0
+ FD002      208  1040           15.955             20.227 -4.272 -5.236 -3.424             0.0
+ FD003       80   400           13.136             17.628 -4.493 -6.184 -2.920             0.0
+ FD004      199   995           14.585             20.527 -5.942 -7.243 -4.600             0.0
+
+=== K2(b) 실험 기록표 진단 줄 (같은 겹, 정답 상한 125) ===
+subset               model  cv_rmse_mean  cv_rmse_std  cv_rmse_uncapped  cv_nasa_mean
+ FD001 hgb_lr0.05_leaves15         13.35         1.71             31.10        282.26
+ FD001               ridge         18.39         0.99             34.26        540.73
+ FD001      hgb_cycle_only         27.83         4.58             41.37       2840.62
+ FD002 hgb_lr0.05_leaves15         15.93         0.84             32.94       1222.75
+ FD002               ridge         20.20         0.90             36.20       1911.98
+ FD002      hgb_cycle_only         28.90         2.15             42.90       8059.97
+ FD003  hgb_lr0.1_leaves15         13.02         1.77             58.06        309.09
+ FD003               ridge         17.58         1.26             59.59        462.21
+ FD003      hgb_cycle_only         34.19         5.18             71.91       8839.47
+ FD004  hgb_lr0.1_leaves15         14.55         1.11             53.99        965.65
+ FD004               ridge         20.46         1.56             57.05       2403.40
+ FD004      hgb_cycle_only         35.45         2.67             67.92      30820.77
+
+=== K1 리드타임 놓침 포함(놓침=0)·제외 (fit CV 겹 밖 엔진, N=3) ===
+subset     model  engines  miss_rate  early_rate  lead_med_excl_miss  lead_med_incl_miss0
+ FD001    AE N=3       80      0.000       0.000                39.0                 39.0
+ FD001 기준 IQR3x3       80      0.000       0.000                30.0                 30.0
+ FD002    AE N=3      208      0.197       0.000                11.0                  6.0
+ FD002 기준 IQR3x3      208      0.000       0.000                32.0                 32.0
+ FD003    AE N=3       80      0.112       0.025                37.0                 33.0
+ FD003 기준 IQR3x3       80      0.000       0.112                47.5                 47.5
+ FD004    AE N=3      199      0.010       0.015                30.0                 30.0
+ FD004 기준 IQR3x3      199      0.000       0.106                48.0                 48.0
+자체 점검 통과: K1 놓침률·제외 중앙값이 cv_ae_results.csv와 일치 (8줄)
+총 164s

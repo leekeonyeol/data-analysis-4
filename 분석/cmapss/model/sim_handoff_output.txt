@@ -1,0 +1,101 @@
+[FD001] 수명 중앙값 199, 복원 조건 0, RUL 궤적 엔진 수 최소 41, 슬라이더 이력 중 학습 범위 밖 행 0
+[FD002] 수명 중앙값 199, 복원 조건 5, RUL 궤적 엔진 수 최소 107, 슬라이더 이력 중 학습 범위 밖 행 0
+[FD003] 수명 중앙값 221, 복원 조건 0, RUL 궤적 엔진 수 최소 41, 슬라이더 이력 중 학습 범위 밖 행 0
+[FD004] 수명 중앙값 230, 복원 조건 5, RUL 궤적 엔진 수 최소 100, 슬라이더 이력 중 학습 범위 밖 행 0
+
+=== 대조 샘플 (rul_pred = 0~125로 자른 값, predict.run_engine 출력) ===
+subset      kind       setting  op_cond  cycle  rul_typical  rul_pred  recon_error  threshold  alarm  out_of_range
+ FD001    열화 진행도            0%        0     31        168.0   121.107        0.024      0.622  False         False
+ FD001    열화 진행도           10%        0     48        151.0   120.119        0.015      0.622  False         False
+ FD001    열화 진행도           20%        0     65        134.0   119.054        0.021      0.622  False         False
+ FD001    열화 진행도           30%        0     81        118.0   114.888        0.014      0.622  False         False
+ FD001    열화 진행도           40%        0     98        101.0   103.579        0.021      0.622  False         False
+ FD001    열화 진행도           50%        0    115         84.0   102.972        0.037      0.622  False         False
+ FD001    열화 진행도           60%        0    132         67.0    77.668        0.067      0.622  False         False
+ FD001    열화 진행도           70%        0    149         50.0    57.896        0.139      0.622  False         False
+ FD001    열화 진행도           80%        0    165         34.0    36.714        0.229      0.622  False         False
+ FD001    열화 진행도           90%        0    182         17.0    18.221        0.668      0.622   True         False
+ FD001    열화 진행도          100%        0    199          0.0     1.362        2.213      0.622   True         False
+ FD001    cycle만  마지막 cycle 31        0     31          NaN   113.763        0.037      0.622  False         False
+ FD001    cycle만  마지막 cycle 73        0     73          NaN    95.329        0.037      0.622  False         False
+ FD001    cycle만 마지막 cycle 115        0    115          NaN   102.972        0.037      0.622  False         False
+ FD001    cycle만 마지막 cycle 238        0    238          NaN   124.291        0.037      0.622  False         False
+ FD001    cycle만 마지막 cycle 362        0    362          NaN   125.000        0.037      0.622  False         False
+ FD001    cycle만 마지막 cycle 412        0    412          NaN   125.000        0.037      0.622  False          True
+ FD001 fit 엔진 실제        unit 1       -1     31        161.0   124.982        0.107      0.622  False         False
+ FD001 fit 엔진 실제        unit 1       -1     96         96.0    93.773        0.138      0.622  False         False
+ FD001 fit 엔진 실제        unit 1       -1    192          0.0     2.039        1.835      0.622   True         False
+ FD001 fit 엔진 실제        unit 4       -1     31        158.0   123.593        0.142      0.622  False         False
+ FD001 fit 엔진 실제        unit 4       -1     94         95.0   100.595        0.116      0.622  False         False
+ FD001 fit 엔진 실제        unit 4       -1    189          0.0     0.557        9.983      0.622   True         False
+ FD002    열화 진행도            0%        5     31        168.0   120.393        0.005      1.086  False         False
+ FD002    열화 진행도           10%        5     48        151.0   120.377        0.006      1.086  False         False
+ FD002    열화 진행도           20%        5     65        134.0   114.764        0.007      1.086  False         False
+ FD002    열화 진행도           30%        5     81        118.0   104.101        0.010      1.086  False         False
+ FD002    열화 진행도           40%        5     98        101.0   101.163        0.022      1.086  False         False
+ FD002    열화 진행도           50%        5    115         84.0    84.424        0.029      1.086  False         False
+ FD002    열화 진행도           60%        5    132         67.0    79.163        0.066      1.086  False         False
+ FD002    열화 진행도           70%        5    149         50.0    55.079        0.088      1.086  False         False
+ FD002    열화 진행도           80%        5    165         34.0    40.318        0.160      1.086  False         False
+ FD002    열화 진행도           90%        5    182         17.0    14.944        0.487      1.086  False         False
+ FD002    열화 진행도          100%        5    199          0.0     1.351        1.643      1.086  False         False
+ FD002    cycle만  마지막 cycle 31        5     31          NaN   117.798        0.029      1.086  False         False
+ FD002    cycle만  마지막 cycle 73        5     73          NaN    96.691        0.029      1.086  False         False
+ FD002    cycle만 마지막 cycle 115        5    115          NaN    84.424        0.029      1.086  False         False
+ FD002    cycle만 마지막 cycle 246        5    246          NaN   104.845        0.029      1.086  False         False
+ FD002    cycle만 마지막 cycle 378        5    378          NaN   108.115        0.029      1.086  False         False
+ FD002    cycle만 마지막 cycle 428        5    428          NaN   108.115        0.029      1.086  False          True
+ FD002 fit 엔진 실제        unit 2       -1     31        238.0   123.909        0.318      1.086  False         False
+ FD002 fit 엔진 실제        unit 2       -1    134        135.0    83.940        0.382      1.086  False         False
+ FD002 fit 엔진 실제        unit 2       -1    269          0.0     3.276        1.989      1.086   True         False
+ FD002 fit 엔진 실제        unit 3       -1     31        175.0   124.158        0.331      1.086  False         False
+ FD002 fit 엔진 실제        unit 3       -1    103        103.0   105.498        0.691      1.086  False         False
+ FD002 fit 엔진 실제        unit 3       -1    206          0.0     1.510        1.231      1.086   True         False
+ FD003    열화 진행도            0%        0     31        190.0   125.000        0.017      0.587  False         False
+ FD003    열화 진행도           10%        0     50        171.0   123.385        0.019      0.587  False         False
+ FD003    열화 진행도           20%        0     69        152.0   124.647        0.009      0.587  False         False
+ FD003    열화 진행도           30%        0     88        133.0   121.038        0.006      0.587  False         False
+ FD003    열화 진행도           40%        0    107        114.0   116.780        0.013      0.587  False         False
+ FD003    열화 진행도           50%        0    126         95.0   104.866        0.025      0.587  False         False
+ FD003    열화 진행도           60%        0    145         76.0    92.351        0.029      0.587  False         False
+ FD003    열화 진행도           70%        0    164         57.0    73.124        0.100      0.587  False         False
+ FD003    열화 진행도           80%        0    183         38.0    40.028        0.316      0.587  False         False
+ FD003    열화 진행도           90%        0    202         19.0    17.073        1.029      0.587   True         False
+ FD003    열화 진행도          100%        0    221          0.0     1.790        3.104      0.587   True         False
+ FD003    cycle만  마지막 cycle 31        0     31          NaN   124.052        0.025      0.587  False         False
+ FD003    cycle만  마지막 cycle 79        0     79          NaN   112.625        0.025      0.587  False         False
+ FD003    cycle만 마지막 cycle 126        0    126          NaN   104.866        0.025      0.587  False         False
+ FD003    cycle만 마지막 cycle 325        0    325          NaN   121.239        0.025      0.587  False         False
+ FD003    cycle만 마지막 cycle 525        0    525          NaN   124.925        0.025      0.587  False         False
+ FD003    cycle만 마지막 cycle 575        0    575          NaN   124.825        0.025      0.587  False          True
+ FD003 fit 엔진 실제        unit 1       -1     31        228.0   125.000        0.146      0.587  False         False
+ FD003 fit 엔진 실제        unit 1       -1    129        130.0   119.958        0.204      0.587  False         False
+ FD003 fit 엔진 실제        unit 1       -1    259          0.0     0.000        2.546      0.587   True         False
+ FD003 fit 엔진 실제        unit 2       -1     31        222.0   125.000        0.161      0.587  False         False
+ FD003 fit 엔진 실제        unit 2       -1    126        127.0   120.108        0.068      0.587  False         False
+ FD003 fit 엔진 실제        unit 2       -1    253          0.0     2.042        6.109      0.587   True         False
+ FD004    열화 진행도            0%        5     31        199.0   125.000        0.012      0.522  False         False
+ FD004    열화 진행도           10%        5     51        179.0   124.249        0.010      0.522  False         False
+ FD004    열화 진행도           20%        5     71        159.0   123.781        0.011      0.522  False         False
+ FD004    열화 진행도           30%        5     91        139.0   121.390        0.013      0.522  False         False
+ FD004    열화 진행도           40%        5    111        119.0   119.394        0.014      0.522  False         False
+ FD004    열화 진행도           50%        5    130        100.0   108.801        0.017      0.522  False         False
+ FD004    열화 진행도           60%        5    150         80.0   101.737        0.023      0.522  False         False
+ FD004    열화 진행도           70%        5    170         60.0    90.355        0.053      0.522  False         False
+ FD004    열화 진행도           80%        5    190         40.0    51.679        0.135      0.522  False         False
+ FD004    열화 진행도           90%        5    210         20.0    25.631        0.529      0.522  False         False
+ FD004    열화 진행도          100%        5    230          0.0     5.370        1.993      0.522   True         False
+ FD004    cycle만  마지막 cycle 31        5     31          NaN   124.080        0.017      0.522  False         False
+ FD004    cycle만  마지막 cycle 81        5     81          NaN   108.521        0.017      0.522  False         False
+ FD004    cycle만 마지막 cycle 130        5    130          NaN   108.801        0.017      0.522  False         False
+ FD004    cycle만 마지막 cycle 336        5    336          NaN   122.939        0.017      0.522  False         False
+ FD004    cycle만 마지막 cycle 543        5    543          NaN   125.000        0.017      0.522  False         False
+ FD004    cycle만 마지막 cycle 593        5    593          NaN   125.000        0.017      0.522  False          True
+ FD004 fit 엔진 실제        unit 3       -1     31        276.0   125.000        0.116      0.522  False         False
+ FD004 fit 엔진 실제        unit 3       -1    153        154.0   118.822        0.104      0.522  False         False
+ FD004 fit 엔진 실제        unit 3       -1    307          0.0     4.949        4.686      0.522   True         False
+ FD004 fit 엔진 실제        unit 5       -1     31        162.0   123.564        0.130      0.522  False         False
+ FD004 fit 엔진 실제        unit 5       -1     96         97.0   103.284        0.024      0.522  False         False
+ FD004 fit 엔진 실제        unit 5       -1    193          0.0     0.751        4.721      0.522   True         False
+
+입력 범위 행 281 / 슬라이더 행 849 / 샘플 행 92

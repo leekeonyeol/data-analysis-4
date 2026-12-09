@@ -1,0 +1,127 @@
+MODE=val / 학습 엔진 567 / 평가 엔진 142 {'FD001': 20, 'FD002': 52, 'FD003': 20, 'FD004': 50}
+[FD001] 완료 87s
+[FD002] 완료 224s
+[FD003] 완료 289s
+[FD004] 완료 411s
+
+=== (A) RUL val (엔진 x 5컷, 정답 상한 125 = rmse / 미적용 = rmse_uncapped) ===
+subset                  model   rmse  rmse_uncapped       nasa   n
+ FD001                  dummy 43.921         52.318  40403.002 100
+ FD001                  ridge 15.933         28.029    420.954 100
+ FD001 hgb_lr0.05_leaves15@42 13.831         24.828    318.260 100
+ FD001 hgb_lr0.05_leaves15@43 13.789         24.920    320.117 100
+ FD001 hgb_lr0.05_leaves15@44 13.961         25.242    337.545 100
+ FD002                  dummy 43.579         55.411 114937.049 260
+ FD002                  ridge 18.754         32.125   1792.280 260
+ FD002 hgb_lr0.05_leaves15@42 13.944         28.503    935.799 260
+ FD002 hgb_lr0.05_leaves15@43 14.224         28.639    988.518 260
+ FD002 hgb_lr0.05_leaves15@44 14.239         28.719    975.017 260
+ FD003                  dummy 41.416         95.528  41300.551 100
+ FD003                  ridge 18.506         74.914    788.157 100
+ FD003  hgb_lr0.1_leaves15@42 11.967         74.773    236.893 100
+ FD003  hgb_lr0.1_leaves15@43 11.514         74.789    210.609 100
+ FD003  hgb_lr0.1_leaves15@44 11.973         74.657    230.202 100
+ FD004                  dummy 40.249         75.009 117794.945 250
+ FD004                  ridge 19.827         56.592   1878.418 250
+ FD004  hgb_lr0.1_leaves15@42 15.415         55.171   2083.224 250
+ FD004  hgb_lr0.1_leaves15@43 15.568         55.380   2119.793 250
+ FD004  hgb_lr0.1_leaves15@44 15.530         55.286   2228.628 250
+
+선택 설정 시드 3개 CV RMSE:
+                              mean    std
+subset model                             
+FD001  hgb_lr0.05_leaves15  13.334  0.132
+FD002  hgb_lr0.05_leaves15  15.929  0.059
+FD003  hgb_lr0.1_leaves15   13.329  0.307
+FD004  hgb_lr0.1_leaves15   14.653  0.089
+
+선택 모델 시드 3개 평균±표준편차:
+          rmse        rmse_uncapped             nasa        
+          mean    std          mean    std      mean     std
+subset                                                      
+FD001   13.860  0.090        24.997  0.218   325.307  10.639
+FD002   14.135  0.166        28.620  0.109   966.445  27.385
+FD003   11.818  0.263        74.739  0.072   225.901  13.660
+FD004   15.504  0.080        55.279  0.105  2143.882  75.636
+
+합격 판정 M6 (rmse 시드평균 <= 0.7 x Dummy 이고 < Ridge):
+  FD001: 선택 13.86 / Dummy 43.92 (x0.7 = 30.74) / Ridge 15.93 -> 통과
+  FD002: 선택 14.14 / Dummy 43.58 (x0.7 = 30.51) / Ridge 18.75 -> 통과
+  FD003: 선택 11.82 / Dummy 41.42 (x0.7 = 28.99) / Ridge 18.51 -> 통과
+  FD004: 선택 15.50 / Dummy 40.25 (x0.7 = 28.17) / Ridge 19.83 -> 통과
+
+=== (B) 오토인코더 val (엔진 단위) ===
+subset      model   thr  engines  early_rate  miss_rate  lead_median  lead_q25  lead_q75
+ FD001 AE N=3 @42 0.622       20        0.00      0.000         26.5     13.25     41.50
+ FD001 AE N=3 @43 0.466       20        0.00      0.000         38.5     18.00     50.25
+ FD001 AE N=3 @44 0.445       20        0.00      0.000         30.0     16.75     42.25
+ FD001  기준 IQR3x3   NaN       20        0.00      0.000         31.0     22.50     39.25
+ FD002 AE N=3 @42 1.086       52        0.00      0.115         18.0      7.25     27.50
+ FD002 AE N=3 @43 1.021       52        0.00      0.212         22.0     12.00     29.00
+ FD002 AE N=3 @44 1.058       52        0.00      0.231         21.5      9.75     29.00
+ FD002  기준 IQR3x3   NaN       52        0.00      0.000         33.0     28.00     45.00
+ FD003 AE N=3 @42 0.587       20        0.05      0.000         37.5     25.50     57.25
+ FD003 AE N=3 @43 1.411       20        0.00      0.000         19.0      8.50     28.50
+ FD003 AE N=3 @44 2.268       20        0.05      0.450         38.0     21.50     50.00
+ FD003  기준 IQR3x3   NaN       20        0.10      0.000         44.0     26.00     68.75
+ FD004 AE N=3 @42 0.522       50        0.02      0.000         25.5     12.00     56.50
+ FD004 AE N=3 @43 0.658       50        0.02      0.020         26.0      8.00     49.00
+ FD004 AE N=3 @44 0.573       50        0.02      0.000         28.5     12.00     48.75
+ FD004  기준 IQR3x3   NaN       50        0.14      0.000         39.5     23.25     71.75
+
+합격 판정 M10 (시드평균: 이른 경보 <= 5%, 놓침 <= 5%, 리드타임 중앙값 >= 기준):
+  FD001: 이른 경보 0.000 놓침 0.000 리드타임 중앙값 31.7 (기준 31.0, 기준 이른 경보 0.000) -> 통과
+  FD002: 이른 경보 0.000 놓침 0.186 리드타임 중앙값 20.5 (기준 33.0, 기준 이른 경보 0.000) -> 미달
+  FD003: 이른 경보 0.033 놓침 0.150 리드타임 중앙값 31.5 (기준 44.0, 기준 이른 경보 0.100) -> 미달
+  FD004: 이른 경보 0.020 놓침 0.007 리드타임 중앙값 26.7 (기준 39.5, 기준 이른 경보 0.140) -> 미달
+
+M14 누수 경보(permutation 몫 > 50%):
+  FD001: 최대 몫 cycle 0.301 -> 경보 없음
+  FD002: 최대 몫 cycle 0.357 -> 경보 없음
+  FD003: 최대 몫 cycle 0.263 -> 경보 없음
+  FD004: 최대 몫 sensor_11_m5 0.346 -> 경보 없음
+
+=== 중요도 상위 8 (permutation: 평가 컷 행 RMSE 증가, 시드 42) ===
+[FD001]
+subset         feature  rf_impurity  perm_rmse_increase  perm_share
+ FD001           cycle          NaN              3.1682      0.3007
+ FD001     sensor_4_m5          NaN              2.0499      0.1946
+ FD001 sensor_11_slope          NaN              1.0817      0.1027
+ FD001    sensor_8_m30          NaN              0.5793      0.0550
+ FD001 sensor_14_slope          NaN              0.5137      0.0488
+ FD001 sensor_12_slope          NaN              0.4893      0.0464
+ FD001 sensor_13_slope          NaN              0.3383      0.0321
+ FD001    sensor_2_m30          NaN              0.3308      0.0314
+[FD002]
+subset         feature  rf_impurity  perm_rmse_increase  perm_share
+ FD002           cycle          NaN              5.2771      0.3574
+ FD002    sensor_11_m5          NaN              1.9141      0.1296
+ FD002     sensor_4_m5          NaN              1.3810      0.0935
+ FD002 sensor_11_slope          NaN              1.1619      0.0787
+ FD002    sensor_2_m30          NaN              0.5295      0.0359
+ FD002    sensor_17_m5          NaN              0.5073      0.0344
+ FD002  sensor_9_slope          NaN              0.4462      0.0302
+ FD002    sensor_15_m5          NaN              0.4284      0.0290
+[FD003]
+subset         feature  rf_impurity  perm_rmse_increase  perm_share
+ FD003           cycle          NaN              5.5025      0.2634
+ FD003    sensor_11_m5          NaN              3.6486      0.1747
+ FD003 sensor_12_slope          NaN              3.4427      0.1648
+ FD003 sensor_11_slope          NaN              0.7940      0.0380
+ FD003  sensor_9_slope          NaN              0.7860      0.0376
+ FD003  sensor_7_slope          NaN              0.7144      0.0342
+ FD003    sensor_3_m30          NaN              0.6130      0.0293
+ FD003  sensor_8_slope          NaN              0.6113      0.0293
+[FD004]
+subset         feature  rf_impurity  perm_rmse_increase  perm_share
+ FD004    sensor_11_m5          NaN              6.2114      0.3461
+ FD004           cycle          NaN              2.9834      0.1662
+ FD004 sensor_11_slope          NaN              1.1070      0.0617
+ FD004 sensor_14_slope          NaN              0.7360      0.0410
+ FD004 sensor_15_slope          NaN              0.7110      0.0396
+ FD004     sensor_3_m5          NaN              0.6588      0.0367
+ FD004    sensor_17_m5          NaN              0.6527      0.0364
+ FD004     sensor_4_m5          NaN              0.6523      0.0363
+
+E7 참고: val 컷 행 중 학습 범위 밖 행 비율 0.0042
+총 411s
