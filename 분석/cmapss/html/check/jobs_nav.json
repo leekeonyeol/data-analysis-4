@@ -1,0 +1,237 @@
+{
+ "port": 9333,
+ "base": "file:///C:/Users/이건열/Desktop/agent/분석/cmapss/html/index.html",
+ "out_dir": "C:/Users/이건열/Desktop/agent/분석/cmapss/html/check",
+ "errors_out": "nav_autoplay_test_result.json",
+ "jobs": [
+  {
+   "hash": "4",
+   "wait": 2000,
+   "cdp": [
+    [
+     "Input.dispatchMouseEvent",
+     {
+      "type": "mouseWheel",
+      "x": 400,
+      "y": 500,
+      "deltaX": 0,
+      "deltaY": 120
+     },
+     300
+    ],
+    [
+     "Input.dispatchMouseEvent",
+     {
+      "type": "mouseWheel",
+      "x": 400,
+      "y": 500,
+      "deltaX": 0,
+      "deltaY": 120
+     },
+     300
+    ]
+   ],
+   "js": "'wheel x2 within 1s from 4 -> '+location.hash"
+  },
+  {
+   "hash": "4",
+   "wait": 2000,
+   "cdp": [
+    [
+     "Input.dispatchMouseEvent",
+     {
+      "type": "mouseWheel",
+      "x": 400,
+      "y": 500,
+      "deltaX": 0,
+      "deltaY": 120
+     },
+     1200
+    ],
+    [
+     "Input.dispatchMouseEvent",
+     {
+      "type": "mouseWheel",
+      "x": 400,
+      "y": 500,
+      "deltaX": 0,
+      "deltaY": -120
+     },
+     1200
+    ]
+   ],
+   "js": "'wheel down then up (1.2s apart) from 4 -> '+location.hash"
+  },
+  {
+   "hash": "2",
+   "wait": 3000,
+   "cdp": [
+    [
+     "Input.dispatchMouseEvent",
+     {
+      "type": "mouseWheel",
+      "x": 500,
+      "y": 600,
+      "deltaX": 0,
+      "deltaY": -120
+     },
+     1200
+    ]
+   ],
+   "js": "'wheel up over 3D canvas in 2 (expect #1) -> '+location.hash"
+  },
+  {
+   "hash": "3",
+   "wait": 2000,
+   "cdp": [
+    [
+     "Input.dispatchKeyEvent",
+     {
+      "type": "keyDown",
+      "key": "ArrowDown",
+      "code": "ArrowDown",
+      "windowsVirtualKeyCode": 40
+     },
+     1200
+    ],
+    [
+     "Input.dispatchKeyEvent",
+     {
+      "type": "keyDown",
+      "key": "7",
+      "code": "Digit7",
+      "windowsVirtualKeyCode": 55,
+      "text": "7"
+     },
+     1200
+    ]
+   ],
+   "js": "'key ArrowDown then 7 from 3 -> '+location.hash"
+  },
+  {
+   "hash": "2",
+   "wait": 3500,
+   "js": "'baseline 2 tower '+JSON.stringify(Scene3D.debug().tower)"
+  },
+  {
+   "hash": "2",
+   "wait": 3500,
+   "cdp": [
+    [
+     "Input.dispatchMouseEvent",
+     {
+      "type": "mouseWheel",
+      "x": 500,
+      "y": 600,
+      "deltaX": 0,
+      "deltaY": -240,
+      "modifiers": 2
+     },
+     800
+    ]
+   ],
+   "js": "'ctrl+wheel up in 2 -> '+location.hash+' tower '+JSON.stringify(Scene3D.debug().tower)"
+  },
+  {
+   "hash": "3",
+   "wait": 3500,
+   "cdp": [
+    [
+     "Input.dispatchMouseEvent",
+     {
+      "type": "mouseWheel",
+      "x": 500,
+      "y": 600,
+      "deltaX": 0,
+      "deltaY": 120,
+      "modifiers": 0
+     },
+     800
+    ]
+   ],
+   "js": "'wheel down over engine in 3 (expect #4) -> '+location.hash"
+  },
+  {
+   "hash": "2",
+   "wait": 3500,
+   "js": "document.querySelector('.zoom button').click(); new Promise(r=>setTimeout(()=>r('+ button in 2 -> '+location.hash+' tower '+JSON.stringify(Scene3D.debug().tower)),1500))"
+  },
+  {
+   "hash": "7",
+   "wait": 2000,
+   "js": "document.getElementById('pSlider').focus(); 'focused'",
+   "cdp": [],
+   "jsWait": 200
+  },
+  {
+   "hash": "7",
+   "keep": true,
+   "wait": 300,
+   "cdp": [
+    [
+     "Input.dispatchKeyEvent",
+     {
+      "type": "keyDown",
+      "key": "ArrowRight",
+      "code": "ArrowRight",
+      "windowsVirtualKeyCode": 39
+     },
+     300
+    ],
+    [
+     "Input.dispatchKeyEvent",
+     {
+      "type": "keyDown",
+      "key": "PageUp",
+      "code": "PageUp",
+      "windowsVirtualKeyCode": 33
+     },
+     300
+    ]
+   ],
+   "js": "JSON.stringify({cur:location.hash, p:document.getElementById('pSlider').value, auto:document.getElementById('autoBtn').textContent})"
+  },
+  {
+   "hash": "1",
+   "wait": 2500,
+   "js": "document.getElementById('autoBtn').click(); new Promise(r=>{const log=[];const t0=performance.now();const iv=setInterval(()=>{log.push(Math.round((performance.now()-t0)/1000)+'s:'+location.hash.split('&')[0]+':'+document.querySelector('#pager .bar i').style.width.slice(0,4));if(performance.now()-t0>95000){clearInterval(iv);r(JSON.stringify({log:log.filter((x,i)=>i%3==0), endAuto:document.getElementById('autoBtn').textContent, p:document.getElementById('pSlider').value, sub:document.querySelector('#subTabs [aria-selected=true]').textContent, pred:document.getElementById('rPred').textContent}));}},1000);})"
+  },
+  {
+   "hash": "2",
+   "wait": 2000,
+   "js": "document.getElementById('autoBtn').click(); new Promise(r=>setTimeout(()=>r(document.getElementById('autoBtn').textContent),3000))",
+   "cdp": [],
+   "jsWait": 0
+  },
+  {
+   "hash": "2",
+   "keep": true,
+   "wait": 200,
+   "cdp": [
+    [
+     "Input.dispatchMouseEvent",
+     {
+      "type": "mousePressed",
+      "x": 200,
+      "y": 150,
+      "button": "left",
+      "clickCount": 1
+     },
+     100
+    ],
+    [
+     "Input.dispatchMouseEvent",
+     {
+      "type": "mouseReleased",
+      "x": 200,
+      "y": 150,
+      "button": "left",
+      "clickCount": 1
+     },
+     300
+    ]
+   ],
+   "js": "'after click while playing: '+document.getElementById('autoBtn').textContent"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "port": 9333,
+ "base": "file:///C:/Users/이건열/Desktop/agent/분석/cmapss/html/index.html",
+ "out_dir": "C:/Users/이건열/Desktop/agent/분석/cmapss/html/check",
+ "errors_out": "inter_errors.json",
+ "jobs": [
+  {
+   "hash": "7&p=150",
+   "wait": 2500,
+   "js": "JSON.stringify({p:document.getElementById('pSlider').value, pred:document.getElementById('rPred').textContent, oor:document.getElementById('r4').className})"
+  },
+  {
+   "hash": "7&p=-5&sub=FD009",
+   "wait": 2500,
+   "js": "JSON.stringify({p:document.getElementById('pSlider').value, sub:document.querySelector('#subTabs [aria-selected=true]').textContent, pred:document.getElementById('rPred').textContent})"
+  },
+  {
+   "hash": "7&shift=600",
+   "wait": 2500,
+   "js": "JSON.stringify({s:document.getElementById('sSlider').value, sval:document.getElementById('sVal').textContent})"
+  },
+  {
+   "hash": "7&sub=FD002&shift=400",
+   "wait": 2500,
+   "js": "JSON.stringify({pred:document.getElementById('rPred').textContent, oorTxt:document.getElementById('rOor').textContent, err:document.getElementById('rErr').textContent, state:document.getElementById('rState').textContent, range:document.getElementById('rRange').textContent, r4:document.getElementById('r4').className, cursorDash:document.querySelector('#gA line[stroke=\"#ed1c2a\"]').getAttribute('stroke-dasharray')})"
+  },
+  {
+   "hash": "7&sub=FD002&shift=400",
+   "wait": 2500,
+   "js": "(async()=>{const s=document.getElementById('sSlider');s.value=3;s.dispatchEvent(new Event('input'));const a=document.getElementById('rPred').textContent;const p=document.getElementById('pSlider');p.value=20;p.dispatchEvent(new Event('input'));return JSON.stringify({afterShift3:a, shiftAfterMain:s.value, pAfter:p.value, pred:document.getElementById('rPred').textContent});})()"
+  }
+ ]
+}

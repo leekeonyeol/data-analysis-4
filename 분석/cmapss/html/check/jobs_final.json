@@ -1,0 +1,114 @@
+{
+ "port": 9333,
+ "base": "file:///C:/Users/이건열/Desktop/agent/분석/cmapss/html/index.html",
+ "out_dir": "C:/Users/이건열/Desktop/agent/분석/cmapss/html/cap",
+ "errors_out": "../check/console_errors_final.json",
+ "jobs": [
+  {
+   "hash": "1",
+   "wait": 6000,
+   "out": "01_인트로.png"
+  },
+  {
+   "hash": "2",
+   "wait": 4000,
+   "out": "02_정비기지.png"
+  },
+  {
+   "hash": "2&zone=3",
+   "wait": 4000,
+   "out": "02_정비기지_격납고선택.png"
+  },
+  {
+   "hash": "2&zone=7",
+   "wait": 4000,
+   "out": "02_정비기지_출고선택.png"
+  },
+  {
+   "hash": "3",
+   "wait": 4000,
+   "out": "03_엔진해부.png"
+  },
+  {
+   "hash": "3&explode=1&mod=고압 압축기",
+   "wait": 5000,
+   "out": "03_엔진해부_분해_압축기.png"
+  },
+  {
+   "hash": "4",
+   "wait": 3000,
+   "out": "04_데이터흐름.png"
+  },
+  {
+   "hash": "4&tr=u10",
+   "wait": 3000,
+   "out": "04_데이터흐름_실제기록u10.png"
+  },
+  {
+   "hash": "5",
+   "wait": 3000,
+   "out": "05_AI학습.png"
+  },
+  {
+   "hash": "5&card=2",
+   "wait": 3000,
+   "out": "05_AI학습_카드2.png"
+  },
+  {
+   "hash": "5&card=3",
+   "wait": 3000,
+   "out": "05_AI학습_카드3.png"
+  },
+  {
+   "hash": "5&card=5",
+   "wait": 3000,
+   "out": "05_AI학습_IQR.png"
+  },
+  {
+   "hash": "5&card=6",
+   "wait": 3000,
+   "out": "05_AI학습_카드6.png"
+  },
+  {
+   "hash": "6",
+   "wait": 3000,
+   "out": "06_남은수명.png"
+  },
+  {
+   "hash": "6&p6=1",
+   "wait": 3000,
+   "out": "06_남은수명_경보판정.png"
+  },
+  {
+   "hash": "6&p6=3&scat=ALL",
+   "wait": 3000,
+   "out": "06_남은수명_현장조치_전체.png"
+  },
+  {
+   "hash": "7&sub=FD004&p=70",
+   "wait": 3000,
+   "out": "07_직접해보기.png"
+  },
+  {
+   "hash": "7&sub=FD001&p=0",
+   "wait": 3000,
+   "out": "07_직접해보기_0.png"
+  },
+  {
+   "hash": "7&sub=FD001&p=90",
+   "wait": 3000,
+   "out": "07_직접해보기_90.png"
+  },
+  {
+   "hash": "7&sub=FD001&p=150",
+   "wait": 3000,
+   "out": "07_직접해보기_범위밖.png"
+  },
+  {
+   "hash": "7&check=1",
+   "wait": 4000,
+   "dump": "document.getElementById('check').textContent",
+   "dumpOut": "../check/browser_check.json"
+  }
+ ]
+}
