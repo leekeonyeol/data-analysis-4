@@ -9,6 +9,7 @@
 <body>
 <header id="hd">
   <a class="logo" href="#1">가상의 항공 엔진 정비 기지</a>
+  <p class="glg">등급 — <em class="g gb">사실</em>: 정의·계산상 참 · <em class="g gb ok">확인됨</em>: 다른 데이터(test 등)에서도 같은 방향<br><em class="g gb q1">추정</em>: 결과 보기 전에 정한 조건을 한 데이터로 잰 값 · <em class="g gb q2">해석 보류</em>: 표본 부족이거나 결과를 보고 골라 다시 재지 않은 조건</p>
   <nav class="gnb" aria-label="장 메뉴"></nav>
   <button type="button" id="autoBtn" class="auto-btn" aria-pressed="false">자동 재생</button>
 </header>
@@ -32,8 +33,9 @@
     <ul class="facts fx">
       <li>NASA가 만든 가상 엔진 709대의 고장까지 기록으로, 엔진이 얼마나 더 돌 수 있는지 예측했다. <em class="g">[사실]</em></li>
       <li>실제 정비 기지 데이터가 아닌 합성 데이터의 적용 예시다. <em class="g">[사실]</em></li>
-      <li>예측의 평균 오차는 13.34 cycle이다(125 상한 기준, 상한 미적용 23.23). <em class="g">[사실]</em></li>
-      <li>예측은 실제보다 늦게 말하는 쪽으로 치우친다(남은 수명 31~60 구간). 얼마나 앞당길지는 아직 정하지 못했다. <em class="g">[확인됨(치우침) · 해석 보류(앞당길 폭)]</em></li>
+      <li>예측 오차 크기(RMSE)는 13.34 cycle이다(125 상한 기준, 상한 없이 23.23). <em class="g">[사실]</em> RMSE = 큰 오차에 무게를 더 준 평균 오차 크기다. <em class="g">[사실]</em></li>
+      <li>cycle = 비행 1회 기록 단위(원 논문 기준), 125 상한 = 정답 남은 수명을 125로 자른 값 <em class="g">[사실]</em></li>
+      <li>예측은 실제보다 늦게 말하는 쪽으로 치우친다(남은 수명 31~60 구간). <em class="g">[확인됨]</em> 얼마나 앞당길지는 아직 정하지 못했다. <em class="g">[해석 보류]</em></li>
     </ul>
     <div class="btns fx">
       <button type="button" class="btn" id="introAuto">자동 재생</button>
@@ -56,7 +58,7 @@
   <ul class="strip fx">
     <li>데이터는 ① 비행 중 엔진에서 생기고, ② 엔진 상태 감시 센터에서 예측·경보로 바뀐다. <em class="g">[사실]</em></li>
     <li>③ 격납고부터 ⑦ 출고·재장착까지는 예측을 받아 움직이는 곳이다. 이 구역의 데이터는 없다. <em class="g">[사실]</em></li>
-    <li>센서는 사이클마다 한 줄씩 남는 기록이다. 연속 측정이 아니다. <em class="g">[사실]</em></li>
+    <li>센서는 cycle마다 한 줄씩 남는 기록이다. 연속 측정이 아니다. <em class="g">[사실]</em></li>
   </ul>
   <div class="info fx" id="zoneInfo" aria-live="polite"></div>
   <div class="zoom">
@@ -64,7 +66,7 @@
     <button type="button" class="circ" data-zoom="1" aria-label="축소">−</button>
     <span class="hint">드래그: 돌리기 · 확대: +/− 버튼, Ctrl+휠, 두 손가락 · 휠: 다음 장 · 건물 클릭: 구역 보기</span>
   </div>
-  <p class="src3">출처: report.md "HTML 장별 짧은 문장" 2장 · 구역↔컬럼: 김샅샅 현장 지식(satsat_field.md) · 배치는 예시</p>
+  <p class="src3" hidden>출처: report.md "HTML 장별 짧은 문장" 2장 · 구역↔컬럼: 김샅샅 현장 지식(satsat_field.md) · 배치는 예시</p>
   </div>
 </section>
 
@@ -79,7 +81,7 @@
   <ul class="strip fx">
     <li>공기는 팬 → 저압 압축기 → 고압 압축기(HPC) → 연소기 → 고압 터빈 → 저압 터빈 → 노즐로 흐르고, 일부는 팬 뒤 바이패스로 돈다. <em class="g">[사실]</em></li>
     <li>네 묶음 모두 HPC 열화가 있고, FD003·004는 팬 열화가 섞여 있다. 엔진마다 어느 쪽인지 표시는 없다. <em class="g">[사실]</em></li>
-    <li>여기서 "고장"은 엔진의 운전 여유 중 가장 작은 값이 0이 되는 시점이다. <em class="g">[사실]</em> 여유의 구성은 "전체" 탭에 있다.</li>
+    <li>"고장"의 뜻은 원 논문(PHM08 대회 데이터) 기준이다. <em class="g">[사실]</em> 엔진의 운전 여유 중 가장 작은 값이 0이 되는 시점이다. <em class="g">[사실]</em> 여유의 구성은 "전체" 탭에 있다.</li>
   </ul>
   <div class="info fx" id="modInfo" aria-live="polite"></div>
   <div class="ex-btns">
@@ -90,13 +92,35 @@
     <button type="button" class="circ" data-zoom="-1" aria-label="확대">+</button>
     <button type="button" class="circ" data-zoom="1" aria-label="축소">−</button>
   </div>
-  <p class="src3">출처: report.md 3장 문장 · 센서 이름·위치: 김샅샅 현장 지식(2차 학술 2건 일치, 원 논문 표 직접 대조 못 함) · 온도 단위 °R</p>
+  <p class="src3" hidden>출처: report.md 3장 문장 · 센서 이름·위치: 김샅샅 현장 지식(2차 학술 2건 일치, 원 논문 표 직접 대조 못 함) · 온도 단위 °R</p>
   </div>
 </section>
 
-<!-- 04 데이터 흐름 -->
-<section class="ch light" id="ch4" data-name="데이터 흐름">
+<!-- 04 데이터 흐름: 3D(검정 장). 3D를 못 띄우면 아래 .old2d(예전 2D 화면)가 대신 보인다 -->
+<section class="ch dark" id="ch4" data-name="데이터 흐름">
+  <div class="stage" data-mode="flow"></div>
   <div class="fit">
+  <div class="top-c">
+    <h2 class="fx fx-x">데이터 흐름</h2>
+    <p class="site-tag fx">DATA FLOW · ① 비행 중 엔진 → ② 감시 센터</p>
+  </div>
+  <div class="tabs fx" role="tablist" id="flowTabs" aria-label="흐름 단계"></div>
+  <ul class="strip fx">
+    <li>센서 11·4 등은 값이 높을수록 고장 임박 행이 많았다. 학습 엔진과 확인용 엔진 모두 같았다. <em class="g">[확인됨]</em></li>
+    <li>이 문장은 관계만 말한다. 센서가 고장의 원인이라는 뜻이 아니다. <em class="g">[사실]</em></li>
+  </ul>
+  <div class="info fx" id="flowInfo" aria-live="polite"></div>
+  <div class="ex-btns" role="tablist" aria-label="센서 추세 엔진">
+    <button type="button" class="btn" role="tab" data-tr="typ" aria-selected="true">전형 엔진 FD004</button>
+    <button type="button" class="btn" role="tab" data-tr="u10" aria-selected="false">실제 기록 FD001 unit 10</button>
+  </div>
+  <div class="zoom zoom3">
+    <button type="button" class="circ" data-zoom="-1" aria-label="확대">+</button>
+    <button type="button" class="circ" data-zoom="1" aria-label="축소">−</button>
+  </div>
+  <p class="src3" hidden>출처: report.md 4장 문장 · eval/html_sensor_progress.csv(전형 엔진) · eval/html_fit_engine_s11.csv(unit 10) · eval/html_model_input_example.json · 행 수: README 서브셋 요약 · 순위상관: README H6·V5 · README D10 · D7 · 원본 컬럼 설명·cycle 연속 확인 · 센서 이름은 논문 표 순서 가정 <em class="g">[해석 보류]</em></p>
+  </div>
+  <div class="fit old2d">
   <p class="eng-l fx">DATA FLOW · ① 비행 중 엔진 → ② 감시 센터</p>
   <h2 class="ttl-l fx fx-x">데이터 흐름</h2>
   <dl class="flow fx" id="flowList"></dl>
@@ -117,9 +141,32 @@
   </div>
 </section>
 
-<!-- 05 AI 학습 -->
-<section class="ch light" id="ch5" data-name="AI 학습">
+<!-- 05 AI 학습: 3D(검정 장). 3D를 못 띄우면 아래 .old2d가 대신 보인다 -->
+<section class="ch dark" id="ch5" data-name="AI 학습">
+  <div class="stage" data-mode="learn"></div>
   <div class="fit">
+  <div class="top-c">
+    <h2 class="fx fx-x">AI 학습</h2>
+    <p class="site-tag fx">AI TRAINING · ② 감시 센터</p>
+  </div>
+  <div class="tabs fx" role="tablist" id="learnTabs" aria-label="학습 단계"></div>
+  <ul class="strip fx">
+    <li>② 감시 센터는 학습 엔진의 기록으로 두 모델을 만들고, 세 번 확인했다.</li>
+  </ul>
+  <div class="info fx" id="learnInfo" aria-live="polite"></div>
+  <div class="ex-btns">
+    <button type="button" class="circ" data-lg="-1" aria-label="이전 단계">←</button>
+    <button type="button" class="circ" data-lg="1" aria-label="다음 단계">→</button>
+    <p class="count"><span id="learnCur3">01</span> / 06</p>
+    <button type="button" class="btn" data-beat="0" aria-pressed="true" aria-label="판단 나무 장면 보기" hidden>나무 쌓기</button>
+    <button type="button" class="btn" data-beat="1" aria-pressed="false" aria-label="cycle만과 센서 추가 오차 비교 보기" hidden>오차 비교</button>
+  </div>
+  <div class="zoom zoom3">
+    <button type="button" class="circ" data-zoom="-1" aria-label="확대">+</button>
+    <button type="button" class="circ" data-zoom="1" aria-label="축소">−</button>
+  </div>
+  </div>
+  <div class="fit old2d">
   <div class="learn-l">
     <p class="eng-l fx">AI TRAINING · ② 감시 센터</p>
     <h2 class="ttl-l2 fx fx-x">AI 학습</h2>
@@ -140,7 +187,7 @@
       <div class="db out"><i>출력</i>남은 수명 예측 0~125 cycle</div></div>
     <div class="dr"><p class="dn">경보 모델<b>AE</b></p>
       <div class="db"><i>입력</i>한 cycle의 센서 z점수 (운전 조건별 평균에서 떨어진 정도)</div><span class="da">→</span>
-      <div class="db"><i>배우는 것</i>엔진마다 처음 30 cycle(건강한 구간)만. 줄였다가 다시 그려 본다</div><span class="da">→</span>
+      <div class="db"><i>배우는 것</i>학습 엔진들의 처음 30 cycle만(정상으로 정한 구간). 줄였다가 다시 그려 본다</div><span class="da">→</span>
       <div class="db out"><i>출력</i>재구성 오차가 기준값(정상 오차 99퍼센타일)을 3 cycle 연속 넘으면 경보</div></div>
     <div class="split5">
       <p class="dn">엔진 나누기</p>
@@ -156,64 +203,105 @@
   </div>
 </section>
 
-<!-- 06 남은 수명 예측 -->
+<!-- 06 남은 수명 예측: 3D 엔진으로 test 엔진을 한 대씩 본다(redesign6/02_설계안.md). 예전 산점도·탭·카드는 "전체 성능 분석" 서랍(#dw6) 안에 그대로 있다 -->
 <section class="ch dark" id="ch6" data-name="남은 수명">
   <div class="fit">
-  <h2 class="ttl6 fx fx-x">남은 수명 예측 — test 성적</h2>
-  <p class="desc6 fx">test 707대, 엔진별 마지막 시점 · 합성 데이터, 시드 42 모델 하나 · ±20 cycle 안 86%(608대) <span class="tag">125 상한 기준</span> <em class="g6">[사실(계산)]</em> · 상한 없이 세면 72%(509대) <em class="g6">[추정]</em></p>
-  <div class="g6box fx" id="g6box">
-    <p class="g6note">예측은 실제보다 늦는 쪽 · 정답 31~60 구간 평균 +4.23 cycle <em class="g6">[확인됨]</em> · 0~30 구간 +1.79 cycle, FD004만 뚜렷 <em class="g6">[추정, 결과를 본 뒤 구간 추가]</em></p>
-    <div class="sc-tabs" id="scTabs" role="tablist" aria-label="산점도 묶음"></div>
-    <svg id="scatter" role="img" aria-label="test 실제 남은 수명과 예측 산점도"></svg>
-    <p class="g6links"><a href="../sim/figs/c1_test_실제vs예측.png" target="_blank" rel="noopener">원본 그림 보기(c1)</a><a href="../sim/figs/c2_test_경보.png" target="_blank" rel="noopener">원본 그림 보기(c2)</a><span>원본 c1 그림은 이 99대를 점으로 그리지 않았다. <em class="g6">[사실]</em></span></p>
+  <div class="top-c">
+    <h2 class="fx fx-x">채점용 엔진 707대 중 608대는 실제와 20 cycle 안으로 맞혔다</h2>
+    <p class="site-tag fx">RUL PREDICTION · ② 감시 센터</p>
   </div>
-  <div class="alarm6 fx">
-    <div class="p6tabs" role="tablist" aria-label="경보·판정·현장 조치">
-      <button type="button" role="tab" data-p6="0" aria-selected="true">경보 비교</button><button type="button" role="tab" data-p6="1" aria-selected="false">경보 판정</button><button type="button" role="tab" data-p6="2" aria-selected="false">RUL 판정</button><button type="button" role="tab" data-p6="3" aria-selected="false">③ 현장 조치</button>
+  <button type="button" class="back6" data-go="5">05 AI 학습 →</button>
+  <div class="m6" id="m6">
+    <div class="r6">
+      <div class="s6" id="step6" role="tablist" aria-label="단계"></div>
+      <div class="f6" id="fdSel6" role="tablist" aria-label="묶음"></div>
+      <div class="dh6"><b>전체 성능 분석</b><button type="button" class="circ" id="dwX" aria-label="전체 성능 분석 닫기">×</button></div>
     </div>
-    <div class="p6 on" data-p="0">
-      <table>
-        <thead><tr><th>test 전체, 잘린 시점까지</th><th>AE 경보</th><th>단순 규칙(IQR)</th></tr></thead>
-        <tbody>
-          <tr><td>울린 엔진</td><td>156</td><td>230</td></tr>
-          <tr><td>울린 엔진 중 이른 경보</td><td>14/156 (9.0%)</td><td>38/230 (16.5%)</td></tr>
-          <tr class="key"><td>정답 RUL ≤ 10인데 미경보</td><td>15/49</td><td>0/49</td></tr>
-        </tbody>
-      </table>
-      <p class="anote">이른 경보는 울린 순간 실제 남은 수명이 125 cycle을 넘은 경보다. <em class="g6">[사실]</em> 이것을 헛경보로 센 것은 정의상 가정이다. 모두 틀린 경보라는 뜻은 아니다. <em class="g6">[사실]</em></p>
-      <p class="anote">울린 엔진 수 <em class="g6">[사실(계산)]</em> · 이른 경보 비율·미경보 <em class="g6">[추정, 결과를 본 뒤 추가]</em> · 놓침 전체·리드타임은 측정 불가 · AE 시드 42 하나</p>
+    <div class="st6" id="st6">
+    <p class="desc6 fx">test 707대, 엔진별 마지막 시점 · 합성 데이터, 시드 42 모델 하나 · ±20 cycle 안 86%(608대) <span class="tag">125 상한 기준</span> <em class="g6">[사실]</em> · 상한 없이 세면 72%(509대) <em class="g6">[추정]</em><br>실제 남은 수명 31~60인 엔진은 평균 +4.23 cycle 길게 예측했다(정비가 늦어지는 쪽). <em class="g6">[확인됨]</em> 실제 125 이하 557대 중 344대(62%)는 실제보다 길게 예측했다. <em class="g6">[해석 보류]</em></p>
     </div>
-    <div class="p6" data-p="1">
-      <ul class="plist">
-        <li>확인용 엔진에서 AE는 FD002~004가 합격선에 못 미쳤다. FD001만 통과했다. <em class="g6">[사실]</em></li>
-        <li>AE 합격선은 이른 경보 5% 이하, 놓침 5% 이하, 단순 규칙 이상으로 일찍 울림이다. <em class="g6">[사실]</em></li>
-        <li>FD002는 놓침 18.6%, FD003은 놓침 15.0%였다(확인용, 시드 3개 평균). <em class="g6">[사실]</em></li>
-        <li>FD003·004는 단순 규칙보다 늦게 울렸다. 울린 시점의 남은 수명은 31.5 대 44.0, 26.7 대 39.5다(확인용, 시드 3개 평균). <em class="g6">[사실]</em></li>
-        <li>test에서 단순 규칙은 FD003·004에서 미리 정한 기준(이른 경보 5%)을 넘었다. <em class="g6">[추정]</em></li>
-      </ul>
-      <p class="anote">출처: model/final_ae_val.csv · eval/review_alarm.csv</p>
+    <div class="gr6" id="g6">
+      <div class="el6" id="el6">
+        <div class="eh">
+          <p class="et" id="elT"></p>
+          <p class="ec" id="elC"></p>
+          <div class="eb"><i id="elB"></i></div>
+          <button type="button" class="eo" id="elO" aria-expanded="false"></button>
+          <div class="en2"><button type="button" class="circ" data-e6="-1" aria-label="이전 엔진">←</button><button type="button" class="circ" data-e6="1" aria-label="다음 엔진">→</button></div>
+        </div>
+        <div class="rows6" id="rows6" role="listbox" aria-label="엔진 목록" tabindex="0"></div>
+      </div>
+      <div class="b3d" id="b3d">
+        <div class="stage" data-mode="rul"></div>
+        <div class="ov6 lg6"><p><i class="rg"></i>모델이 많이 본 센서 자리 · 고장 부위 아님</p><p id="k6line"></p></div>
+        <p class="ov6 un6" id="un6" hidden></p>
+        <div class="ov6 bt6"><p class="fl6" id="fl6"></p><p>707대 공통 모형 · 드래그 돌리기 · 휠 확대</p></div>
+        <div class="zoom z6">
+          <button type="button" class="circ" data-zoom="-1" aria-label="확대">+</button>
+          <button type="button" class="circ" data-zoom="1" aria-label="축소">−</button>
+        </div>
+      </div>
+      <div class="tl6" id="tl6"><div class="th"><h4 id="tlT"></h4></div><svg id="tlS" role="img" aria-label="이 엔진의 기록과 예측 타임라인"></svg></div>
+      <div class="p6n" id="p6n" aria-live="polite"></div>
     </div>
-    <div class="p6" data-p="2">
-      <ul class="plist">
-        <li>통과는 RMSE가 Dummy(평균만 내는 모델)의 0.7배 이하이면서 Ridge보다 낮다는 뜻이다. <em class="g6">[사실]</em></li>
-        <li>합격선은 모델을 돌리기 전에 정했다. test에서 네 묶음 모두 통과했다. <em class="g6">[사실]</em></li>
-        <li>다만 합격선이 약하다. Ridge도 Dummy 0.7배 조건은 넘는다. <em class="g6">[사실]</em></li>
-        <li>그래서 실제로 가르는 조건은 "Ridge보다 낮음"이다. <em class="g6">[사실]</em></li>
-      </ul>
-      <p class="anote">아래 카드의 Dummy·Ridge 값 · 출처: eval/eval_rul.csv, README M6</p>
+    <div class="dw6" id="dw6" aria-hidden="true">
+    <div class="g6box fx" id="g6box">
+      <p class="g6note">예측은 실제보다 늦는 쪽 · 정답 31~60 구간 평균 +4.23 cycle <em class="g6">[확인됨]</em> · 0~30 구간 +1.79 cycle, FD004만 뚜렷 <em class="g6">[해석 보류]</em></p>
+      <div class="sc-tabs" id="scTabs" role="tablist" aria-label="산점도 묶음"></div>
+      <svg id="scatter" role="img" aria-label="test 실제 남은 수명과 예측 산점도"></svg>
+      <p class="g6links"><a href="../sim/figs/c1_test_실제vs예측.png" target="_blank" rel="noopener">원본 그림 보기(c1)</a><a href="../sim/figs/c2_test_경보.png" target="_blank" rel="noopener">원본 그림 보기(c2)</a><span>원본 c1 그림은 이 99대를 점으로 그리지 않았다. <em class="g6">[사실]</em></span></p>
     </div>
-    <div class="p6" data-p="3">
-      <ul class="plist">
-        <li>③ 격납고는 이 예측을 받아 점검 일정을 잡는다. 아래는 제안이고 효과는 재지 않았다. <em class="g6">[사실]</em></li>
-        <li>① 예측이 125로 나오면 "125 cycle 이상 남음"으로만 읽는다. <em class="g6">[추정]</em></li>
-        <li>② 기록이 100 cycle 미만이거나 예측이 60~125이면 "±20 밖일 수 있음"을 띄운다. <em class="g6">[추정]</em></li>
-        <li>③ FD002·004는 AE 경보만 보지 말고 단순 규칙 경보도 같이 본다. <em class="g6">[추정]</em> 두 규칙을 합친 규칙의 성적은 재지 않았다. <em class="g6">[사실]</em></li>
-        <li>(선택) 예측 30 이하이면 앞당겨 점검하는 것을 후보로 두되, 앞당길 폭은 아직 정하지 않았다. <em class="g6">[해석 보류]</em></li>
-      </ul>
+    <div class="alarm6 fx">
+      <p class="mo mo6">↓ 더 있음</p>
+      <div class="p6tabs" role="tablist" aria-label="경보·판정·현장 조치">
+        <button type="button" role="tab" data-p6="0" aria-selected="true">경보 비교</button><button type="button" role="tab" data-p6="1" aria-selected="false">경보 판정</button><button type="button" role="tab" data-p6="2" aria-selected="false">RUL 판정</button><button type="button" role="tab" data-p6="3" aria-selected="false">③ 현장 조치</button>
+      </div>
+      <div class="p6 on" data-p="0">
+        <table>
+          <thead><tr><th>test 전체, 잘린 시점까지</th><th>AE 경보</th><th>단순 규칙(IQR)</th></tr></thead>
+          <tbody>
+            <tr><td>울린 엔진</td><td>156</td><td>230</td></tr>
+            <tr><td>울린 엔진 중 이른 경보</td><td>14/156 (9.0%)</td><td>38/230 (16.5%)</td></tr>
+            <tr class="key"><td>정답 RUL ≤ 10인데 미경보</td><td>15/49</td><td>0/49</td></tr>
+          </tbody>
+        </table>
+        <p class="anote">이른 경보는 울린 순간 실제 남은 수명이 125 cycle을 넘은 경보다. <em class="g6">[사실]</em> 이것을 헛경보로 센 것은 정의상 가정이다. 모두 틀린 경보라는 뜻은 아니다. <em class="g6">[사실]</em></p>
+        <p class="anote">울린 엔진 수 <em class="g6">[사실]</em> · 이른 경보 비율·미경보 <em class="g6">[해석 보류]</em> · 놓침 전체·리드타임은 측정 불가 · AE 시드 42 하나</p>
+      </div>
+      <div class="p6" data-p="1">
+        <ul class="plist">
+          <li>확인용 엔진에서 AE는 FD002~004가 합격선에 못 미쳤다. FD001만 통과했다. <em class="g6">[사실]</em></li>
+          <li>AE 합격선은 이른 경보 5% 이하, 놓침 5% 이하, 단순 규칙 이상으로 일찍 울림이다. <em class="g6">[사실]</em></li>
+          <li>FD002는 놓침 18.6%, FD003은 놓침 15.0%였다(확인용, 시드 3개 평균). <em class="g6">[사실]</em></li>
+          <li>FD003·004는 단순 규칙보다 늦게 울렸다. 울린 시점의 남은 수명은 31.5 대 44.0, 26.7 대 39.5다(확인용, 시드 3개 평균). <em class="g6">[사실]</em></li>
+          <li>test에서 단순 규칙은 FD003·004에서 미리 정한 기준(이른 경보 5%)을 넘었다. <em class="g6">[추정]</em></li>
+        </ul>
+        <p class="anote">출처: model/final_ae_val.csv · eval/review_alarm.csv</p>
+      </div>
+      <div class="p6" data-p="2">
+        <ul class="plist">
+          <li>통과는 RMSE가 Dummy(평균만 내는 모델)의 0.7배 이하이면서 Ridge보다 낮다는 뜻이다. <em class="g6">[사실]</em></li>
+          <li>합격선은 모델을 돌리기 전에 정했다. test에서 네 묶음 모두 통과했다. <em class="g6">[사실]</em></li>
+          <li>다만 합격선이 약하다. Ridge도 Dummy 0.7배 조건은 넘는다. <em class="g6">[사실]</em></li>
+          <li>그래서 실제로 가르는 조건은 "Ridge보다 낮음"이다. <em class="g6">[사실]</em></li>
+        </ul>
+        <p class="anote">아래 카드의 Dummy·Ridge 값 · 출처: eval/eval_rul.csv, README M6</p>
+      </div>
+      <div class="p6" data-p="3">
+        <ul class="plist">
+          <li>③ 격납고는 이 예측을 받아 점검 일정을 잡는다. 아래는 제안이고 효과는 재지 않았다. <em class="g6">[사실]</em></li>
+          <li>① 예측이 125로 나오면 "125 cycle 이상 남음"으로만 읽는다. <em class="g6">[추정]</em></li>
+          <li>② 기록이 100 cycle 미만이거나 예측이 60~125이면 "±20 밖일 수 있음"을 띄운다. <em class="g6">[추정]</em></li>
+          <li>③ FD002·004는 AE 경보만 보지 말고 단순 규칙 경보도 같이 본다. <em class="g6">[추정]</em> 두 규칙을 합친 규칙의 성적은 재지 않았다. <em class="g6">[사실]</em></li>
+          <li>(선택) 예측 30 이하이면 앞당겨 점검하는 것을 후보로 두되, 앞당길 폭은 아직 정하지 않았다. <em class="g6">[해석 보류]</em></li>
+        </ul>
+      </div>
+    </div>
+    <div class="cards6 fx" id="cards6" role="tablist" aria-label="서브셋"></div>
+    <p class="foot6">출처: 분석/cmapss/eval/eval_rul.csv·review_hit.csv·review_alarm.csv·test_predictions.csv · model/final_ae_val.csv · 적용 예시 현장(데이터 출처: NASA C-MAPSS 시뮬레이션)</p>
     </div>
   </div>
-  <div class="cards6 fx" id="cards6" role="tablist" aria-label="서브셋"></div>
-  <p class="foot6">출처: 분석/cmapss/eval/eval_rul.csv·review_hit.csv·review_alarm.csv·test_predictions.csv · model/final_ae_val.csv · 적용 예시 현장(데이터 출처: NASA C-MAPSS 시뮬레이션)</p>
+  <button type="button" class="hd6" id="hd6" aria-expanded="false"><b>전체 성능 분석 ▲</b><span>RMSE 13.34 · ±20 안 608/707</span></button>
   </div>
 </section>
 
@@ -230,7 +318,7 @@
     <div class="ticks fx"><span>0</span><span>25</span><span>50</span><span>75</span><span>100%</span></div>
     <dl class="res7 fx" id="res7" aria-live="polite">
       <div class="r r5"><dt>모델이 받는 센서 값</dt><dd><span class="sv">센서 11 (Ps30 가정) <b id="rS11">—</b></span><span class="sv">센서 4 (T50 가정) <b id="rS4">—</b></span>
-        <span class="rr">z는 운전 조건별 학습 평균에서 떨어진 정도다(0 = 평균). <em class="g7">[사실]</em> 모델은 이 둘을 포함해 센서 15~17개를 받는다. <em class="g7">[사실]</em> 센서 이름과 단위는 논문 표 순서를 가정한 것이다. <em class="g7">[해석 보류]</em></span></dd></div>
+        <span class="rr">z는 운전 조건별 학습 평균에서 떨어진 정도다(0 = 평균). <em class="g7">[사실]</em> 모델은 이 둘을 포함해 센서 15~17개를 받는다. <em class="g7">[사실]</em> 센서 이름과 단위는 논문 표 순서를 가정한 것이다. <em class="g7">[해석 보류]</em> psia = 절대 압력 단위(제곱인치당 파운드), °R = 랭킨 온도(절대 온도). <em class="g7">[사실]</em></span></dd></div>
       <div class="r r1"><dt>남은 수명 예측</dt><dd><span class="big" id="rPred">—</span><span class="u" id="rUnit"> cycle</span><span class="ty" id="rTyp"></span><span class="oorx" id="rOor"></span></dd>
         <p class="bar-note" id="barNote"></p></div>
       <div class="r r2"><dt>재구성 오차 / 임계값</dt><dd><span id="rErr">—</span><b id="rOver"></b><span class="state" id="rState">정상</span></dd></div>
@@ -256,6 +344,7 @@
 <pre id="check" hidden></pre>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="data.js"></script>
+<script src="data6.js"></script>
 <script src="content.js"></script>
 <script src="scene.js"></script>
 <script src="app.js"></script>
