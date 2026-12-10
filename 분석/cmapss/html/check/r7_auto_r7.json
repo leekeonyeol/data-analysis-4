@@ -1,0 +1,54 @@
+{
+ "errors": [
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4"
+  },
+  {
+   "job": "3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#3"
+  },
+  {
+   "job": "3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#3"
+  },
+  {
+   "job": "3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#3"
+  },
+  {
+   "job": "3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#3"
+  }
+ ],
+ "results": [
+  {
+   "job": "4",
+   "js": "warm up"
+  },
+  {
+   "job": "3",
+   "js": "{\"ms\":66183,\"end\":6,\"log\":[[0,\"3:00 전체\"],[4,\"3:01 팬\"],[7,\"3:02 저압 압축기\"],[11,\"3:03 고압 압축기\"],[14,\"3:04 연소기\"],[18,\"3:05 터빈\"],[21,\"4:01 한 줄\"],[25,\"4:02 수신\"],[29,\"4:03 상수 빼기\"],[32,\"4:04 조건 맞추기\"],[36,\"4:05 입력\"],[39,\"4:06 예측·경보\"],[43,\"5:01 나누기\"],[47,\"5:02 정답\"],[50,\"5:03 수명 모델\"],[55,\"5:04 경보 모델\"],[59,\"5:05 비교 규칙\"],[62,\"5:06 세 번 확인\"]]}"
+  }
+ ]
+}

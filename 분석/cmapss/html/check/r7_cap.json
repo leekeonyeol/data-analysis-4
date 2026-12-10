@@ -1,0 +1,126 @@
+{
+ "errors": [
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4"
+  },
+  {
+   "job": "cap/03_엔진_00_전체_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#3&mod=%EC%A0%84%EC%B2%B4"
+  },
+  {
+   "job": "cap/03_엔진_00_전체_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#3&mod=%EC%A0%84%EC%B2%B4"
+  },
+  {
+   "job": "cap/03_엔진_00_전체_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#3&mod=%EC%A0%84%EC%B2%B4"
+  },
+  {
+   "job": "cap/03_엔진_00_전체_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#3&mod=%EC%A0%84%EC%B2%B4"
+  },
+  {
+   "job": "cap/04_흐름_01_한줄_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4&flow=1"
+  },
+  {
+   "job": "cap/04_흐름_01_한줄_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4&flow=1"
+  },
+  {
+   "job": "cap/04_흐름_01_한줄_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4&flow=1"
+  },
+  {
+   "job": "cap/04_흐름_01_한줄_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4&flow=1"
+  },
+  {
+   "job": "cap/05_학습_01_나누기_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#5&card=1"
+  },
+  {
+   "job": "cap/05_학습_01_나누기_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#5&card=1"
+  },
+  {
+   "job": "cap/05_학습_01_나누기_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#5&card=1"
+  },
+  {
+   "job": "cap/05_학습_01_나누기_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#5&card=1"
+  },
+  {
+   "job": "cap/04_흐름_06_예측경보_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4&flow=6"
+  },
+  {
+   "job": "cap/04_흐름_06_예측경보_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4&flow=6"
+  },
+  {
+   "job": "cap/04_흐름_06_예측경보_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4&flow=6"
+  },
+  {
+   "job": "cap/04_흐름_06_예측경보_1280x800_r7.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4&flow=6"
+  }
+ ],
+ "results": [
+  {
+   "job": "4",
+   "js": "warm up"
+  },
+  {
+   "job": "cap/03_엔진_00_전체_1280x800_r7.png",
+   "js": "{\"hash\":\"#3\",\"vw\":1280,\"cur\":\"00 전체\",\"map\":[40,190,1240,322],\"nodes\":6,\"gone\":0,\"tags\":[[\"→ 4장으로값 24개\",\"px on\",88,\"14px\",\"rgb(204, 204, 204)\",\"rgb(255, 255, 255)\",\"2px\",\"none\",\"SPAN\"]],\"labelGapMin\":null,\"small\":[],\"textOverflow\":[],\"overlap\":[\"map x quick 40,190,1240,322 / 1226,281,1254,519\",\"strip x quick 40,328,1240,394 / 1226,281,1254,519\"],\"chips\":[],\"lbls\":[],\"strip\":\"\\n    공기는 팬 → 저압 압축기 → 고압 압축기(HPC) → 연소기 → 고압 터빈 → 저압 터빈 → 노즐로 흐르고, 일부는 팬 뒤 바이패스로 돈다. [사실]+2\\n    네 묶음 모두 HPC 열화가 있고, FD003·004는 팬 열화가 섞여 있다. 엔진마다 어느 쪽인지 표시는 없다. [사실]\\n    \\\"고장\\\"의 뜻은 원 논문(PHM08 대회 데이터) 기준이\",\"svgPaths\":8}"
+  },
+  {
+   "job": "cap/04_흐름_01_한줄_1280x800_r7.png",
+   "js": "{\"hash\":\"#4\",\"vw\":1280,\"cur\":\"01 한 줄\",\"map\":[40,190,1240,322],\"nodes\":6,\"gone\":0,\"tags\":[[\"← 3장에서값 24개\",\"px on\",88,\"14px\",\"rgb(204, 204, 204)\",\"rgb(255, 255, 255)\",\"2px\",\"none\",\"SPAN\"],[\"→ 6장으로예측·판정\",\"px\",88,\"14px\",\"rgb(204, 204, 204)\",\"rgb(153, 153, 153)\",\"1px\",\"none\",\"SPAN\"]],\"labelGapMin\":59,\"small\":[],\"textOverflow\":[],\"overlap\":[\"map x quick 40,190,1240,322 / 1226,281,1254,519\",\"strip x quick 40,328,1240,372 / 1226,281,1254,519\"],\"chips\":[\"BUTTON:4-02\"],\"lbls\":[\"lbl:① 비행 중 엔진(그림은 \",\"lbl:1 cycle = 1행\",\"lbl:센서 11센서 11·4 ·\",\"lbl:sensor_1~21\",\"lbl:unit · cycle\",\"lbl:op_setting_1~3\"],\"strip\":\"\\n    센서 11·4 등은 값이 높을수록 고장 임박 행이 많았다. 학습 엔진과 확인용 엔진 모두 같았다. [확인됨]+1\\n    이 문장은 관계만 말한다. 센서가 고장의 원인이라는 뜻이 아니다. [사실]\\n  \",\"svgPaths\":19}"
+  },
+  {
+   "job": "cap/05_학습_01_나누기_1280x800_r7.png",
+   "js": "{\"hash\":\"#5\",\"vw\":1280,\"cur\":\"01 나누기\",\"map\":[40,190,1240,322],\"nodes\":6,\"gone\":0,\"tags\":[[\"← 4장에서엔진 709대\",\"px on\",88,\"14px\",\"rgb(204, 204, 204)\",\"rgb(255, 255, 255)\",\"2px\",\"none\",\"SPAN\"],[\"→ 6장으로예측·판정\",\"px\",88,\"14px\",\"rgb(204, 204, 204)\",\"rgb(153, 153, 153)\",\"1px\",\"none\",\"SPAN\"]],\"labelGapMin\":397,\"small\":[],\"textOverflow\":[],\"overlap\":[\"map x quick 40,190,1240,322 / 1226,281,1254,519\",\"strip x quick 40,328,1240,349 / 1226,281,1254,519\"],\"chips\":[\"BUTTON:5-06\"],\"lbls\":[\"lbl:학습(fit) 567대 ·\",\"lbl:확인용 142대 · 세 번\",\"lbl:test 707대 · 최종\",\"lbl:정답 1번 열람 2026-\"],\"strip\":\"\\n    ② 감시 센터는 학습 엔진의 기록으로 두 모델을 만들고, 세 번 확인했다.\\n  \",\"svgPaths\":26}"
+  },
+  {
+   "job": "cap/04_흐름_06_예측경보_1280x800_r7.png",
+   "js": "{\"hash\":\"#4\",\"vw\":1280,\"cur\":\"06 예측·경보\",\"map\":[40,190,1240,322],\"nodes\":6,\"gone\":0,\"tags\":[[\"← 3장에서값 24개\",\"px\",88,\"14px\",\"rgb(204, 204, 204)\",\"rgb(153, 153, 153)\",\"1px\",\"none\",\"SPAN\"],[\"→ 6장으로예측·판정\",\"px on\",88,\"14px\",\"rgb(204, 204, 204)\",\"rgb(255, 255, 255)\",\"2px\",\"none\",\"SPAN\"]],\"labelGapMin\":59,\"small\":[],\"textOverflow\":[],\"overlap\":[\"map x quick 40,190,1240,322 / 1226,281,1254,519\",\"strip x quick 40,328,1240,372 / 1226,281,1254,519\"],\"chips\":[\"SPAN:5장 모델\",\"BUTTON:4-05\"],\"lbls\":[\"lbl:남은 수명 예측 125.0\",\"lbl:남은 수명 예측 108.8\",\"lbl:남은 수명 예측 5.4 c\",\"lbl:② 감시 센터\",\"lbl:열화 진행도 (전형 수명 \",\"lbl:rul_pred 0~125\",\"lbl:recon_error\",\"lbl:alarm\"],\"strip\":\"\\n    센서 11·4 등은 값이 높을수록 고장 임박 행이 많았다. 학습 엔진과 확인용 엔진 모두 같았다. [확인됨]+1\\n    이 문장은 관계만 말한다. 센서가 고장의 원인이라는 뜻이 아니다. [사실]\\n  \",\"svgPaths\":19}"
+  }
+ ]
+}

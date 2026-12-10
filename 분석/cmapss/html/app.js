@@ -165,93 +165,87 @@
   var IC = { F: ic("M2.5 6a3.5 3.5 0 1 0 1.2-2.6M2 1.2v2.6h2.6"), N: ic("M6 11V3M2.5 3h7"), P: ic("M6 1.5 10.5 6 6 10.5 1.5 6z"), lock: ic("M3 5.5h6v5H3zM4.3 5.5V4a1.7 1.7 0 0 1 3.4 0v1.5") };
   var BN = { F: ["", "되돌아가 고친 기록"], N: ["막힘 ", "돌아가지 않기로 한 곳"], P: ["규칙 ", "규칙만 있고 실행 안 된 것"] };
   function pmIds() { return { 3: "3-0" + Math.max(0, MODULES.map(function (m) { return m.key; }).indexOf(modKey)), 4: "4-0" + ((flowIdx || 0) + 1), 5: "5-0" + ((learnIdx || 0) + 1) }; }
-  function nm(id) { return id === "6" ? "6장 남은 수명" : id.slice(2) + " " + PN[id].name; }
+  function nm(id) { return id.slice(2) + " " + PN[id].name; }
+  // r7(redesign/05_김고와_장분리지침.md): 그 장 노드 6개만 그린다. 장을 건너는 선은 양 끝 꼬리표(표시만, 누를 수 없음)가 대신한다
   function pmDraw(c) {
-    var box = PM[c], W = box.clientWidth, wide = W >= 1200, g = wide ? 20 : 17, bd = wide ? 40 : 24, id0 = pmIds()[c], P = {}, G = {}, x = 0, h = "", svg = "", dots = "";
-    [3, 4, 5].forEach(function (ch) {
-      PORD.forEach(function (n) { if (n.ch === ch) P[n.id] = ch === c ? [x + n.i * (92 + g), 30, 92, 48] : wide ? [x + n.i * 36, 40, 28, 28] : [x, 40, 100, 28]; });
-      G[ch] = [x, ch === c ? 552 + 5 * g : wide ? 208 : 100]; x += G[ch][1] + (ch < 5 ? bd : 8);
-    });
-    P["6"] = [x, 30, wide ? 44 : 35, 48];
-    function cx(id) { return P[id][0] + P[id][2] / 2; }
-    function ex(id) { return id !== "6" && +id[0] === c; }
+    var box = PM[c], W = box.clientWidth, wide = W >= 1200, nw = wide ? 112 : 88, g = wide ? 28 : 16, x0 = Math.round((W - 6 * nw - 5 * g) / 2), xe = x0 + 6 * nw + 5 * g, id0 = pmIds()[c], P = {}, h = "", svg = "", dots = "";
+    PORD.forEach(function (n) { if (n.ch === c) P[n.id] = [x0 + n.i * (nw + g), 30, nw, 48]; });
+    var first = c + "-0" + (c === 3 ? 0 : 1), last = c + "-0" + (c === 3 ? 5 : 6), tin, tout;  // 꼬리표가 받는 선: 첫 노드로 들어오는 선, 끝 노드에서 나가는 선
+    function cx(id) { return P[id][0] + nw / 2; }
+    function ex(id) { return !!P[id]; }
     function lab(t, x, y, on, pre) { h += '<i class="pm-t' + (on ? " on" : "") + '" style="left:' + Math.round(x) + "px;top:" + y + 'px">' + (pre || "") + t + "</i>"; }
-    var nb = {}, segs = [], ticks = {}, ring = {};
+    var nb = {}, segs = [], ring = {};
     PIPE.lines.forEach(function (l) { if (l[2] === id0) l[1].forEach(function (f) { nb[f] = 1; }); if (l[1].indexOf(id0) >= 0) nb[l[2]] = 1; });
     function path(d, w, cls) { svg += '<path d="' + d + '" class="' + (w ? "w " : "") + (cls || "") + '"/>'; }
     function head(d, w) { svg += '<path d="' + d + '" class="ah' + (w ? " w" : "") + '"/>'; }
     function dot(d) { if (!reduce) dots += '<i class="pm-dot" style="offset-path:path(\'' + d + '\')"></i>'; }
     PIPE.lines.forEach(function (l) {
       var t = l[4], to = l[2], touch = to === id0 || l[1].indexOf(id0) >= 0, d;
+      if (t === "dot") return;
+      if (!ex(to) || !l[1].every(ex)) { if (to === first) tin = tin || l; else if (!ex(to) && l[1].indexOf(last) >= 0) tout = tout || l; return; }  // 장을 건너는 선은 긋지 않는다
       if (t === "adj") {  // 이웃 화살표(B) + 데이터 라벨(C)
-        if (!ex(to)) return; var x1 = P[l[1][0]][0] + 92, x2 = P[to][0]; d = "M" + x1 + ",54H" + (x2 - 6);
+        var x1 = P[l[1][0]][0] + nw, x2 = P[to][0]; d = "M" + x1 + ",54H" + (x2 - 6);
         path(d, touch); head("M" + (x2 - 6) + ",50l6,4l-6,4z", touch); lab(l[3], (x1 + x2) / 2, 79, touch); if (to === id0) dot(d);
-      } else if (t === "col") {  // L1: 3장 센서 → 4-01
-        var x41 = P["4-01"][0], bx = G[3][0] + G[3][1] + bd / 2;
-        if (c === 3) { d = "M" + cx("3-00") + ",82H" + (x41 - 12) + "V54H" + (x41 - 6); l[1].forEach(function (f) { path("M" + cx(f) + ",78V82", 1); }); path(d, 1); head("M" + (x41 - 6) + ",50l6,4l-6,4z", 1); lab(l[3], bx, 84, 1); }
-        else if (touch) { d = "M" + (G[3][0] + G[3][1]) + ",54H" + (x41 - 6); path(d, 1); head("M" + (x41 - 6) + ",50l6,4l-6,4z", 1); lab(l[3], bx, 79, 1); dot(d); }
-      } else if (touch || (ex(to) && l[1].every(ex))) segs.push({ l: l, touch: touch, span: Math.max.apply(null, l[1].map(function (f) { return Math.abs(cx(f) - cx(to)); })) });
-      else l[1].concat([to]).forEach(function (id) { ticks[id] = 1; });
+      } else segs.push({ l: l, touch: touch, span: Math.max.apply(null, l[1].map(function (f) { return Math.abs(cx(f) - cx(to)); })) });
     });
-    // 실제로 건너가는 선(A): 긴 선이 위 단. 같은 노드에 닿는 선은 윗변에서 나란히 벌린다
+    // 장 안에서 건너가는 선(A): 긴 선이 위 단. 같은 노드에 닿는 선은 윗변에서 나란히 벌린다
     var port = {}, used = {}, nl = 0, put = [];
     function pt(id, key) { port[id] = port[id] || []; if (port[id].indexOf(key) < 0) port[id].push(key); }
     segs.sort(function (a, b) { return b.span - a.span; });
     segs.forEach(function (sg, k) { sg.y = [8, 16, 24][k % 3]; sg.key = sg.l[0] + sg.l[2]; sg.l[1].concat([sg.l[2]]).forEach(function (id) { pt(id, sg.key); }); });
-    function px(id, key) { var a = port[id], st = P[id][2] === 92 ? 12 : P[id][2] === 100 ? 9 : 6; return Math.round(cx(id) + (a.indexOf(key) - (a.length - 1) / 2) * st); }
+    function px(id, key) { var a = port[id]; return Math.round(cx(id) + (a.indexOf(key) - (a.length - 1) / 2) * 12); }
     segs.forEach(function (sg) {
-      var l = sg.l, to = l[2], dx = px(to, sg.key), dy = P[to][1], isDot = l[4] === "dot", lx = 0, fx = px(l[1][0], sg.key);
+      var l = sg.l, to = l[2], dx = px(to, sg.key), dy = P[to][1], lx = 0, fx = px(l[1][0], sg.key);
       l[1].forEach(function (f) {
-        var sx = px(f, sg.key), s = dx > sx ? 1 : -1, d = "M" + sx + "," + P[f][1] + "V" + (sg.y + 6) + "Q" + sx + "," + sg.y + " " + (sx + 6 * s) + "," + sg.y + "H" + (dx - 6 * s) + "Q" + dx + "," + sg.y + " " + dx + "," + (sg.y + 6) + "V" + (dy - (isDot ? 2 : 6));
-        path(d, sg.touch && !isDot, isDot ? "dt" : ""); if (to === id0 && !isDot) dot(d); lx += (sx + dx) / 2 / l[1].length;
+        var sx = px(f, sg.key), s = dx > sx ? 1 : -1, d = "M" + sx + "," + P[f][1] + "V" + (sg.y + 6) + "Q" + sx + "," + sg.y + " " + (sx + 6 * s) + "," + sg.y + "H" + (dx - 6 * s) + "Q" + dx + "," + sg.y + " " + dx + "," + (sg.y + 6) + "V" + (dy - 6);
+        path(d, sg.touch); if (to === id0) dot(d); lx += (sx + dx) / 2 / l[1].length;
       });
-      if (isDot) svg += '<circle cx="' + dx + '" cy="' + (dy - 2) + '" r="2" class="dc"/>'; else head("M" + (dx - 4) + "," + (dy - 6) + "h8l-4,6z", sg.touch);
+      head("M" + (dx - 4) + "," + (dy - 6) + "h8l-4,6z", sg.touch);
       if (sg.touch && !used[l[0]] && nl < 2) {
-        var lw = l[3].replace(/[ -~·]/g, "").length * 14 + l[3].replace(/[^ -~·]/g, "").length * 8 + 14 + (l[0] === "L14" ? 15 : 0), ly = Math.max(-2, sg.y - 10), fr = [.5, .3, .7, .2, .8].filter(function (q) { var m = fx + (dx - fx) * q; return !put.some(function (r) { return Math.abs(r[2] - ly) < 20 && m - lw / 2 < r[1] + 6 && m + lw / 2 > r[0] - 6; }); })[0];
+        var lw = l[3].replace(/[ -~·]/g, "").length * 14 + l[3].replace(/[^ -~·]/g, "").length * 8 + 14 + (l[0] === "L14" ? 15 : 0), ly = Math.min(10, Math.max(-2, sg.y - 10)),  /* 10 = 노드 윗변(30)에 닿지 않는 가장 낮은 자리 */ fr = [.5, .3, .7, .2, .8].filter(function (q) { var m = fx + (dx - fx) * q; return !put.some(function (r) { return Math.abs(r[2] - ly) < 20 && m - lw / 2 < r[1] + 6 && m + lw / 2 > r[0] - 6; }); })[0];
         if (fr) { lx = Math.max(lw / 2, Math.min(W - lw / 2, fx + (dx - fx) * fr)); put.push([lx - lw / 2, lx + lw / 2, ly]); used[l[0]] = 1; nl++; lab(l[3], lx, ly, 1, l[0] === "L14" ? IC.lock : ""); }  // 자리가 없으면 라벨 없이(패널 4칸 칩에 나온다)
       }
     });
-    Object.keys(ticks).forEach(function (id) { if (P[id][2] !== 100 && !port[id]) svg += '<path d="M' + cx(id) + "," + (P[id][1] - 7) + 'v6" class="w"/>'; });
-    // 되돌아간 선(D 아래 단): 출발이 노드인 F5·F6만. 출발은 5-06의 "확인용" 결과다(test에서 출발하는 선은 없다)
-    var rl = [];
+    // 되돌아간 선(D 아래 단): 출발·도착이 모두 이 장 노드인 것만(F6). 출발은 5-06의 "확인용" 결과다(test에서 출발하는 선은 없다)
+    var rl = [], rf;
     PIPE.recs.forEach(function (r) {
-      if (!r[5]) return; var f = r[5], to = r[2][0], touch = f === id0 || to === id0; if (!touch && !(ex(f) && ex(to))) return;
-      var sx = cx(f) + (ex(f) ? 0 : 0), sy = ex(f) ? 124 : 68, dxx = cx(to), dy = ex(to) ? 124 : 69;
-      svg += '<path d="M' + sx + "," + sy + "V129H" + dxx + "V" + (dy + 6) + '" class="w rail"/><path d="M' + (dxx - 4) + "," + (dy + 6) + 'h8l-4,-6z" class="ah w"/>'; rl.push(r[0]); ring[to] = 1;
+      if (!r[5] || !ex(r[5]) || !ex(r[2][0])) return; var sx = cx(r[5]), dxx = cx(r[2][0]); rf = r[5];
+      svg += '<path d="M' + sx + ",124V129H" + dxx + 'V130" class="w rail"/><path d="M' + (dxx - 4) + ',130h8l-4,-6z" class="ah w"/>'; rl.push(r[0]); ring[r[2][0]] = 1;
     });
-    if (rl.length) { var rf = "5-06"; if (ex(rf)) lab(rl.join("·") + " · 확인용에서", Math.min(cx(rf), W - 70), 79, 1); else lab(rl.join("·") + " · 확인용에서", G[5][0] + G[5][1] / 2, 101, 1); }
-    // 노드·묶음·배지
+    if (rl.length) lab(rl.join("·") + " · 확인용에서", Math.min(cx(rf), W - 70), 79, 1);
+    // 입구·출구 꼬리표: 둘째 줄 = PIPE.lines 라벨 그대로. 켜짐 = 현재 노드가 그 선에 닿을 때
+    function tag(l, left) {
+      var on = left ? l[2] === id0 : l[1].indexOf(id0) >= 0, x = left ? x0 - g : xe + g, d;
+      h += '<span class="px' + (on ? " on" : "") + '" style="' + (left ? "right:" + (W - x) : "left:" + x) + 'px"><i>' + (left ? "← " + l[1][0][0] + "장에서" : "→ " + l[2][0] + "장으로") + "</i><b>" + l[3] + "</b></span>";
+      if (left) { d = "M" + x + ",54H" + (x0 - 6); path(d, on); head("M" + (x0 - 6) + ",50l6,4l-6,4z", on); if (on) dot(d); }
+      else if (l[4] === "col") { l[1].forEach(function (f) { path("M" + cx(f) + ",78V82", 1); }); path("M" + cx(l[1][0]) + ",82H" + (x - 12) + "V54H" + (x - 6), 1); head("M" + (x - 6) + ",50l6,4l-6,4z", 1); }  // 3장 모음선: 꼬리표에서 끝난다
+      else { path("M" + xe + ",54H" + (x - 6), on); head("M" + (x - 6) + ",50l6,4l-6,4z", on); }
+    }
+    if (tin) tag(tin, true); if (tout) tag(tout, false);
+    // 노드·배지
     PORD.forEach(function (n) {
-      var q = P[n.id], st = n.id === id0 ? " cur" : nb[n.id] ? " nb" : "", sel = n.id === id0;
-      if (ex(n.id)) {
-        h += '<button type="button" role="tab" class="pn' + st + (ring[n.id] ? " ring" : "") + '" data-id="' + n.id + '" aria-selected="' + sel + '" style="left:' + q[0] + 'px"><b>' + n.id.slice(2) + "</b> <span>" + n.name + "</span></button>";
-        if (n.run) h += '<i class="pm-run" style="left:' + (q[0] + 38) + 'px">실행 ' + n.run + "</i>";
-        if (c === 3) h += '<i class="pm-c" style="left:' + cx(n.id) + 'px">' + PIPE.cnt[n.id] + "</i>";
-        var cn = { F: 0, N: 0, P: 0 }, bw = 0, bh = "";
-        PIPE.recs.forEach(function (r) { if (r[2].indexOf(n.id) >= 0) cn[r[1]]++; });
-        ["F", "N", "P"].forEach(function (k) { if (cn[k]) { bw += (k === "F" ? 38 : 66) + (bw ? 4 : 0); bh += '<button type="button" class="pb ' + k + '" data-id="' + n.id + '" data-ly="rec" aria-label="' + BN[k][1] + " " + cn[k] + '건" title="' + BN[k][1] + " " + cn[k] + '건">' + IC[k] + "<i>" + BN[k][0] + "</i>" + cn[k] + "</button>"; } });
-        if (bh) h += '<div class="pm-b' + (bw > 70 ? " cp" : "") + '" style="left:' + cx(n.id) + 'px">' + bh + "</div>";
-      } else if (wide) h += '<button type="button" class="pc' + st + (ring[n.id] ? " ring" : "") + '" data-id="' + n.id + '" aria-label="' + nm(n.id) + '" style="left:' + q[0] + 'px"><b>' + n.id.slice(2) + '</b><span class="tip">' + nm(n.id) + "</span></button>";
+      if (!ex(n.id)) return; var q = P[n.id], st = n.id === id0 ? " cur" : nb[n.id] ? " nb" : "", sel = n.id === id0;
+      h += '<button type="button" role="tab" class="pn' + st + (ring[n.id] ? " ring" : "") + '" data-id="' + n.id + '" aria-selected="' + sel + '" style="left:' + q[0] + "px;width:" + nw + 'px"><b>' + n.id.slice(2) + "</b> <span>" + n.name + "</span></button>";
+      if (n.run) h += '<i class="pm-run" style="left:' + (q[0] + 38) + 'px">실행 ' + n.run + "</i>";
+      if (c === 3) h += '<i class="pm-c" style="left:' + cx(n.id) + 'px">' + PIPE.cnt[n.id] + "</i>";
+      var cn = { F: 0, N: 0, P: 0 }, bw = 0, bh = "";
+      PIPE.recs.forEach(function (r) { if (r[2].indexOf(n.id) >= 0) cn[r[1]]++; });
+      ["F", "N", "P"].forEach(function (k) { if (cn[k]) { bw += (k === "F" ? 38 : 66) + (bw ? 4 : 0); bh += '<button type="button" class="pb ' + k + '" data-id="' + n.id + '" data-ly="rec" aria-label="' + BN[k][1] + " " + cn[k] + '건" title="' + BN[k][1] + " " + cn[k] + '건">' + IC[k] + "<i>" + BN[k][0] + "</i>" + cn[k] + "</button>"; } });
+      if (bh) h += '<div class="pm-b' + (bw > 70 ? " cp" : "") + '" style="left:' + cx(n.id) + 'px">' + bh + "</div>";
     });
-    [3, 4, 5].forEach(function (ch) {
-      if (ch === c) return; var fb = PIPE.fb[ch] ? " " + IC.F + " " + PIPE.fb[ch] : "", any = PORD.some(function (n) { return n.ch === ch && nb[n.id]; });
-      if (wide) h += '<i class="pm-g" style="left:' + (G[ch][0] + 104) + 'px">' + PIPE.ch[ch] + fb + "</i>";
-      else h += '<button type="button" class="pg' + (any ? " nb" : "") + '" data-ch="' + ch + '" style="left:' + G[ch][0] + 'px">' + PIPE.ch[ch] + "</button>" + (fb ? '<i class="pm-g" style="left:' + (G[ch][0] + 50) + 'px">' + fb + "</i>" : "");
-    });
-    h += '<span class="pe' + (nb["6"] ? " nb" : "") + '" style="left:' + P["6"][0] + 'px">→ 6장</span>';
     box.classList.toggle("play", playing);
     box.innerHTML = '<svg class="pm-l" width="' + W + '" height="132" aria-hidden="true">' + svg + "</svg>" + h + dots;
   }
   function pmAll() { [3, 4, 5].forEach(pmDraw); }
   function pmGo(id, ly) {
-    if (document.activeElement && document.activeElement.blur && (id === "6" || PN[id].ch !== cur)) document.activeElement.blur();  // 다른 장으로 넘어갈 때: 숨는 장에 포커스가 남지 않게
-    if (id === "6") { go(6); return; } var n = PN[id]; if (n.ch !== cur) go(n.ch);
+    if (document.activeElement && document.activeElement.blur && PN[id].ch !== cur) document.activeElement.blur();  // 다른 장으로 넘어갈 때: 숨는 장에 포커스가 남지 않게
+    var n = PN[id]; if (n.ch !== cur) go(n.ch);
     if (n.ch === 3) selMod(MODULES[n.i].key); else if (n.ch === 4) selFlow(n.i); else learnGo(n.i);
     if (ly) lyGo(PINF[n.ch], ly, true);
   }
   [3, 4, 5].forEach(function (c) {
     PM[c].classList.add("pm");
-    PM[c].addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; if (b.dataset.ch) go(+b.dataset.ch); else pmGo(b.dataset.id, b.dataset.ly); });
+    PM[c].addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; pmGo(b.dataset.id, b.dataset.ly); });
     PINF[c].addEventListener("click", function (e) {
       var b = e.target.closest("button"); if (!b) return;
       if (b.dataset.id) pmGo(b.dataset.id); else if (b.dataset.ly) lyGo(PINF[c], b.dataset.ly, b.classList.contains("asm"));
@@ -270,8 +264,8 @@
   function panel(el, id, o) {
     var n = PN[id], ins = [], outs = [];
     PIPE.lines.forEach(function (l) { if (l[4] === "dot") return; if (l[2] === id) l[1].forEach(function (f) { if (ins.indexOf(f) < 0) ins.push(f); }); if (l[1].indexOf(id) >= 0 && outs.indexOf(l[2]) < 0) outs.push(l[2]); });
-    if (id === "4-06") ins = ["5-03"].concat(ins.filter(function (f) { return f[0] !== "5"; }));  // "← 5장 모델"이 첫째(학습이 끝난 모델을 쓰는 단계)
-    function cp(a, ar) { return a.slice(0, 2).map(function (t) { return '<button type="button" class="nc" data-id="' + t + '" title="' + nm(t) + '" aria-label="' + nm(t) + (ar === "←" ? "에서 받음" : "(으)로 보냄") + '">' + (id === "4-06" && t === "5-03" ? "5장 모델" : t === "6" ? "6장" : t) + "</button>"; }).join("") + (a.length > 2 ? '<span class="nc" title="' + a.slice(2).map(nm).join(", ") + '">+' + (a.length - 2) + "</span>" : ""); }
+    // r7: 칩은 같은 장 노드만. 4-06 받는 것의 "5장 모델"만 표시용(span)으로 첫째 자리에 남긴다(학습이 끝난 모델을 실제로 받아 쓰는 단계)
+    function cp(a, ar) { a = a.filter(function (t) { return t[0] === id[0]; }); return (id === "4-06" && ar === "←" ? '<span class="nc xm">5장 모델</span>' : "") + a.slice(0, 2).map(function (t) { return '<button type="button" class="nc" data-id="' + t + '" title="' + nm(t) + '" aria-label="' + nm(t) + (ar === "←" ? "에서 받음" : "(으)로 보냄") + '">' + t + "</button>"; }).join("") + (a.length > 2 ? '<span class="nc" title="' + a.slice(2).map(nm).join(", ") + '">+' + (a.length - 2) + "</span>" : ""); }
     function it(x) { return typeof x === "string" ? "<p>" + gtag(x, "g") + "</p>" : x.h; }
     var rec = PIPE.recs.filter(function (r) { return r[2].indexOf(id) >= 0 || r[5] === id; }).map(function (r) {
       return { h: '<p class="rc">' + IC[r[1]] + "<b>" + r[0] + "</b> · " + (r[3] ? r[3] + " · " : "") + r[4] + (r[5] === id ? " (이 노드의 확인용 결과에서 출발 → " + r[2][0] + ")" : r[5] ? " (" + r[5] + " 확인용에서)" : "") + "</p>" }; });
@@ -493,7 +487,7 @@
     if (k === 1) o.est.push(B[1]);
     if (k === 2) { o.core = DIA[0][1]; o.more.push(B[2]); o.res.push(B[0], B[1]); o.est.push(B[3], M[0]); o.ev.push({ h: '<div class="chips"><span class="chh">FD001 permutation 몫</span>' + chips(K6.FD001.map(function (b) { return b[0] + " " + b[1].toFixed(2); })) + "</div>" }, DIA[0][0], DIA[0][2]); }
     if (k === 3) { o.est.push(B[1]); o.res.push(B[2], B[3]); o.more.push(M[0], DIA[1][1], DIA[1][2]); o.ev.push("FD001 전형 엔진 · 설명용 예시(모델 예측) · 신경망은 FD001 기준 15-8-3-8-15 · 선 굵기는 실제 값 아님", DIA[1][0]); }
-    if (k === 4) o.more.push(B[1], B[2]);
+    if (k === 4) o.more.push(B[1]);  // r7: 셋째 문장(다른 장 참조)은 content.js에서 뺐다
     if (k === 5) { o.res.push("FD001 RMSE [HGB, Ridge]: " + CHK3.map(function (b) { return b[0].replace(/\(겹 밖.*\)/, "") + " " + b[1].toFixed(2) + " / " + b[2].toFixed(2); }).join(" · ")); o.est.push(B[1], B[2], B[3]); o.ev.push(LX[5][0]); }
     o.ev.push({ h: "<p>출처: " + c.src + (k === 0 ? " · " + $(".dsrc").innerHTML.replace("g7", "g") : "") + "</p>" });
     panel(lInfo, "5-0" + (k + 1), o); pmDraw(5);

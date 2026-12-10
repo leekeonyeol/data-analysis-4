@@ -599,22 +599,21 @@ details.more[open] > summary::before { content: "− "; }
 #modTabs.pm button, #flowTabs.pm button, #learnTabs.pm button { position: absolute; flex: none; font-size: 14px; line-height: 20px; font-weight: 500; color: #ccc; background: rgba(0,0,0,.72);
   border: 1px solid rgba(255,255,255,.3); border-radius: 30px; white-space: nowrap; transition: none; }
 .pm button b { font-family: var(--en); letter-spacing: 0; font-weight: inherit; }
-.pm .pn { top: 30px; width: 92px; height: 48px; padding: 3px 0 0; }
+.pm .pn { top: 30px; height: 48px; padding: 3px 0 0; }  /* 폭은 app.js pmDraw가 준다(r7: 112 / 좁은 화면 88) */
 .pm .pn b { display: block; text-align: left; padding-left: 14px; } .pm .pn span { display: block; text-align: center; }
-.pm .pc { top: 40px; width: 28px; height: 28px; } .pm .pg { top: 40px; width: 100px; height: 28px; }
 #modTabs.pm button:hover, #flowTabs.pm button:hover, #learnTabs.pm button:hover, .pm button:focus-visible { border-color: #fff; color: #fff; }
 #modTabs.pm button.nb, #flowTabs.pm button.nb, #learnTabs.pm button.nb { border: 2px solid #fff; color: #fff; }
 #modTabs.pm button.cur, #flowTabs.pm button.cur, #learnTabs.pm button.cur { background: #000; border: 2px solid var(--red); color: #fff; font-weight: 700; box-shadow: 0 0 0 4px rgba(237,28,42,.3); }
 .pm .pn.nb, .pm .pn.cur { padding-top: 2px; } .pm .pn.nb b, .pm .pn.cur b { padding-left: 13px; }
-.pm .tip { display: none; position: absolute; z-index: 3; left: 50%; top: -32px; transform: translateX(-50%); height: 26px; line-height: 24px; padding: 0 10px; background: #000; border: 1px solid rgba(255,255,255,.3);
-  border-radius: 13px; color: #fff; font-family: var(--ko); font-weight: 500; letter-spacing: -0.04em; box-shadow: var(--sh); }
-.pm .pc:hover .tip, .pm .pc:focus-visible .tip { display: block; }
 .pm i { font-style: normal; }
-.pm-run, .pm-t, .pm-g, .pm-c, .pe { position: absolute; font-size: 14px; line-height: 20px; white-space: nowrap; pointer-events: none; color: #ccc; }
+.pm-run, .pm-t, .pm-c { position: absolute; font-size: 14px; line-height: 20px; white-space: nowrap; pointer-events: none; color: #ccc; }
 .pm-run { top: 34px; color: #999; }
-.pm-t { transform: translateX(-50%); background: #000; padding: 0 6px; } .pm-t.on { color: #fff; font-weight: 700; } .pm-t svg, .pm-g svg { vertical-align: -1px; }
-.pm-g { top: 79px; transform: translateX(-50%); } .pm-c { top: 101px; transform: translateX(-50%); }
-.pe { top: 44px; } .pe.nb { color: #fff; font-weight: 700; }
+.pm-t { transform: translateX(-50%); background: #000; padding: 0 6px; } .pm-t.on { color: #fff; font-weight: 700; } .pm-t svg { vertical-align: -1px; }
+.pm-c { top: 101px; transform: translateX(-50%); }
+/* r7(redesign/05_김고와_장분리지침 2절): 입구·출구 꼬리표. 표시만(누를 수 없음), 모서리 10px로 노드(30px)와 구분 */
+.pm .px { position: absolute; top: 30px; height: 48px; min-width: 88px; max-width: 120px; padding: 0 10px; display: flex; flex-direction: column; justify-content: center; align-items: center; background: #000; border: 1px solid #999; border-radius: 10px;
+  font-size: 14px; line-height: 20px; font-weight: 500; color: #ccc; white-space: nowrap; pointer-events: none; }
+.pm .px b { font-weight: 500; } .pm .px.on { border: 2px solid #fff; padding: 0 9px; } .pm .px.on b { color: #fff; font-weight: 700; }
 .pm-b { position: absolute; top: 100px; transform: translateX(-50%); display: flex; gap: 4px; }
 #modTabs.pm .pb, #flowTabs.pm .pb, #learnTabs.pm .pb { position: static; height: 22px; line-height: 20px; padding: 0 6px; border-radius: 11px; display: inline-flex; align-items: center; gap: 3px; background: #000; }
 #flowTabs.pm .pb.F, #learnTabs.pm .pb.F { border: 1px solid #fff; color: #fff; } #flowTabs.pm .pb.N, #learnTabs.pm .pb.N { border: 1px solid #999; color: #ccc; } #flowTabs.pm .pb.P, #learnTabs.pm .pb.P { border: 1px dashed #ccc; color: #ccc; }
@@ -646,6 +645,7 @@ details.more[open] > summary::before { content: "− "; }
 .io p { font-size: 14px; line-height: 20px; font-weight: 500; color: #fff; word-break: keep-all; }
 .io .nc { display: inline-block; height: 22px; line-height: 20px; padding: 0 8px; margin: 2px 4px 2px 0; border: 1px solid rgba(255,255,255,.3); border-radius: 11px; font-size: 14px; color: #ccc; white-space: nowrap; }
 .io button.nc:hover, .io button.nc:focus-visible { border-color: #fff; color: #fff; }
+.io .nc.xm { border-color: #999; color: #fff; }  /* r7: 4-06 "5장 모델" — 표시만(span) */
 .io .role { margin-top: 6px; }
 .lyt { display: flex; gap: 2px; height: 30px; align-items: center; flex: none; }
 .lyt button { font-size: 14px; line-height: 26px; padding: 0 6px; color: #ccc; border-bottom: 2px solid transparent; white-space: nowrap; } .lyt button.on { color: #fff; font-weight: 700; border-bottom-color: #fff; } .lyt button:disabled { color: #999; cursor: default; }

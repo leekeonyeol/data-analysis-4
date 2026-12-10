@@ -1,0 +1,54 @@
+{
+ "errors": [
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#4"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/cmapss/html/index.html#1"
+  }
+ ],
+ "results": [
+  {
+   "job": "4",
+   "js": "warm up"
+  },
+  {
+   "job": "1",
+   "js": "{\"nav\":[\"1#1\",\"2#2\",\"3#3\",\"4#4\",\"5#5\",\"6#6\",\"7#7\"],\"gnb\":[1,2,3,4,5,6,7],\"node\":[\"3-00 => 00 전체 | 00 전체 | cur 3\",\"3-01 => 01 팬 | 01 팬 | cur 3\",\"3-02 => 02 저압 압축기 | 02 저압 압축기 | cur 3\",\"3-03 => 03 고압 압축기 | 03 고압 압축기 | cur 3\",\"3-04 => 04 연소기 | 04 연소기 | cur 3\",\"3-05 => 05 터빈 | 05 터빈 | cur 3\",\"4-01 => 01 한 줄 | 01 한 줄 | cur 4\",\"4-02 => 02 수신 | 02 수신 | cur 4\",\"4-03 => 03 상수 빼기 | 03 상수 빼기 | cur 4\",\"4-04 => 04 조건 맞추기 | 04 조건 맞추기 | cur 4\",\"4-05 => 05 입력 | 05 입력 | cur 4\",\"4-06 => 06 예측·경보 | 06 예측·경보 | cur 4\",\"5-01 => 01 나누기 | 01 나누기 | cur 5\",\"5-02 => 02 정답 | 02 정답 | cur 5\",\"5-03 => 03 수명 모델 | 03 수명 모델 | cur 5\",\"5-04 => 04 경보 모델 | 04 경보 모델 | cur 5\",\"5-05 => 05 비교 규칙 | 05 비교 규칙 | cur 5\",\"5-06 => 06 세 번 확인 | 06 세 번 확인 | cur 5\"],\"chip\":\"5-01 => 01 나누기 | 01 나누기 cur 5\",\"badge\":\"5-01 => 01 나누기 | 01 나누기 ly=rec\",\"tagHit\":\"→ 6장으로예측·판정 -> elementFromPoint=DIV.tabs fx pm tabindex=-1 cur 4\",\"xm\":[\"SPAN\",\"5장 모델\",\"rgb(255, 255, 255)\",\"rgb(153, 153, 153)\",\"14px\",\"22px\"],\"key\":[\"03 상수 빼기 | 03 상수 빼기\"]}"
+  }
+ ]
+}
