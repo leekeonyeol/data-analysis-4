@@ -1,0 +1,989 @@
+[
+ {
+  "id": "p1",
+  "pageMm": [
+   297,
+   210
+  ],
+  "bodyMm": [
+   267,
+   150.26
+  ],
+  "scrollH": 568,
+  "clientH": 568,
+  "overflowMm": -6.55,
+  "overflowLines": -1,
+  "deepest": "DIV.terms aux c12",
+  "titleLines": 1,
+  "fontPt": {
+   "8": 27,
+   "9": 112,
+   "12": 128,
+   "14": 15,
+   "18": 39,
+   "10.5": 300
+  },
+  "contrast": {
+   "rgb(179, 64, 15) on rgb(255, 255, 255)": 5.74,
+   "rgb(0, 0, 0) on rgb(255, 255, 255)": 21,
+   "rgb(89, 89, 89) on rgb(255, 255, 255)": 7,
+   "rgb(255, 255, 255) on rgb(179, 64, 15)": 5.74,
+   "rgb(0, 0, 0) on rgb(251, 237, 230)": 18.36
+  },
+  "bodyChars": 327,
+  "paras": [
+   {
+    "maxLine": 25,
+    "lines": 2,
+    "chars": 48,
+    "avg": 24,
+    "widthMm": 85.67
+   },
+   {
+    "maxLine": 23,
+    "lines": 2,
+    "chars": 46,
+    "avg": 23,
+    "widthMm": 85.67
+   },
+   {
+    "maxLine": 28,
+    "lines": 2,
+    "chars": 51,
+    "avg": 25.5,
+    "widthMm": 85.67
+   }
+  ],
+  "tables": 0,
+  "figs": 1,
+  "spills": [],
+  "figsMm": [
+   [
+    267,
+    84
+   ]
+  ],
+  "cols": [
+   -52.9,
+   -28.86,
+   -6.55
+  ],
+  "fontFamily": "\"Malgun Gothic\", \"맑은 고딕\", sans-serif",
+  "fontsOk": true
+ },
+ {
+  "id": "p2",
+  "pageMm": [
+   297,
+   210
+  ],
+  "bodyMm": [
+   267,
+   162.26
+  ],
+  "scrollH": 613,
+  "clientH": 613,
+  "overflowMm": -0.03,
+  "overflowLines": 0,
+  "deepest": "DIV.c18",
+  "titleLines": 1,
+  "fontPt": {
+   "8": 39,
+   "9": 201,
+   "12": 237,
+   "14": 21,
+   "18": 50,
+   "10.5": 338
+  },
+  "contrast": {
+   "rgb(179, 64, 15) on rgb(255, 255, 255)": 5.74,
+   "rgb(0, 0, 0) on rgb(255, 255, 255)": 21,
+   "rgb(89, 89, 89) on rgb(255, 255, 255)": 7
+  },
+  "bodyChars": 459,
+  "paras": [
+   {
+    "maxLine": 29,
+    "lines": 5,
+    "chars": 121,
+    "avg": 24.2,
+    "widthMm": 85.67
+   },
+   {
+    "maxLine": 29,
+    "lines": 5,
+    "chars": 121,
+    "avg": 24.2,
+    "widthMm": 85.67
+   }
+  ],
+  "tables": 0,
+  "figs": 2,
+  "spills": [],
+  "figsMm": [
+   [
+    176.3,
+    112
+   ],
+   [
+    85.7,
+    24
+   ]
+  ],
+  "cols": [
+   -0.03,
+   -37.69
+  ],
+  "fontFamily": "\"Malgun Gothic\", \"맑은 고딕\", sans-serif",
+  "fontsOk": true
+ },
+ {
+  "id": "p3",
+  "pageMm": [
+   297,
+   210
+  ],
+  "bodyMm": [
+   267,
+   162.26
+  ],
+  "scrollH": 613,
+  "clientH": 613,
+  "overflowMm": -14.04,
+  "overflowLines": -2.1,
+  "deepest": "DIV.c15",
+  "titleLines": 1,
+  "fontPt": {
+   "8": 309,
+   "9": 20,
+   "12": 135,
+   "14": 30,
+   "18": 43,
+   "10.5": 426
+  },
+  "contrast": {
+   "rgb(179, 64, 15) on rgb(255, 255, 255)": 5.74,
+   "rgb(0, 0, 0) on rgb(255, 255, 255)": 21,
+   "rgb(89, 89, 89) on rgb(255, 255, 255)": 7,
+   "rgb(255, 255, 255) on rgb(179, 64, 15)": 5.74,
+   "rgb(0, 0, 0) on rgb(255,255,255)": 21
+  },
+  "bodyChars": 170,
+  "paras": [
+   {
+    "maxLine": 40,
+    "lines": 4,
+    "chars": 140,
+    "avg": 35,
+    "widthMm": 131
+   }
+  ],
+  "tables": 0,
+  "figs": 1,
+  "spills": [
+   "DIV.dg \"해커톤팀빌딩커뮤니티학습더보기검색창로그\" sw410/cw409 sh420/ch416",
+   "DIV.mainrow \"대회안내대회 개요평가 기준규칙/가이드\" sw410/cw409 sh393/ch389",
+   "SPAN.g \"③\" sw14/cw14 sh16/ch14",
+   "SPAN.g \"⑤\" sw14/cw14 sh16/ch14",
+   "SPAN.g \"⑤\" sw14/cw14 sh16/ch14",
+   "DIV.right \"주최 상금대회 기간참가 신청 기간참가\" sw220/cw219 sh393/ch389",
+   "DIV.strip \"대회 개요①평가 기준①규칙/가이드라인\" sw219/cw217 sh270/ch266",
+   "DIV.sl \"③\" sw19/cw19 sh18/ch16",
+   "DIV.sl \"⑤\" sw19/cw19 sh18/ch16",
+   "SPAN.g \"③\" sw14/cw14 sh16/ch14",
+   "SPAN.ar fx \"\" sw23/cw19 sh2/ch0",
+   "SPAN.g \"④\" sw14/cw14 sh16/ch14",
+   "SPAN.ar fx \"\" sw23/cw19 sh2/ch0",
+   "SPAN.g \"⑤\" sw14/cw14 sh16/ch14",
+   "SPAN.ar fx \"\" sw23/cw19 sh2/ch0"
+  ],
+  "figsMm": [
+   [
+    267,
+    110
+   ]
+  ],
+  "cols": [
+   -614.99,
+   -44.28,
+   -19.85,
+   -14.04
+  ],
+  "fontFamily": "\"Malgun Gothic\", \"맑은 고딕\", sans-serif",
+  "fontsOk": true
+ },
+ {
+  "id": "p4",
+  "pageMm": [
+   297,
+   210
+  ],
+  "bodyMm": [
+   267,
+   162.26
+  ],
+  "scrollH": 613,
+  "clientH": 613,
+  "overflowMm": -19.96,
+  "overflowLines": -3,
+  "deepest": "DIV.c12 aux mt",
+  "titleLines": 1,
+  "fontPt": {
+   "8": 54,
+   "12": 259,
+   "14": 39,
+   "18": 34,
+   "10.5": 402
+  },
+  "contrast": {
+   "rgb(179, 64, 15) on rgb(255, 255, 255)": 5.74,
+   "rgb(0, 0, 0) on rgb(255, 255, 255)": 21,
+   "rgb(0, 0, 0) on rgb(242, 242, 242)": 18.76,
+   "rgb(89, 89, 89) on rgb(255, 255, 255)": 7
+  },
+  "bodyChars": 404,
+  "paras": [
+   {
+    "maxLine": 38,
+    "lines": 4,
+    "chars": 154,
+    "avg": 38.5,
+    "widthMm": 131
+   },
+   {
+    "maxLine": 39,
+    "lines": 4,
+    "chars": 142,
+    "avg": 35.5,
+    "widthMm": 131
+   }
+  ],
+  "tables": 1,
+  "figs": 0,
+  "spills": [],
+  "figsMm": [],
+  "cols": [
+   -824.99,
+   -59.38,
+   -29.14,
+   -29.14,
+   -824.99
+  ],
+  "fontFamily": "\"Malgun Gothic\", \"맑은 고딕\", sans-serif",
+  "fontsOk": true
+ },
+ {
+  "id": "p5",
+  "pageMm": [
+   297,
+   210
+  ],
+  "bodyMm": [
+   267,
+   162.26
+  ],
+  "scrollH": 613,
+  "clientH": 613,
+  "overflowMm": -13.19,
+  "overflowLines": -2,
+  "deepest": "DIV.c12 mt",
+  "titleLines": 1,
+  "fontPt": {
+   "8": 12,
+   "9": 152,
+   "12": 128,
+   "18": 36,
+   "10.5": 547
+  },
+  "contrast": {
+   "rgb(179, 64, 15) on rgb(255, 255, 255)": 5.74,
+   "rgb(0, 0, 0) on rgb(255, 255, 255)": 21,
+   "rgb(255, 255, 255) on rgb(179, 64, 15)": 5.74,
+   "rgb(0, 0, 0) on rgb(242, 242, 242)": 18.76,
+   "rgb(89, 89, 89) on rgb(255, 255, 255)": 7
+  },
+  "bodyChars": 129,
+  "paras": [
+   {
+    "maxLine": 25,
+    "lines": 6,
+    "chars": 129,
+    "avg": 21.5,
+    "widthMm": 85.67
+   }
+  ],
+  "tables": 1,
+  "figs": 1,
+  "spills": [],
+  "figsMm": [
+   [
+    176.3,
+    67
+   ]
+  ],
+  "cols": [
+   -122.89,
+   -87.08,
+   -13.19
+  ],
+  "fontFamily": "\"Malgun Gothic\", \"맑은 고딕\", sans-serif",
+  "fontsOk": true
+ },
+ {
+  "id": "p6",
+  "pageMm": [
+   297,
+   210
+  ],
+  "bodyMm": [
+   267,
+   162.26
+  ],
+  "scrollH": 613,
+  "clientH": 613,
+  "overflowMm": -5.75,
+  "overflowLines": -0.9,
+  "deepest": "DIV.c12 aux w5 mt",
+  "titleLines": 1,
+  "fontPt": {
+   "8": 24,
+   "12": 286,
+   "14": 44,
+   "18": 42,
+   "10.5": 309
+  },
+  "contrast": {
+   "rgb(179, 64, 15) on rgb(255, 255, 255)": 5.74,
+   "rgb(0, 0, 0) on rgb(255, 255, 255)": 21,
+   "rgb(0, 0, 0) on rgb(242, 242, 242)": 18.76,
+   "rgb(89, 89, 89) on rgb(255, 255, 255)": 7
+  },
+  "bodyChars": 406,
+  "paras": [
+   {
+    "maxLine": 25,
+    "lines": 5,
+    "chars": 107,
+    "avg": 21.4,
+    "widthMm": 85.67
+   },
+   {
+    "maxLine": 23,
+    "lines": 4,
+    "chars": 85,
+    "avg": 21.3,
+    "widthMm": 85.67
+   },
+   {
+    "maxLine": 25,
+    "lines": 5,
+    "chars": 104,
+    "avg": 20.8,
+    "widthMm": 85.67
+   }
+  ],
+  "tables": 0,
+  "figs": 3,
+  "spills": [
+   "OUT-OF-FIG svg.[object SVGAnimatedString] \"\""
+  ],
+  "figsMm": [
+   [
+    85.67,
+    84
+   ],
+   [
+    85.67,
+    84
+   ],
+   [
+    85.67,
+    84
+   ]
+  ],
+  "cols": [
+   -1244.98,
+   -1244.98,
+   -1244.98,
+   -70.28,
+   -70.28,
+   -70.02,
+   -56.92,
+   -20.12,
+   -26.68,
+   -20.12,
+   -6.17
+  ],
+  "fontFamily": "\"Malgun Gothic\", \"맑은 고딕\", sans-serif",
+  "fontsOk": true
+ },
+ {
+  "id": "p7",
+  "pageMm": [
+   297,
+   210
+  ],
+  "bodyMm": [
+   267,
+   162.26
+  ],
+  "scrollH": 613,
+  "clientH": 613,
+  "overflowMm": -10.32,
+  "overflowLines": -1.6,
+  "deepest": "DIV.c16 mt",
+  "titleLines": 1,
+  "fontPt": {
+   "8": 15,
+   "12": 280,
+   "18": 42,
+   "10.5": 641
+  },
+  "contrast": {
+   "rgb(179, 64, 15) on rgb(255, 255, 255)": 5.74,
+   "rgb(0, 0, 0) on rgb(255, 255, 255)": 21,
+   "rgb(0, 0, 0) on rgb(242, 242, 242)": 18.76,
+   "rgb(255, 255, 255) on rgb(179, 64, 15)": 5.74,
+   "rgb(89, 89, 89) on rgb(255, 255, 255)": 7
+  },
+  "bodyChars": 369,
+  "paras": [
+   {
+    "maxLine": 39,
+    "lines": 4,
+    "chars": 143,
+    "avg": 35.8,
+    "widthMm": 131
+   },
+   {
+    "maxLine": 37,
+    "lines": 4,
+    "chars": 144,
+    "avg": 36,
+    "widthMm": 131
+   }
+  ],
+  "tables": 1,
+  "figs": 1,
+  "spills": [
+   "SPAN.ar \"\" sw59/cw56 sh2/ch0",
+   "SPAN.ar \"\" sw59/cw56 sh2/ch0"
+  ],
+  "figsMm": [
+   [
+    267,
+    24
+   ]
+  ],
+  "cols": [
+   -83.92,
+   -1454.98,
+   -40.56,
+   -10.32,
+   -10.32
+  ],
+  "fontFamily": "\"Malgun Gothic\", \"맑은 고딕\", sans-serif",
+  "fontsOk": true
+ },
+ {
+  "id": "p8",
+  "pageMm": [
+   297,
+   210
+  ],
+  "bodyMm": [
+   267,
+   162.26
+  ],
+  "scrollH": 613,
+  "clientH": 613,
+  "overflowMm": -17.56,
+  "overflowLines": -2.7,
+  "deepest": "DIV.c12 mt",
+  "titleLines": 1,
+  "fontPt": {
+   "8": 12,
+   "9": 321,
+   "12": 130,
+   "18": 43,
+   "10.5": 117
+  },
+  "contrast": {
+   "rgb(179, 64, 15) on rgb(255, 255, 255)": 5.74,
+   "rgb(0, 0, 0) on rgb(255, 255, 255)": 21,
+   "rgb(255, 255, 255) on rgb(179, 64, 15)": 5.74,
+   "rgb(89, 89, 89) on rgb(255, 255, 255)": 7
+  },
+  "bodyChars": 131,
+  "paras": [
+   {
+    "maxLine": 40,
+    "lines": 4,
+    "chars": 131,
+    "avg": 32.8,
+    "widthMm": 131
+   }
+  ],
+  "tables": 0,
+  "figs": 1,
+  "spills": [
+   "SPAN.ar \"\" sw103/cw99 sh2/ch0",
+   "SPAN.ar \"\" sw103/cw99 sh2/ch0"
+  ],
+  "figsMm": [
+   [
+    267,
+    101.09
+   ]
+  ],
+  "cols": [
+   -47.8,
+   -17.56
+  ],
+  "fontFamily": "\"Malgun Gothic\", \"맑은 고딕\", sans-serif",
+  "fontsOk": true
+ },
+ {
+  "id": "p9",
+  "pageMm": [
+   297,
+   210
+  ],
+  "bodyMm": [
+   267,
+   162.26
+  ],
+  "scrollH": 613,
+  "clientH": 613,
+  "overflowMm": -12.26,
+  "overflowLines": -1.9,
+  "deepest": "DIV.c14 col",
+  "titleLines": 1,
+  "fontPt": {
+   "8": 240,
+   "9": 302,
+   "12": 367,
+   "18": 42,
+   "10.5": 39
+  },
+  "contrast": {
+   "rgb(179, 64, 15) on rgb(255, 255, 255)": 5.74,
+   "rgb(0, 0, 0) on rgb(255, 255, 255)": 21,
+   "rgb(89, 89, 89) on rgb(255, 255, 255)": 7,
+   "rgb(255, 255, 255) on rgb(179, 64, 15)": 5.74,
+   "rgb(179, 64, 15) on rgb(251, 237, 230)": 5.02,
+   "rgb(0, 0, 0) on rgb(251, 237, 230)": 18.36,
+   "rgb(0, 0, 0) on rgb(242, 242, 242)": 18.76,
+   "rgb(255, 255, 255) on rgb(0, 0, 0)": 21,
+   "rgb(89, 89, 89) on rgb(251, 237, 230)": 6.12
+  },
+  "bodyChars": 375,
+  "paras": [
+   {
+    "maxLine": 25,
+    "lines": 6,
+    "chars": 141,
+    "avg": 23.5,
+    "widthMm": 85.67
+   },
+   {
+    "maxLine": 26,
+    "lines": 4,
+    "chars": 93,
+    "avg": 23.3,
+    "widthMm": 85.67
+   },
+   {
+    "maxLine": 27,
+    "lines": 2,
+    "chars": 52,
+    "avg": 26,
+    "widthMm": 85.67
+   },
+   {
+    "maxLine": 30,
+    "lines": 4,
+    "chars": 89,
+    "avg": 22.3,
+    "widthMm": 85.67
+   }
+  ],
+  "tables": 0,
+  "figs": 1,
+  "spills": [
+   "SPAN.ar \"\" sw19/cw15 sh2/ch0",
+   "SPAN.ar \"\" sw19/cw15 sh2/ch0",
+   "SPAN.ar \"\" sw19/cw15 sh2/ch0"
+  ],
+  "figsMm": [
+   [
+    176.3,
+    150
+   ]
+  ],
+  "cols": [
+   -12.26,
+   -12.26
+  ],
+  "fontFamily": "\"Malgun Gothic\", \"맑은 고딕\", sans-serif",
+  "fontsOk": true
+ },
+ {
+  "id": "p10",
+  "pageMm": [
+   297,
+   210
+  ],
+  "bodyMm": [
+   267,
+   162.26
+  ],
+  "scrollH": 613,
+  "clientH": 613,
+  "overflowMm": -10.66,
+  "overflowLines": -1.6,
+  "deepest": "DIV.c16 mt",
+  "titleLines": 1,
+  "fontPt": {
+   "8": 43,
+   "9": 345,
+   "12": 397,
+   "18": 43,
+   "10.5": 65
+  },
+  "contrast": {
+   "rgb(179, 64, 15) on rgb(255, 255, 255)": 5.74,
+   "rgb(0, 0, 0) on rgb(255, 255, 255)": 21,
+   "rgb(255, 255, 255) on rgb(179, 64, 15)": 5.74,
+   "rgb(89, 89, 89) on rgb(255, 255, 255)": 7,
+   "rgb(0, 0, 0) on rgb(251, 237, 230)": 18.36,
+   "rgb(89, 89, 89) on rgb(251, 237, 230)": 6.12
+  },
+  "bodyChars": 400,
+  "paras": [
+   {
+    "maxLine": 41,
+    "lines": 2,
+    "chars": 75,
+    "avg": 37.5,
+    "widthMm": 131
+   },
+   {
+    "maxLine": 43,
+    "lines": 3,
+    "chars": 90,
+    "avg": 30,
+    "widthMm": 131
+   },
+   {
+    "maxLine": 40,
+    "lines": 3,
+    "chars": 86,
+    "avg": 28.7,
+    "widthMm": 131
+   },
+   {
+    "maxLine": 41,
+    "lines": 3,
+    "chars": 81,
+    "avg": 27,
+    "widthMm": 131
+   },
+   {
+    "maxLine": 43,
+    "lines": 2,
+    "chars": 68,
+    "avg": 34,
+    "widthMm": 131
+   }
+  ],
+  "tables": 0,
+  "figs": 2,
+  "spills": [
+   "SPAN.ar \"\" sw19/cw15 sh2/ch0",
+   "SPAN.ar \"\" sw19/cw15 sh2/ch0",
+   "SPAN.ar \"\" sw19/cw15 sh2/ch0"
+  ],
+  "figsMm": [
+   [
+    131,
+    90
+   ],
+   [
+    131,
+    90
+   ]
+  ],
+  "cols": [
+   -149.13,
+   -11.72,
+   -18.28
+  ],
+  "fontFamily": "\"Malgun Gothic\", \"맑은 고딕\", sans-serif",
+  "fontsOk": true
+ },
+ {
+  "id": "p11",
+  "pageMm": [
+   297,
+   210
+  ],
+  "bodyMm": [
+   267,
+   162.26
+  ],
+  "scrollH": 613,
+  "clientH": 613,
+  "overflowMm": -5.8,
+  "overflowLines": -0.9,
+  "deepest": "DIV.c12 mt",
+  "titleLines": 1,
+  "fontPt": {
+   "8": 16,
+   "9": 141,
+   "12": 139,
+   "18": 41,
+   "10.5": 448
+  },
+  "contrast": {
+   "rgb(179, 64, 15) on rgb(255, 255, 255)": 5.74,
+   "rgb(0, 0, 0) on rgb(255, 255, 255)": 21,
+   "rgb(0, 0, 0) on rgb(242, 242, 242)": 18.76,
+   "rgb(89, 89, 89) on rgb(255, 255, 255)": 7
+  },
+  "bodyChars": 140,
+  "paras": [
+   {
+    "maxLine": 37,
+    "lines": 4,
+    "chars": 140,
+    "avg": 35,
+    "widthMm": 131
+   }
+  ],
+  "tables": 1,
+  "figs": 1,
+  "spills": [
+   "SPAN.ar fx \"\" sw23/cw19 sh2/ch0",
+   "SPAN.ar fx \"\" sw23/cw19 sh2/ch0"
+  ],
+  "figsMm": [
+   [
+    267,
+    48
+   ]
+  ],
+  "cols": [
+   -106.08,
+   -36.04,
+   -5.8
+  ],
+  "fontFamily": "\"Malgun Gothic\", \"맑은 고딕\", sans-serif",
+  "fontsOk": true
+ },
+ {
+  "id": "p12",
+  "pageMm": [
+   297,
+   210
+  ],
+  "bodyMm": [
+   267,
+   162.26
+  ],
+  "scrollH": 613,
+  "clientH": 613,
+  "overflowMm": -23.01,
+  "overflowLines": -3.5,
+  "deepest": "DIV.c16 mt",
+  "titleLines": 1,
+  "fontPt": {
+   "8": 19,
+   "12": 254,
+   "18": 37,
+   "10.5": 336
+  },
+  "contrast": {
+   "rgb(179, 64, 15) on rgb(255, 255, 255)": 5.74,
+   "rgb(0, 0, 0) on rgb(255, 255, 255)": 21,
+   "rgb(0, 0, 0) on rgb(242, 242, 242)": 18.76,
+   "rgb(255, 255, 255) on rgb(179, 64, 15)": 5.74,
+   "rgb(89, 89, 89) on rgb(255, 255, 255)": 7
+  },
+  "bodyChars": 265,
+  "paras": [
+   {
+    "maxLine": 40,
+    "lines": 4,
+    "chars": 139,
+    "avg": 34.8,
+    "widthMm": 131
+   },
+   {
+    "maxLine": 41,
+    "lines": 3,
+    "chars": 92,
+    "avg": 30.7,
+    "widthMm": 131
+   },
+   {
+    "maxLine": 34,
+    "lines": 1,
+    "chars": 34,
+    "avg": 34,
+    "widthMm": 131
+   }
+  ],
+  "tables": 1,
+  "figs": 1,
+  "spills": [
+   "SPAN.ar \"\" sw76/cw73 sh2/ch0",
+   "SPAN.ar \"\" sw76/cw73 sh2/ch0",
+   "SPAN.ar \"\" sw76/cw73 sh2/ch0",
+   "SPAN.ar \"\" sw76/cw73 sh2/ch0"
+  ],
+  "figsMm": [
+   [
+    267,
+    54
+   ]
+  ],
+  "cols": [
+   -121.54,
+   -55.36,
+   -25.12,
+   -23.01
+  ],
+  "fontFamily": "\"Malgun Gothic\", \"맑은 고딕\", sans-serif",
+  "fontsOk": true
+ },
+ {
+  "id": "p13",
+  "pageMm": [
+   297,
+   210
+  ],
+  "bodyMm": [
+   267,
+   162.26
+  ],
+  "scrollH": 613,
+  "clientH": 613,
+  "overflowMm": -20.69,
+  "overflowLines": -3.2,
+  "deepest": "DIV.c12 aux",
+  "titleLines": 1,
+  "fontPt": {
+   "8": 13,
+   "12": 197,
+   "18": 38,
+   "10.5": 753
+  },
+  "contrast": {
+   "rgb(179, 64, 15) on rgb(255, 255, 255)": 5.74,
+   "rgb(0, 0, 0) on rgb(255, 255, 255)": 21,
+   "rgb(0, 0, 0) on rgb(242, 242, 242)": 18.76,
+   "rgb(89, 89, 89) on rgb(255, 255, 255)": 7
+  },
+  "bodyChars": 251,
+  "paras": [
+   {
+    "maxLine": 37,
+    "lines": 3,
+    "chars": 100,
+    "avg": 33.3,
+    "widthMm": 131
+   },
+   {
+    "maxLine": 35,
+    "lines": 3,
+    "chars": 99,
+    "avg": 33,
+    "widthMm": 131
+   }
+  ],
+  "tables": 1,
+  "figs": 0,
+  "spills": [],
+  "figsMm": [],
+  "cols": [
+   -142.57,
+   -142.57,
+   -27.87,
+   -2714.96
+  ],
+  "fontFamily": "\"Malgun Gothic\", \"맑은 고딕\", sans-serif",
+  "fontsOk": true
+ },
+ {
+  "id": "p14",
+  "pageMm": [
+   297,
+   210
+  ],
+  "bodyMm": [
+   267,
+   162.26
+  ],
+  "scrollH": 613,
+  "clientH": 613,
+  "overflowMm": -4.05,
+  "overflowLines": -0.6,
+  "deepest": "DIV.c12",
+  "titleLines": 1,
+  "fontPt": {
+   "8": 1009,
+   "9": 117,
+   "12": 296,
+   "14": 2,
+   "18": 42,
+   "10.5": 485
+  },
+  "contrast": {
+   "rgb(179, 64, 15) on rgb(255, 255, 255)": 5.74,
+   "rgb(0, 0, 0) on rgb(255, 255, 255)": 21,
+   "rgb(0, 0, 0) on rgb(242, 242, 242)": 18.76,
+   "rgb(89, 89, 89) on rgb(255, 255, 255)": 7
+  },
+  "bodyChars": 1350,
+  "paras": [
+   {
+    "maxLine": 30,
+    "lines": 4,
+    "chars": 103,
+    "avg": 25.8,
+    "widthMm": 85.67
+   },
+   {
+    "maxLine": 25,
+    "lines": 5,
+    "chars": 102,
+    "avg": 20.4,
+    "widthMm": 85.67
+   },
+   {
+    "maxLine": 28,
+    "lines": 4,
+    "chars": 94,
+    "avg": 23.5,
+    "widthMm": 85.67
+   }
+  ],
+  "tables": 1,
+  "figs": 1,
+  "spills": [],
+  "figsMm": [
+   [
+    176.3,
+    36
+   ]
+  ],
+  "cols": [
+   -57.95,
+   -59.26,
+   -4.05
+  ],
+  "fontFamily": "\"Malgun Gothic\", \"맑은 고딕\", sans-serif",
+  "fontsOk": true
+ }
+]

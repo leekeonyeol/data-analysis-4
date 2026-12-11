@@ -1,0 +1,129 @@
+item,figure,readme,eval_file,recomputed_test_predictions,match,note
+FD001 RMSE 125 상한,c1,11.67,11.673845784639703,11.673845784639703,True,
+FD001 RMSE 상한 미적용,c1,13.09,13.093340760956044,13.093340760956044,True,
+FD002 RMSE 125 상한,c1,13.45,13.44910202805295,13.44910202805295,True,
+FD002 RMSE 상한 미적용,c1,25.88,25.880489946525966,25.880489946525966,True,
+FD003 RMSE 125 상한,c1,12.42,12.419315159890683,12.419315159890683,True,
+FD003 RMSE 상한 미적용,c1,14.11,14.106315498472975,14.106315498472975,True,
+FD004 RMSE 125 상한,c1,14.18,14.18042233169848,14.18042233169848,True,
+FD004 RMSE 상한 미적용,c1,26.26,26.263215655385373,26.263215655385373,True,
+±20 안 (125 상한) 엔진,c1,608.0,608.0,608.0,True,
+±20 안 (상한 없음) 엔진,c1,509.0,509.0,509.0,True,
+짧은 관측 엔진 (그림에서 뺌),c1,19.0,,19.0,True,
+학습 범위 밖 엔진 (그림에서 뺌),c1,80.0,,80.0,True,
+AE 울린 엔진,c2,156.0,156.0,156.0,True,
+기준 IQR 울린 엔진,c2,230.0,230.0,230.0,True,
+AE 이른 경보,c2,14.0,14.0,14.0,True,
+기준 IQR 이른 경보,c2,38.0,38.0,38.0,True,
+정답 RUL ≤ 10 엔진,c2,49.0,49.0,49.0,True,
+RUL ≤ 10 AE 미경보,c2,15.0,15.0,15.0,True,
+RUL ≤ 10 기준 미경보,c2,0.0,0.0,0.0,True,
+FD002 RUL ≤ 10 AE 미경보,c2,10.0,,10.0,True,
+FD004 RUL ≤ 10 AE 미경보,c2,5.0,,5.0,True,
+부호 오차 정답 0~30 (주석),"a,b,c1,c2",1.79,1.787561493457146,1.787561493457146,True,
+부호 오차 정답 31~60 (주석),"a,b,c1",4.23,4.231599578223304,4.231599578223304,True,
+FD001 수명 중앙값,a,199.0,199.0,,True,
+FD002 수명 중앙값,a,199.0,199.0,,True,
+FD003 수명 중앙값,a,221.0,221.0,,True,
+FD004 수명 중앙값,a,230.0,230.0,,True,
+FD001 cycle 학습 최대,범위 경고,362.0,362.0,,True,
+FD002 cycle 학습 최대,범위 경고,378.0,378.0,,True,
+FD003 cycle 학습 최대,범위 경고,525.0,525.0,,True,
+FD004 cycle 학습 최대,범위 경고,543.0,543.0,,True,
+FD001 임계값,a,0.6224931015416338,0.6224931015416338,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD001 0% (cycle 31) 예측,a,121.1073816413536,121.1073816413536,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD001 25% (cycle 73) 예측,a,116.70758103994476,116.70758103994476,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD001 50% (cycle 115) 예측,a,102.97156776328555,102.97156776328555,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD001 75% (cycle 157) 예측,a,51.792971816367746,51.792971816367746,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD001 100% (cycle 199) 예측,a,1.3623684721288276,1.3623684721288276,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD002 임계값,a,1.0863144732748113,1.0863144732748113,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD002 0% (cycle 31) 예측,a,120.39320928310228,120.39320928310228,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD002 25% (cycle 73) 예측,a,111.18453894931243,111.18453894931243,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD002 50% (cycle 115) 예측,a,84.42394216787898,84.42394216787898,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD002 75% (cycle 157) 예측,a,44.59966132811321,44.59966132811321,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD002 100% (cycle 199) 예측,a,1.350755278533824,1.350755278533824,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD003 임계값,a,0.5873550683922518,0.5873550683922518,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD003 0% (cycle 31) 예측,a,125.0,125.0,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD003 25% (cycle 78) 예측,a,124.0092664832295,124.0092664832295,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD003 50% (cycle 126) 예측,a,104.86607899965433,104.86607899965433,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD003 75% (cycle 174) 예측,a,52.72610682935864,52.72610682935864,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD003 100% (cycle 221) 예측,a,1.7895169165033276,1.7895169165033276,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD004 임계값,a,0.5217651535044209,0.5217651535044209,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD004 0% (cycle 31) 예측,a,125.0,125.0,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD004 25% (cycle 81) 예측,a,123.55567264549666,123.55567264549666,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD004 50% (cycle 130) 예측,a,108.80071202887754,108.80071202887754,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD004 75% (cycle 180) 예측,a,75.98043639628325,75.98043639628325,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD004 100% (cycle 230) 예측,a,5.369821590328816,5.369821590328816,,True,"readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값"
+FD001 unit 10 기준 IQR 경보 cycle,b,194.0,194.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD001 unit 10 AE 경보 cycle,b,191.0,191.0,191.0,True,recomputed=common.first_alarm_rul
+FD001 unit 10 AE 경보 시점 실제 RUL(상한 없음),b,31.0,31.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD001 unit 10 기준 IQR 경보 시점 실제 RUL(상한 없음),b,28.0,28.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD001 unit 76 기준 IQR 경보 cycle,b,167.0,167.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD001 unit 76 AE 경보 cycle,b,187.0,187.0,187.0,True,recomputed=common.first_alarm_rul
+FD001 unit 76 AE 경보 시점 실제 RUL(상한 없음),b,23.0,23.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD001 unit 76 기준 IQR 경보 시점 실제 RUL(상한 없음),b,43.0,43.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD002 unit 115 기준 IQR 경보 cycle,b,186.0,186.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD002 unit 115 AE 경보 cycle,b,201.0,201.0,201.0,True,recomputed=common.first_alarm_rul
+FD002 unit 115 AE 경보 시점 실제 RUL(상한 없음),b,5.0,5.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD002 unit 115 기준 IQR 경보 시점 실제 RUL(상한 없음),b,20.0,20.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD002 unit 260 기준 IQR 경보 cycle,b,236.0,236.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD002 unit 260 AE 경보 cycle,b,246.0,246.0,246.0,True,recomputed=common.first_alarm_rul
+FD002 unit 260 AE 경보 시점 실제 RUL(상한 없음),b,70.0,70.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD002 unit 260 기준 IQR 경보 시점 실제 RUL(상한 없음),b,80.0,80.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD003 unit 9 기준 IQR 경보 cycle,b,254.0,254.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD003 unit 9 AE 경보 cycle,b,254.0,254.0,254.0,True,recomputed=common.first_alarm_rul
+FD003 unit 9 AE 경보 시점 실제 RUL(상한 없음),b,152.0,152.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD003 unit 9 기준 IQR 경보 시점 실제 RUL(상한 없음),b,152.0,152.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD003 unit 74 기준 IQR 경보 cycle,b,152.0,152.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD003 unit 74 AE 경보 cycle,b,152.0,152.0,152.0,True,recomputed=common.first_alarm_rul
+FD003 unit 74 AE 경보 시점 실제 RUL(상한 없음),b,41.0,41.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD003 unit 74 기준 IQR 경보 시점 실제 RUL(상한 없음),b,41.0,41.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD004 unit 27 기준 IQR 경보 cycle,b,137.0,137.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD004 unit 27 AE 경보 cycle,b,156.0,156.0,156.0,True,recomputed=common.first_alarm_rul
+FD004 unit 27 AE 경보 시점 실제 RUL(상한 없음),b,7.0,7.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD004 unit 27 기준 IQR 경보 시점 실제 RUL(상한 없음),b,26.0,26.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD004 unit 126 기준 IQR 경보 cycle,b,243.0,243.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD004 unit 126 AE 경보 cycle,b,249.0,249.0,249.0,True,recomputed=common.first_alarm_rul
+FD004 unit 126 AE 경보 시점 실제 RUL(상한 없음),b,53.0,53.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD004 unit 126 기준 IQR 경보 시점 실제 RUL(상한 없음),b,59.0,59.0,,True,"readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값"
+FD001 그림 엔진 수,c1,91.0,91.0,91.0,True,"readme=김꼼꼼 값, recomputed=test_predictions.csv"
+FD001 뺀 엔진 수,c1,9.0,9.0,9.0,True,readme=김꼼꼼 값
+"FD001 x=125 엔진 수(정답>125, 그림 기준)",c1,11.0,11.0,11.0,True,readme=김꼼꼼 값
+FD002 그림 엔진 수,c1,213.0,213.0,213.0,True,"readme=김꼼꼼 값, recomputed=test_predictions.csv"
+FD002 뺀 엔진 수,c1,46.0,46.0,46.0,True,readme=김꼼꼼 값
+"FD002 x=125 엔진 수(정답>125, 그림 기준)",c1,44.0,44.0,44.0,True,readme=김꼼꼼 값
+FD003 그림 엔진 수,c1,97.0,97.0,97.0,True,"readme=김꼼꼼 값, recomputed=test_predictions.csv"
+FD003 뺀 엔진 수,c1,3.0,3.0,3.0,True,readme=김꼼꼼 값
+"FD003 x=125 엔진 수(정답>125, 그림 기준)",c1,15.0,15.0,15.0,True,readme=김꼼꼼 값
+FD004 그림 엔진 수,c1,207.0,207.0,207.0,True,"readme=김꼼꼼 값, recomputed=test_predictions.csv"
+FD004 뺀 엔진 수,c1,41.0,41.0,41.0,True,readme=김꼼꼼 값
+"FD004 x=125 엔진 수(정답>125, 그림 기준)",c1,52.0,52.0,52.0,True,readme=김꼼꼼 값
+짧은 관측·범위 밖 겹침,c1,0.0,,0.0,True,19+80=99
+FD001 AE N=3 울린 엔진,c2,21.0,,21.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD001 AE N=3 이른 경보,c2,0.0,,0.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD001 AE N=3 RUL<=10 미경보,c2,0.0,,0.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD001 기준 IQR3x3 울린 엔진,c2,19.0,,19.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD001 기준 IQR3x3 이른 경보,c2,0.0,,0.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD001 기준 IQR3x3 RUL<=10 미경보,c2,0.0,,0.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD001 정답 RUL<=10 엔진,c2,7.0,,7.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD002 AE N=3 울린 엔진,c2,36.0,,36.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD002 AE N=3 이른 경보,c2,0.0,,0.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD002 AE N=3 RUL<=10 미경보,c2,10.0,,10.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD002 기준 IQR3x3 울린 엔진,c2,78.0,,78.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD002 기준 IQR3x3 이른 경보,c2,0.0,,0.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD002 기준 IQR3x3 RUL<=10 미경보,c2,0.0,,0.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD002 정답 RUL<=10 엔진,c2,22.0,,22.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD003 AE N=3 울린 엔진,c2,30.0,,30.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD003 AE N=3 이른 경보,c2,5.0,,5.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD003 AE N=3 RUL<=10 미경보,c2,0.0,,0.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD003 기준 IQR3x3 울린 엔진,c2,35.0,,35.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD003 기준 IQR3x3 이른 경보,c2,13.0,,13.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD003 기준 IQR3x3 RUL<=10 미경보,c2,0.0,,0.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD003 정답 RUL<=10 엔진,c2,6.0,,6.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD004 AE N=3 울린 엔진,c2,69.0,,69.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD004 AE N=3 이른 경보,c2,9.0,,9.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD004 AE N=3 RUL<=10 미경보,c2,5.0,,5.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD004 기준 IQR3x3 울린 엔진,c2,98.0,,98.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD004 기준 IQR3x3 이른 경보,c2,25.0,,25.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD004 기준 IQR3x3 RUL<=10 미경보,c2,0.0,,0.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"
+FD004 정답 RUL<=10 엔진,c2,14.0,,14.0,True,"readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv"

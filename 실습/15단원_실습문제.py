@@ -81,9 +81,9 @@ print("예시: 창 3 이동평균", pd.Series([1, 2, 3, 4, 5]).rolling(3).mean()
 #   [나와야 할 것] 9 1591.52 1633.94
 #                  NaN 9개. 10번째 줄(처음 10개 평균)보다 마지막 값이 42 넘게 올라 있어요 → 오르는 추세
 #
-# ____                        # ← 여기만 쓰세요
+# u2["ma10"] = u2["sensor_3"].rolling(10).mean()                        # ← 여기만 쓰세요
 # print(int(u2["ma10"].isna().sum()), round(u2["ma10"].iloc[9], 2), round(u2["ma10"].iloc[-1], 2))
-#
+
 #   [정답 보기] u2["ma10"] = u2["sensor_3"].rolling(10).mean()
 
 
@@ -104,7 +104,7 @@ print("예시: 창 3 이동표준편차", pd.Series([1, 1, 1, 5, 1]).rolling(3).
 #   [나와야 할 것] 앞쪽 5.537 / 뒤쪽 9.53 / 1.72 배
 #                  뒤쪽이 더 흔들려요. '약 2배' 로 읽기 쉽지만 나눠 보면 1.72배. 리포트엔 잰 값을 적어요.
 #
-# ____                        # ← 여기만 쓰세요
+# u2["std"] = u2["sensor_3"].rolling(10).std()                   # ← 여기만 쓰세요
 # early = u2["std10"].iloc[10:50].mean()
 # late = u2["std10"].iloc[150:].mean()
 # print("앞쪽", round(early, 3), "/ 뒤쪽", round(late, 3), "/", round(late / early, 2), "배")
@@ -132,19 +132,19 @@ print("예시: 기준 넘은 줄", (_x.abs() > 2 * _x.std()).tolist())  # 3.0 �
 #                  변화점 13개가 전부 후반(가운데 사이클 144 이후)에 있어요. 가장 이른 게 177 사이클이에요.
 #   [그림 확인] 33_변화점.png 회색 원본 위에 파란 이동평균, 빨간 점 13개가 전부 오른쪽 절반에 있으면 성공
 #
-# resid = u2["sensor_3"] - u2["ma10"]
-# thr = 2 * resid.std()
-# ____                        # ← 여기만 쓰세요
-# half = u2["time_cycles"].median()  # 가운데 사이클 (강의와 같은 기준)
-# print("기준", round(thr, 3), "/ 변화점", int(u2["is_change"].sum()), "개 / 후반에 있는 것", int((u2["is_change"] & (u2["time_cycles"] > half)).sum()), "개")
-# fig, ax = plt.subplots(figsize=(9, 3))
-# ax.plot(u2["time_cycles"], u2["sensor_3"], color="lightgray")
-# ax.plot(u2["time_cycles"], u2["ma10"], color="blue")
-# ax.scatter(u2["time_cycles"][u2["is_change"]], u2["sensor_3"][u2["is_change"]], color="red", zorder=3)
-# ax.set_title("엔진 2 sensor_3 - 이동평균과 변화점")
-# fig.tight_layout()
-# fig.savefig(os.path.join(OUT, "33_변화점.png"))
-# plt.close("all")
+resid = u2["sensor_3"] - u2["ma10"]
+thr = 2 * resid.std()
+u2["is_change"] = (resid.abs() > thr)                        # ← 여기만 쓰세요
+half = u2["time_cycles"].median()  # 가운데 사이클 (강의와 같은 기준)
+print("기준", round(thr, 3), "/ 변화점", int(u2["is_change"].sum()), "개 / 후반에 있는 것", int((u2["is_change"] & (u2["time_cycles"] > half)).sum()), "개")
+fig, ax = plt.subplots(figsize=(9, 3))
+ax.plot(u2["time_cycles"], u2["sensor_3"], color="lightgray")
+ax.plot(u2["time_cycles"], u2["ma10"], color="blue")
+ax.scatter(u2["time_cycles"][u2["is_change"]], u2["sensor_3"][u2["is_change"]], color="red", zorder=3)
+ax.set_title("엔진 2 sensor_3 - 이동평균과 변화점")
+fig.tight_layout()
+fig.savefig(os.path.join(OUT, "33_변화점.png"))
+plt.close("all")
 #
 #   [정답 보기] u2["is_change"] = resid.abs() > thr
 
@@ -167,8 +167,8 @@ print("예시: 6시간 평균 칸 수", len(ts["sensor_3"].resample("6h").mean()
 #   [나와야 할 것] 8 [1613.5, 1604.9, 1606.8, 1612.2, 1612.2, 1621.5, 1636.5, 1671.1]
 #                  마지막 날 최댓값이 1671.1. 하루 평균(1628.5)만 보면 이 튀는 값이 안 보여요. 설비에선 최댓값이 중요할 때가 많아요.
 #
-# daily_max = ____            # ← 여기만 쓰세요
-# print(len(daily_max), daily_max.round(1).tolist())
+daily_max =ts["sensor_3"].resample("D").max()            # ← 여기만 쓰세요
+print(len(daily_max), daily_max.round(1).tolist())
 #
 #   [정답 보기] daily_max = ts["sensor_3"].resample("D").max()
 
@@ -204,18 +204,18 @@ plt.close("all")
 #                  음수라도 절댓값이 가장 커요. sensor_2 가 오를 때 sensor_7 은 내려가는 '반대로 같이 움직이는' 쌍이에요.
 #   [그림 확인] 55_상관히트맵.png 빨간 칸(+)과 파란 칸(-)이 섞여 있고 대각선이 진한 빨강이면 성공
 #
-# ____                        # ← 여기 (corr)
-# ____                        # ← 여기 (off)
-# ____                        # ← 여기 (pair)
-# print("가장 강한 쌍:", pair, round(corr.loc[pair[0], pair[1]], 2))
-# fig, ax = plt.subplots(figsize=(6, 5))
-# im = ax.imshow(corr.values, cmap="coolwarm", vmin=-1, vmax=1)
-# ax.set_xticks(range(6), SENSORS, rotation=45)
-# ax.set_yticks(range(6), SENSORS)
-# fig.colorbar(im)
-# ax.set_title("엔진 2 센서 상관")
-# fig.tight_layout()
-# fig.savefig(os.path.join(OUT, "55_상관히트맵.png"))
-# plt.close("all")
+corr = u2[SENSORS].corr()                        # ← 여기 (corr)
+off = corr                        # ← 여기 (off)
+                        # ← 여기 (pair)
+print("가장 강한 쌍:", pair, round(corr.loc[pair[0], pair[1]], 2))
+fig, ax = plt.subplots(figsize=(6, 5))
+im = ax.imshow(corr.values, cmap="coolwarm", vmin=-1, vmax=1)
+ax.set_xticks(range(6), SENSORS, rotation=45)
+ax.set_yticks(range(6), SENSORS)
+fig.colorbar(im)
+ax.set_title("엔진 2 센서 상관")
+fig.tight_layout()
+fig.savefig(os.path.join(OUT, "55_상관히트맵.png"))
+plt.close("all")
 #
 #   [정답 보기] corr = u2[SENSORS].corr()  /  off = corr.where(~np.eye(6, dtype=bool))  /  pair = off.abs().stack().idxmax()

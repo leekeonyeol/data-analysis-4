@@ -201,59 +201,59 @@ os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"))
 #  받는 것)  data/members.csv (머리줄 「이름,메일,도시,포인트」, BOM 있음)
 #  할 일)
 #    1. clean_email(text) -> 앞뒤 공백을 떼고 소문자로 바꾼 메일
-import csv
+# import csv
 
-with open("members.csv", "r", encoding="utf-8-sig") as f:
-    r = csv.reader(f)
-    header = next(r)
-    rows = list(r)
-
-
-def clean_email(text):
-    mail = []
-    for row in text:
-        if len(row) >= 1:
-            mail.append(row[1].strip().lower())
-    return mail
+# with open("members.csv", "r", encoding="utf-8-sig") as f:
+#     r = csv.reader(f)
+#     header = next(r)
+#     rows = list(r)
 
 
-print(clean_email(rows))
+# def clean_email(text):
+#     mail = []
+#     for row in text:
+#         if len(row) >= 1:
+#             mail.append(row[1].strip().lower())
+#     return mail
+
+
+# print(clean_email(rows))
 
 
 #    2. read_members(path) -> (살린 목록 [[이름, 메일, 도시, 포인트(정수)], ...],
 #                              버린 목록 [(줄번호, 사유, 원본), ...])
-def read_members(path):
-    good = []
-    bad = []
-    count = 0
-    for row in path:
-        if len(row) == 4 and "@" in row[1] and row[3] != "" and row[2] != "":
-            count += 1
-            try:
-                row[3] = int(row[3])
-                good.append(row)
-            except:
-                bad.append((count + 1, row))
-        else:
-            count += 1
-            bad.append((count + 1, row))
-    return good
+# def read_members(path):
+#     good = []
+#     bad = []
+#     count = 0
+#     for row in path:
+#         if len(row) == 4 and "@" in row[1] and row[3] != "" and row[2] != "":
+#             count += 1
+#             try:
+#                 row[3] = int(row[3])
+#                 good.append(row)
+#             except:
+#                 bad.append((count + 1, row))
+#         else:
+#             count += 1
+#             bad.append((count + 1, row))
+#     return good
 
 
-print(read_members(rows))
+# print(read_members(rows))
 
 
 #    3. write_members(path, rows) -> 없음. 머리줄 「이름,메일,도시,포인트」 + 살린 줄마다 한 줄
-def write_members(path, rows):
-    result = []
-    result.append(header)
-    for row in path:
-        if row in rows:
-            result.append(row)
-    return result
+# def write_members(path, rows):
+#     result = []
+#     result.append(header)
+#     for row in path:
+#         if row in rows:
+#             result.append(row)
+#     return result
 
 
-print(write_members(rows, read_members(rows)))
+# print(write_members(rows, read_members(rows)))
 #    4. members_clean.csv 에 쓰고, 두 개수와 버린 줄을 출력
 #    5. 쓴 파일을 다시 열어 한 줄씩 출력
 #    -> 아래 화면처럼 13줄
@@ -297,48 +297,48 @@ print(write_members(rows, read_members(rows)))
 #  받는 것)  data/contacts.csv (머리줄 「이름,전화,그룹」, BOM 있음)
 #            samples (아래 1줄, 시험용 번호 4개)
 #  할 일)
-with open("contacts.csv", "r", encoding="utf-8-sig") as f:
-    r = csv.reader(f)
-    header = next(r)
-    rows = list(r)
+# with open("contacts.csv", "r", encoding="utf-8-sig") as f:
+#     r = csv.reader(f)
+#     header = next(r)
+#     rows = list(r)
 
-print(rows)
+# print(rows)
 
 
 #    1. format_phone(text) -> "010-1234-5678" 모양 문자열. 못 고치면 ""
-def format_phone(text):
-    num = []
-    for row in text:
-        if (
-            len(row) > 0
-            and row[1].startswith("010-")
-            and row[1] != ""
-            and len(row[1].split("-")) >= 3
-        ):
-            try:
-                num.append(row[1])
-            except:
-                continue
-        else:
-            continue
-    return num
+# def format_phone(text):
+#     num = []
+#     for row in text:
+#         if (
+#             len(row) > 0
+#             and row[1].startswith("010-")
+#             and row[1] != ""
+#             and len(row[1].split("-")) >= 3
+#         ):
+#             try:
+#                 num.append(row[1])
+#             except:
+#                 continue
+#         else:
+#             continue
+#     return num
 
 
-print(format_phone(rows))
+# print(format_phone(rows))
 
 
 #    2. fix_contacts(src, dst) -> (저장한 사람 수, 확인 필요 목록 [(이름, 원래 번호), ...])
-def fix_contacts(src, dst):
-    count = 0
-    error = []
-    for row in src:
-        count += 1
-        if len(row) > 0 and row[1] not in dst:
-            error.append(row[0] + row[1])
-    return error
+# def fix_contacts(src, dst):
+#     count = 0
+#     error = []
+#     for row in src:
+#         count += 1
+#         if len(row) > 0 and row[1] not in dst:
+#             error.append(row[0] + row[1])
+#     return error
 
 
-print(fix_contacts(rows, format_phone(rows)))
+# print(fix_contacts(rows, format_phone(rows)))
 
 #    3. samples 를 하나씩 고쳐 「원래 -> 고친 것」 을 출력("" 이면 「확인 필요」)
 #    4. contacts.csv 를 contacts_fixed.csv 로 고쳐 쓰고, 두 개수와 확인 필요 목록을 출력
@@ -402,7 +402,23 @@ samples = ["031-123-4567", "+82 10-2345-6789", "(010) 3456 7890", "010-123-456"]
 done_ids = [2, 4, 7]
 new_titles = ["관리비 영수증 정리", " 우유 사기 ", "세탁소 들르기"]
 
+import json
+
 # TODO: 여기에 코드를 쓰세요
+with open("todos.json", "r", encoding="utf-8") as f:
+    todos = json.load(f)
+
+
+def next_id(todos):
+    max_value = 0
+    for row in todos:
+        if row["id"] > max_value:
+            max_value = row["id"]
+
+    return max_value + 1
+
+
+print(next_id(todos))
 
 
 # ---------------------------------------------------------------------
@@ -499,6 +515,37 @@ NUMBER_KEYS = ["open_hour", "close_hour", "delivery_fee", "free_delivery_min"]
 #  ── 힌트 ── 폴더 안 이름은 os.listdir 가 줍니다. 끝 글자는 endswith 로 봅니다.
 #
 # TODO: 여기에 코드를 쓰세요
+import os
+import csv
+
+
+def csv_names(folder):
+    data = []
+    for name in sorted(os.listdir(folder)):
+        if name.endswith(".csv"):
+            data.append(name)
+
+    return data
+
+
+def read_rows(path):
+    with open(path, "r", encoding="utf-8-sig") as f:
+        r = f.readlines()[1:]
+
+    data_1 = []
+    for row in r:
+        if len(row.strip()) != 0:
+            data_1.append(row.strip())
+
+    return data_1
+
+
+def merge_daily(folder, out_path):
+    with open(out_path, "w", encoding="utf-8") as f:
+        f.write("날짜, 품목, 수량, 금액\n")
+
+    for row in csv_names(folder):
+        row.replace(".csv", "")
 
 
 # ---------------------------------------------------------------------

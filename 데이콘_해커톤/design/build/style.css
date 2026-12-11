@@ -1,0 +1,203 @@
+@page { size: A4 landscape; margin: 0 }
+* { box-sizing: border-box }
+html, body { margin: 0; padding: 0; background: #fff }
+body {
+  font-family: "Malgun Gothic", "맑은 고딕", sans-serif;
+  font-synthesis: none; color: #000;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  word-break: keep-all; text-align: left;
+}
+b { font-weight: 700 }
+.nw { white-space: nowrap }
+a { color: #000; text-decoration: none }
+
+/* 쪽 틀 */
+.page { --pad: 1.5mm; --gap: 6pt;
+  width: 297mm; height: 210mm; padding: 15mm; position: relative; break-after: page;
+  display: flex; flex-direction: column; font-size: 12pt; line-height: 1.55 }
+.band { height: 9mm; margin-bottom: 3mm; border-bottom: .75pt solid #000; display: flex; align-items: baseline; gap: 4mm; flex: none }
+.band .doc { font-size: 14pt; font-weight: 700; color: #B3400F }
+.band .sub { font-size: 10.5pt }
+.chap { font-size: 10.5pt; font-weight: 700; color: #B3400F; line-height: 5mm; height: 5mm; flex: none }
+h2 { font-size: 18pt; font-weight: 700; line-height: 1.3; margin: .5mm 0 4mm; flex: none }
+.body { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 5mm; align-content: start }
+.body > * { min-width: 0 }
+.foot { position: absolute; left: 15mm; right: 15mm; bottom: 8mm; display: flex; justify-content: space-between;
+  font-size: 8pt; line-height: 1; color: #595959 }
+.c12 { grid-column: 1 / span 12 } .c18 { grid-column: 1 / span 8 } .c14 { grid-column: 1 / span 4 }
+.c58 { grid-column: 5 / span 4 } .c912 { grid-column: 9 / span 4 } .c512 { grid-column: 5 / span 8 }
+.c16 { grid-column: 1 / span 6 } .c712 { grid-column: 7 / span 6 } .c15 { grid-column: 1 / span 5 } .c612 { grid-column: 6 / span 7 }
+.mt { margin-top: 4mm }
+
+/* 글 */
+h3 { font-size: 14pt; font-weight: 700; line-height: 1.4; margin: 8pt 0 3pt }
+h3:first-child, h3.t0 { margin-top: 0 }
+p { margin: 0 0 var(--gap) }
+p:last-child { margin-bottom: 0 }
+.w6 { max-width: 131mm } .w5 { max-width: 108.3mm }
+.fn { font-size: 8pt; vertical-align: .3em; line-height: 0 }
+.aux { font-size: 10.5pt; line-height: 1.4 }
+.cap { font-size: 10.5pt; line-height: 1.4; margin-top: 3mm; max-width: 108.3mm }
+.cap div + div { margin-top: 2pt }
+.rule { border-top: .5pt solid #767676; padding-top: 3mm }
+.acc { color: #B3400F; font-weight: 700 }
+
+/* 표 */
+.tt { font-size: 10.5pt; font-weight: 700; line-height: 1.4; margin: 0 0 1.5mm }
+table { border-collapse: collapse; table-layout: fixed; width: 100%; font-size: 10.5pt; line-height: 1.4;
+  font-variant-numeric: tabular-nums; border-top: 1pt solid #000; border-bottom: 1pt solid #000 }
+th, td { padding: var(--pad) 2mm; text-align: left; vertical-align: top; font-weight: 400 }
+thead th { font-weight: 700; background: #F2F2F2; border-bottom: .75pt solid #000 }
+tbody tr + tr td { border-top: .5pt solid #767676 }
+tbody td:first-child { font-weight: 700 }
+td.brk { padding-left: 0; padding-right: 0; text-align: center }
+td.brk svg { width: 9mm; height: 3mm; vertical-align: middle }
+tr.hum td:first-child { box-shadow: inset 1.5pt 0 0 #B3400F }
+tbody tr.layer td { border-top: .75pt solid #000 }
+tbody tr.key td { border-top: 1.5pt solid #B3400F; border-bottom: 1.5pt solid #B3400F }
+tbody tr.key + tr td { border-top: 0 }
+
+/* 그림 공통 부품 */
+.fig { position: relative; font-size: 9pt; line-height: 1.3 }
+.fig svg.ov { position: absolute; left: 0; top: 0; pointer-events: none }
+.ab > div, .ab > span { position: absolute }
+.ex { color: #595959 }
+.old { font-size: 8pt; color: #595959 }
+.bx { border: .5pt solid #767676; border-radius: 1.5mm; background: #fff }
+.bk { border: .75pt solid #000; border-radius: 1.5mm; background: #fff }
+.bar { display: inline-block; height: 2mm; background: #D9D9D9; border-radius: .5mm; vertical-align: middle }
+.prop { border: 1.5pt solid #B3400F; background: #FBEDE6; border-radius: 1.5mm }
+.tag { display: inline-block; background: #B3400F; color: #fff; font-weight: 700; font-size: 9pt; height: 4.4mm; line-height: 4.4mm; padding: 0 1.5mm; flex: none }
+.btn { display: inline-block; border: .75pt solid #000; background: #fff; font-weight: 700; padding: .5mm 1.8mm; border-radius: 1mm }
+.btn.main { background: #000; color: #fff }
+.lnk { text-decoration: underline }
+.dash { border: .75pt dashed #000; border-radius: 1.5mm; background: #fff }
+.hot { background: #B3400F !important; border: 1.5pt solid #B3400F !important; color: #fff }
+.ctr { display: flex; align-items: center; justify-content: center; text-align: center }
+.t10 { font-size: 10.5pt; font-weight: 700 }
+.b { font-weight: 700 }
+/* 번호: ①② 강조색 채운 원 + 흰 글리프, ③④⑤ 글리프만 */
+.n { display: inline-flex; align-items: center; justify-content: center; width: 4.4mm; height: 4.4mm; border-radius: 50%;
+  font-size: 9pt; font-weight: 700; line-height: 1; vertical-align: middle; background: #B3400F; color: #fff; flex: none }
+.g { font-size: 10.5pt; font-weight: 700; color: #595959; line-height: 1; vertical-align: middle }
+.num { display: inline-flex; align-items: center; justify-content: center; width: 5mm; height: 5mm; border-radius: 50%;
+  border: .75pt solid #000; background: #fff; font-size: 9pt; font-weight: 700; line-height: 1; flex: none }
+/* 가로 화살표(늘어나는 선 + 머리) */
+.ar { flex: 1; min-width: 4mm; height: 0; border-top: .75pt solid #000; position: relative; margin: 0 1.2mm 0 .6mm; align-self: center }
+.ar::after { content: ""; position: absolute; right: -1mm; top: -1.13mm; border-left: 1.8mm solid #000; border-top: 1mm solid transparent; border-bottom: 1mm solid transparent }
+.ar.fx { flex: none; width: 5mm }
+.row { display: flex; align-items: center }
+.col { display: flex; flex-direction: column }
+.note { color: #595959 }
+
+/* 쪽 1 */
+.f1 .strip { display: flex; flex-direction: column }
+.f1 .strip div { flex: 1; display: flex; align-items: center; padding: 0 2.5mm; border-top: .5pt solid #767676 }
+.f1 .strip div:first-child { border-top: 0 }
+.f1 .mini { display: flex; flex-direction: column; gap: 2mm; padding: 0 3mm 3mm }
+.f1 .mini .tag { align-self: flex-start; margin-left: -3mm }
+.f1 .mini .bx { flex: 1; display: flex; align-items: center; padding: 0 2mm }
+.three { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 5mm; margin-top: 4mm }
+.three > div { position: relative }
+.three > div + div::before { content: ""; position: absolute; left: -2.5mm; top: 1mm; bottom: 0; border-left: .5pt solid #767676 }
+.three .k { font-size: 14pt; font-weight: 700; line-height: 1.4 }
+.three p { margin: 0 }
+.terms { margin-top: 4mm; border-top: .5pt solid #767676; padding-top: 2.5mm; display: grid; grid-template-columns: 22mm 1fr 1fr; column-gap: 5mm }
+
+/* 그림 2·3 */
+.f2 .lb { text-align: right; width: 46mm; left: 0 }
+.f2 .b0 { background: #767676; left: 48mm }
+.f2 .b1 { background: #000; left: 48mm }
+.f2 .stop { color: #B3400F; font-weight: 700; background: #fff; padding: 0 1.5mm; line-height: 4.3mm; transform: translateX(-50%) }
+.dots { display: flex; gap: 3.5mm }
+.dots i { width: 5mm; height: 5mm; border-radius: 50%; border: .75pt solid #000; background: #000 }
+.dots i.o { background: #fff }
+
+/* 그림 4 */
+.f4 { display: flex; justify-content: space-between; align-items: stretch }
+.f4 .dg { width: 108.3mm; display: flex; flex-direction: column; gap: 1.5mm; font-size: 8pt; color: #595959; line-height: 4.3mm }
+.f4 .menu { height: 5.5mm; flex: none; display: flex; align-items: center; justify-content: space-between; padding: 0 2mm }
+.f4 .mainrow { flex: 1; min-height: 0; display: flex; gap: 3.3mm }
+.f4 .left { width: 47mm; display: flex; flex-direction: column; gap: 1.5mm }
+.f4 .left .bx { padding: 1mm 1.5mm }
+.f4 .left .bx > div { display: flex; align-items: center; gap: 1mm; min-height: 4.8mm }
+.f4 .in { padding-left: 3mm }
+.f4 .right { width: 58mm; display: flex; flex-direction: column }
+.f4 .host { padding: .5mm 1.5mm; flex: none; margin-bottom: 1.2mm }
+.f4 .g6 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2mm; flex: none; margin-bottom: 3.6mm }
+.f4 .g6 .bx { padding: .5mm 1mm; min-height: 9.6mm }
+.f4 .strip { flex: 1; min-height: 0; position: relative; border: .5pt solid #767676; border-bottom: 0; border-radius: 1.5mm 1.5mm 0 0;
+  background: #fff; display: flex; flex-direction: column }
+.f4 .sec { flex: 1; display: flex; align-items: center; border-top: .5pt solid #767676; padding: .4mm 1.5mm; gap: 1mm }
+.f4 .sec:first-child { border-top: 0 }
+.f4 .sec .nm { width: 23mm; flex: none }
+.f4 .sec .rest { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 1mm }
+.f4 .sec .sl { width: 5mm; flex: none; text-align: center }
+.f4 .wave { position: absolute; left: -.5pt; bottom: -1mm; width: 58mm; height: 2mm }
+.f4 .pop { position: absolute; right: 8mm; bottom: 2mm; width: 27mm; height: 15mm; background: rgba(255,255,255,.85);
+  border: .75pt dashed #000; border-radius: 1.5mm; font-weight: 700; color: #000; line-height: 1.3; padding: 1mm }
+.f4 .join { position: absolute; width: 0; border-left: .5pt solid #767676 }
+.f4 .cards { width: 150mm; display: flex; flex-direction: column; justify-content: space-between; font-size: 10.5pt; line-height: 1.4 }
+.f4 .grp { border-radius: 1.5mm; padding: 1.6mm 2.5mm 2.2mm; display: flex; flex-direction: column; gap: 1.5mm }
+.f4 .g1 { border: 1.5pt solid #B3400F } .f4 .g2 { border: .75pt solid #595959 }
+.f4 .gt { font-weight: 700 }
+.f4 .card { border: .5pt solid #767676; border-radius: 1.5mm; padding: 1.2mm 2mm; display: flex; gap: 2mm; align-items: center; background: #fff }
+.f4 .card .nm { font-weight: 700; flex: none; display: flex; align-items: center; gap: 1.2mm }
+.f4 .pairs { display: grid; grid-template-columns: auto auto auto; column-gap: 0; row-gap: .8mm; align-items: center; margin-left: auto }
+.f4 .pairs > div { padding: 0 3mm }
+.f4 .pairs .v { border-left: .75pt solid #000 }
+.f4 .chip { font-weight: 700 }
+.f4 .loc { font-size: 8pt; color: #595959; line-height: 1.2 }
+.f4 .small { font-size: 9pt; line-height: 1.3 }
+.f4 .to { display: flex; align-items: center; gap: 1mm }
+
+/* 그림 5 */
+.f5 .st { height: 22mm; font-size: 10.5pt; font-weight: 700; top: 8mm; flex-direction: column; gap: 1mm; line-height: 1.3 }
+.f5 .mg { display: grid; grid-template-columns: repeat(3, 3.3mm); grid-auto-rows: 2mm; border-top: .5pt solid #767676; border-left: .5pt solid #767676 }
+.f5 .mg i { border-right: .5pt solid #767676; border-bottom: .5pt solid #767676 }
+.f5 .sm { height: 6mm; top: 33mm; padding: 0 1.5mm }
+
+/* 그림 6 */
+.sc { height: 62mm; border: .5pt solid #767676; border-radius: 1.5mm; position: relative; padding: 3mm }
+.ln3 { display: flex; justify-content: space-between; align-items: center; padding: 1.3mm 2mm; border-top: .5pt solid #767676 }
+.ln3:first-child { border-top: 0 }
+.colrule { box-shadow: -2.5mm 0 0 -2.32mm #767676 }
+
+/* 그림 8 */
+.f8 { display: grid; grid-template-columns: 21mm repeat(9, 1fr); width: 267mm; }
+.f8 > div { text-wrap: balance; padding: 0 1mm; display: flex; flex-direction: column; align-items: center; text-align: center; justify-content: flex-start }
+.f8 .rl { align-items: flex-start; text-align: left; font-weight: 700; padding: 0 }
+.f8 .thumb { width: 20mm; height: 11mm; padding: 1.6mm 2mm; display: flex; flex-direction: column; gap: 1.2mm; align-items: flex-start }
+.f8 .say { border: .5pt solid #767676; border-radius: 1.5mm; padding: 1mm 1.2mm; background: #fff }
+
+/* 와이어프레임 (그림 9·10·11) */
+.wf { display: flex; flex-direction: column; gap: 1.5mm }
+.wf .menu { height: 5.5mm; flex: none; display: flex; align-items: center; justify-content: space-between; padding: 0 3mm }
+.wf .left .bx { padding: 1.2mm 1.5mm }
+.wf .in { padding-left: 3mm }
+.cell { padding: 1mm 2mm }
+.kv { display: flex; align-items: center; gap: 1.5mm }
+.kv .bar { flex: 1 }
+.chipb { align-self: flex-start; border: .5pt solid #767676; border-radius: 1mm; background: #fff; padding: 0 1.2mm }
+.chev { width: 1.6mm; height: 1.6mm; border-right: .75pt solid #000; border-bottom: .75pt solid #000; transform: rotate(-45deg); flex: none }
+.chev.open { transform: rotate(45deg) }
+.go { color: #595959; display: inline-flex; align-items: center; gap: .8mm; white-space: nowrap }
+.go .ar { flex: none; width: 4mm; border-color: #595959; margin: 0 1mm 0 0 }
+.go .ar::after { border-left-color: #595959 }
+
+/* 그림 12 */
+.f12 .dot { width: 4mm; height: 4mm; border-radius: 50%; border: .75pt solid #000; background: #fff; top: 16mm; margin-left: -2mm }
+.f12 .up { top: 0; height: 14mm; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; text-align: center; transform: translateX(-50%); white-space: nowrap }
+.f12 .dn { top: 22.5mm; display: flex; flex-direction: column; align-items: center; text-align: center; transform: translateX(-50%); width: 46mm; gap: 1mm }
+
+/* 출처 */
+.src { font-size: 8pt; line-height: 1.35; column-count: 2; column-gap: 5mm }
+.src div { break-inside: avoid; padding-left: 5mm; text-indent: -5mm; margin-bottom: 2pt }
+.figcap { margin-top: 3mm }
+.figcap p { margin-bottom: 3pt }
+.figcap.rule { margin-top: 0 }
+.kv .bar, .bar[style*="width:1mm"] { flex: 1 }
+.page.tight { --pad: 1.2mm }
+.cap > x { }
+.page.g4 { --gap: 4pt }
+.page.pad4 { --pad: 4mm }

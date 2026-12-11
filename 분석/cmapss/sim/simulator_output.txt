@@ -1,0 +1,184 @@
+=== (a) 전형 엔진 (설명용 예시) ===
+  FD001: life 199, 0%(c31)=121.1, 25%(c73)=116.7, 50%(c115)=103.0, 75%(c157)=51.8, 100%(c199)=1.4, 경보 cycle 182
+  FD002: life 199, 0%(c31)=120.4, 25%(c73)=111.2, 50%(c115)=84.4, 75%(c157)=44.6, 100%(c199)=1.4, 경보 cycle None
+  FD003: life 221, 0%(c31)=125.0, 25%(c78)=124.0, 50%(c126)=104.9, 75%(c174)=52.7, 100%(c221)=1.8, 경보 cycle 195
+  FD004: life 230, 0%(c31)=125.0, 25%(c81)=123.6, 50%(c130)=108.8, 75%(c180)=76.0, 100%(c230)=5.4, 경보 cycle 212
+
+=== (b) fit 엔진 실제 이력 (학습에 쓴 엔진, 성능 근거 아님) ===
+  FD001 unit 10: 수명 222, AE 경보 cycle 191, 기준 경보 cycle 194, 마지막 예측 4.2
+  FD001 unit 76: 수명 210, AE 경보 cycle 187, 기준 경보 cycle 167, 마지막 예측 4.5
+  FD002 unit 115: 수명 206, AE 경보 cycle 201, 기준 경보 cycle 186, 마지막 예측 1.3
+  FD002 unit 260: 수명 316, AE 경보 cycle 246, 기준 경보 cycle 236, 마지막 예측 0.0
+  FD003 unit 9: 수명 406, AE 경보 cycle 254, 기준 경보 cycle 254, 마지막 예측 2.2
+  FD003 unit 74: 수명 193, AE 경보 cycle 152, 기준 경보 cycle 152, 마지막 예측 0.0
+  FD004 unit 27: 수명 163, AE 경보 cycle 156, 기준 경보 cycle 137, 마지막 예측 0.9
+  FD004 unit 126: 수명 302, AE 경보 cycle 249, 기준 경보 cycle 243, 마지막 예측 2.2
+
+=== 학습 범위 밖 입력 차단 시연 ===
+  [경고] x_차단시연_cycle+1000 FD001: 학습 범위 밖 199행 -> 그리지 않음
+  [경고] x_차단시연_s11초과 FD001: 학습 범위 밖 1행 -> 그리지 않음
+
+=== (c) test 결과 요약 ===
+  c1: 그림 608대, 뺀 99대 (짧은 관측 19, 범위 밖 80)
+
+=== 대조 1: sim_samples.csv ===
+  일치 92 / 92, 불일치 0
+  kind별 일치: {'cycle만': {'sum': 24, 'count': 24}, 'fit 엔진 실제': {'sum': 24, 'count': 24}, '열화 진행도': {'sum': 44, 'count': 44}}
+  최대 |rul_pred 차|: 0.0 / 최대 |recon_error 차|: 0.0
+
+=== 대조 2: 그래프 숫자 vs README·eval ===
+                                     item    figure     readme  eval_file  recomputed_test_predictions  match                                                                note
+                        FD001 RMSE 125 상한        c1  11.670000  11.673846                    11.673846   True                                                                    
+                        FD001 RMSE 상한 미적용        c1  13.090000  13.093341                    13.093341   True                                                                    
+                        FD002 RMSE 125 상한        c1  13.450000  13.449102                    13.449102   True                                                                    
+                        FD002 RMSE 상한 미적용        c1  25.880000  25.880490                    25.880490   True                                                                    
+                        FD003 RMSE 125 상한        c1  12.420000  12.419315                    12.419315   True                                                                    
+                        FD003 RMSE 상한 미적용        c1  14.110000  14.106315                    14.106315   True                                                                    
+                        FD004 RMSE 125 상한        c1  14.180000  14.180422                    14.180422   True                                                                    
+                        FD004 RMSE 상한 미적용        c1  26.260000  26.263216                    26.263216   True                                                                    
+                        ±20 안 (125 상한) 엔진        c1 608.000000 608.000000                   608.000000   True                                                                    
+                         ±20 안 (상한 없음) 엔진        c1 509.000000 509.000000                   509.000000   True                                                                    
+                        짧은 관측 엔진 (그림에서 뺌)        c1  19.000000        NaN                    19.000000   True                                                                    
+                      학습 범위 밖 엔진 (그림에서 뺌)        c1  80.000000        NaN                    80.000000   True                                                                    
+                                 AE 울린 엔진        c2 156.000000 156.000000                   156.000000   True                                                                    
+                             기준 IQR 울린 엔진        c2 230.000000 230.000000                   230.000000   True                                                                    
+                                 AE 이른 경보        c2  14.000000  14.000000                    14.000000   True                                                                    
+                             기준 IQR 이른 경보        c2  38.000000  38.000000                    38.000000   True                                                                    
+                           정답 RUL ≤ 10 엔진        c2  49.000000  49.000000                    49.000000   True                                                                    
+                          RUL ≤ 10 AE 미경보        c2  15.000000  15.000000                    15.000000   True                                                                    
+                          RUL ≤ 10 기준 미경보        c2   0.000000   0.000000                     0.000000   True                                                                    
+                    FD002 RUL ≤ 10 AE 미경보        c2  10.000000        NaN                    10.000000   True                                                                    
+                    FD004 RUL ≤ 10 AE 미경보        c2   5.000000        NaN                     5.000000   True                                                                    
+                       부호 오차 정답 0~30 (주석) a,b,c1,c2   1.790000   1.787561                     1.787561   True                                                                    
+                      부호 오차 정답 31~60 (주석)    a,b,c1   4.230000   4.231600                     4.231600   True                                                                    
+                             FD001 수명 중앙값         a 199.000000 199.000000                          NaN   True                                                                    
+                             FD002 수명 중앙값         a 199.000000 199.000000                          NaN   True                                                                    
+                             FD003 수명 중앙값         a 221.000000 221.000000                          NaN   True                                                                    
+                             FD004 수명 중앙값         a 230.000000 230.000000                          NaN   True                                                                    
+                        FD001 cycle 학습 최대     범위 경고 362.000000 362.000000                          NaN   True                                                                    
+                        FD002 cycle 학습 최대     범위 경고 378.000000 378.000000                          NaN   True                                                                    
+                        FD003 cycle 학습 최대     범위 경고 525.000000 525.000000                          NaN   True                                                                    
+                        FD004 cycle 학습 최대     범위 경고 543.000000 543.000000                          NaN   True                                                                    
+                                FD001 임계값         a   0.622493   0.622493                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                   FD001 0% (cycle 31) 예측         a 121.107382 121.107382                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                  FD001 25% (cycle 73) 예측         a 116.707581 116.707581                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                 FD001 50% (cycle 115) 예측         a 102.971568 102.971568                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                 FD001 75% (cycle 157) 예측         a  51.792972  51.792972                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                FD001 100% (cycle 199) 예측         a   1.362368   1.362368                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                                FD002 임계값         a   1.086314   1.086314                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                   FD002 0% (cycle 31) 예측         a 120.393209 120.393209                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                  FD002 25% (cycle 73) 예측         a 111.184539 111.184539                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                 FD002 50% (cycle 115) 예측         a  84.423942  84.423942                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                 FD002 75% (cycle 157) 예측         a  44.599661  44.599661                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                FD002 100% (cycle 199) 예측         a   1.350755   1.350755                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                                FD003 임계값         a   0.587355   0.587355                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                   FD003 0% (cycle 31) 예측         a 125.000000 125.000000                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                  FD003 25% (cycle 78) 예측         a 124.009266 124.009266                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                 FD003 50% (cycle 126) 예측         a 104.866079 104.866079                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                 FD003 75% (cycle 174) 예측         a  52.726107  52.726107                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                FD003 100% (cycle 221) 예측         a   1.789517   1.789517                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                                FD004 임계값         a   0.521765   0.521765                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                   FD004 0% (cycle 31) 예측         a 125.000000 125.000000                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                  FD004 25% (cycle 81) 예측         a 123.555673 123.555673                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                 FD004 50% (cycle 130) 예측         a 108.800712 108.800712                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                 FD004 75% (cycle 180) 예측         a  75.980436  75.980436                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+                FD004 100% (cycle 230) 예측         a   5.369822   5.369822                          NaN   True   readme=김파고 저장 출력 model/sim_slider_degradation.csv, eval_file=그림 값
+            FD001 unit 10 기준 IQR 경보 cycle         b 194.000000 194.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+                FD001 unit 10 AE 경보 cycle         b 191.000000 191.000000                   191.000000   True                                   recomputed=common.first_alarm_rul
+     FD001 unit 10 AE 경보 시점 실제 RUL(상한 없음)         b  31.000000  31.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+ FD001 unit 10 기준 IQR 경보 시점 실제 RUL(상한 없음)         b  28.000000  28.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+            FD001 unit 76 기준 IQR 경보 cycle         b 167.000000 167.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+                FD001 unit 76 AE 경보 cycle         b 187.000000 187.000000                   187.000000   True                                   recomputed=common.first_alarm_rul
+     FD001 unit 76 AE 경보 시점 실제 RUL(상한 없음)         b  23.000000  23.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+ FD001 unit 76 기준 IQR 경보 시점 실제 RUL(상한 없음)         b  43.000000  43.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+           FD002 unit 115 기준 IQR 경보 cycle         b 186.000000 186.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+               FD002 unit 115 AE 경보 cycle         b 201.000000 201.000000                   201.000000   True                                   recomputed=common.first_alarm_rul
+    FD002 unit 115 AE 경보 시점 실제 RUL(상한 없음)         b   5.000000   5.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+FD002 unit 115 기준 IQR 경보 시점 실제 RUL(상한 없음)         b  20.000000  20.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+           FD002 unit 260 기준 IQR 경보 cycle         b 236.000000 236.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+               FD002 unit 260 AE 경보 cycle         b 246.000000 246.000000                   246.000000   True                                   recomputed=common.first_alarm_rul
+    FD002 unit 260 AE 경보 시점 실제 RUL(상한 없음)         b  70.000000  70.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+FD002 unit 260 기준 IQR 경보 시점 실제 RUL(상한 없음)         b  80.000000  80.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+             FD003 unit 9 기준 IQR 경보 cycle         b 254.000000 254.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+                 FD003 unit 9 AE 경보 cycle         b 254.000000 254.000000                   254.000000   True                                   recomputed=common.first_alarm_rul
+      FD003 unit 9 AE 경보 시점 실제 RUL(상한 없음)         b 152.000000 152.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+  FD003 unit 9 기준 IQR 경보 시점 실제 RUL(상한 없음)         b 152.000000 152.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+            FD003 unit 74 기준 IQR 경보 cycle         b 152.000000 152.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+                FD003 unit 74 AE 경보 cycle         b 152.000000 152.000000                   152.000000   True                                   recomputed=common.first_alarm_rul
+     FD003 unit 74 AE 경보 시점 실제 RUL(상한 없음)         b  41.000000  41.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+ FD003 unit 74 기준 IQR 경보 시점 실제 RUL(상한 없음)         b  41.000000  41.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+            FD004 unit 27 기준 IQR 경보 cycle         b 137.000000 137.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+                FD004 unit 27 AE 경보 cycle         b 156.000000 156.000000                   156.000000   True                                   recomputed=common.first_alarm_rul
+     FD004 unit 27 AE 경보 시점 실제 RUL(상한 없음)         b   7.000000   7.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+ FD004 unit 27 기준 IQR 경보 시점 실제 RUL(상한 없음)         b  26.000000  26.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+           FD004 unit 126 기준 IQR 경보 cycle         b 243.000000 243.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+               FD004 unit 126 AE 경보 cycle         b 249.000000 249.000000                   249.000000   True                                   recomputed=common.first_alarm_rul
+    FD004 unit 126 AE 경보 시점 실제 RUL(상한 없음)         b  53.000000  53.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+FD004 unit 126 기준 IQR 경보 시점 실제 RUL(상한 없음)         b  59.000000  59.000000                          NaN   True                     readme=따로 계산(IQR 3연속 직접, e.rul), eval_file=그림 값
+                            FD001 그림 엔진 수        c1  91.000000  91.000000                    91.000000   True                       readme=김꼼꼼 값, recomputed=test_predictions.csv
+                             FD001 뺀 엔진 수        c1   9.000000   9.000000                     9.000000   True                                                        readme=김꼼꼼 값
+          FD001 x=125 엔진 수(정답>125, 그림 기준)        c1  11.000000  11.000000                    11.000000   True                                                        readme=김꼼꼼 값
+                            FD002 그림 엔진 수        c1 213.000000 213.000000                   213.000000   True                       readme=김꼼꼼 값, recomputed=test_predictions.csv
+                             FD002 뺀 엔진 수        c1  46.000000  46.000000                    46.000000   True                                                        readme=김꼼꼼 값
+          FD002 x=125 엔진 수(정답>125, 그림 기준)        c1  44.000000  44.000000                    44.000000   True                                                        readme=김꼼꼼 값
+                            FD003 그림 엔진 수        c1  97.000000  97.000000                    97.000000   True                       readme=김꼼꼼 값, recomputed=test_predictions.csv
+                             FD003 뺀 엔진 수        c1   3.000000   3.000000                     3.000000   True                                                        readme=김꼼꼼 값
+          FD003 x=125 엔진 수(정답>125, 그림 기준)        c1  15.000000  15.000000                    15.000000   True                                                        readme=김꼼꼼 값
+                            FD004 그림 엔진 수        c1 207.000000 207.000000                   207.000000   True                       readme=김꼼꼼 값, recomputed=test_predictions.csv
+                             FD004 뺀 엔진 수        c1  41.000000  41.000000                    41.000000   True                                                        readme=김꼼꼼 값
+          FD004 x=125 엔진 수(정답>125, 그림 기준)        c1  52.000000  52.000000                    52.000000   True                                                        readme=김꼼꼼 값
+                            짧은 관측·범위 밖 겹침        c1   0.000000        NaN                     0.000000   True                                                            19+80=99
+                       FD001 AE N=3 울린 엔진        c2  21.000000        NaN                    21.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                       FD001 AE N=3 이른 경보        c2   0.000000        NaN                     0.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                 FD001 AE N=3 RUL<=10 미경보        c2   0.000000        NaN                     0.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                    FD001 기준 IQR3x3 울린 엔진        c2  19.000000        NaN                    19.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                    FD001 기준 IQR3x3 이른 경보        c2   0.000000        NaN                     0.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+              FD001 기준 IQR3x3 RUL<=10 미경보        c2   0.000000        NaN                     0.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                      FD001 정답 RUL<=10 엔진        c2   7.000000        NaN                     7.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                       FD002 AE N=3 울린 엔진        c2  36.000000        NaN                    36.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                       FD002 AE N=3 이른 경보        c2   0.000000        NaN                     0.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                 FD002 AE N=3 RUL<=10 미경보        c2  10.000000        NaN                    10.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                    FD002 기준 IQR3x3 울린 엔진        c2  78.000000        NaN                    78.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                    FD002 기준 IQR3x3 이른 경보        c2   0.000000        NaN                     0.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+              FD002 기준 IQR3x3 RUL<=10 미경보        c2   0.000000        NaN                     0.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                      FD002 정답 RUL<=10 엔진        c2  22.000000        NaN                    22.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                       FD003 AE N=3 울린 엔진        c2  30.000000        NaN                    30.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                       FD003 AE N=3 이른 경보        c2   5.000000        NaN                     5.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                 FD003 AE N=3 RUL<=10 미경보        c2   0.000000        NaN                     0.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                    FD003 기준 IQR3x3 울린 엔진        c2  35.000000        NaN                    35.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                    FD003 기준 IQR3x3 이른 경보        c2  13.000000        NaN                    13.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+              FD003 기준 IQR3x3 RUL<=10 미경보        c2   0.000000        NaN                     0.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                      FD003 정답 RUL<=10 엔진        c2   6.000000        NaN                     6.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                       FD004 AE N=3 울린 엔진        c2  69.000000        NaN                    69.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                       FD004 AE N=3 이른 경보        c2   9.000000        NaN                     9.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                 FD004 AE N=3 RUL<=10 미경보        c2   5.000000        NaN                     5.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                    FD004 기준 IQR3x3 울린 엔진        c2  98.000000        NaN                    98.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                    FD004 기준 IQR3x3 이른 경보        c2  25.000000        NaN                    25.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+              FD004 기준 IQR3x3 RUL<=10 미경보        c2   0.000000        NaN                     0.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+                      FD004 정답 RUL<=10 엔진        c2  14.000000        NaN                    14.000000   True readme=eval/review_alarm.csv(그림 값), recomputed=test_predictions.csv
+  일치 128 / 128
+
+=== 웹용 표 (sim/web/degradation_table.json) ===
+  점 404개 (4 서브셋 × 101), 일치 404, 불일치 0
+  범위 밖 점: 0 / 경보 켜진 점(서브셋별): {'FD001': 11, 'FD002': 0, 'FD003': 14, 'FD004': 10} / JSON 크기 103882 bytes
+
+=== 조건 기록 (conditions.csv) ===
+                   figure    subset                                        input                                                                            condition                 status                               note
+         a_전형엔진_FD001.png     FD001 sim_slider_degradation.csv 전형 엔진 cycle 1~199 진행도 0%=cycle 31, 25%=cycle 73, 50%=cycle 115, 75%=cycle 157, 100%=cycle 199; 운전 조건 0                     그림                 AE 경보 시작 cycle 182
+         a_전형엔진_FD002.png     FD002 sim_slider_degradation.csv 전형 엔진 cycle 1~199 진행도 0%=cycle 31, 25%=cycle 73, 50%=cycle 115, 75%=cycle 157, 100%=cycle 199; 운전 조건 5                     그림                           AE 경보 없음
+         a_전형엔진_FD003.png     FD003 sim_slider_degradation.csv 전형 엔진 cycle 1~221 진행도 0%=cycle 31, 25%=cycle 78, 50%=cycle 126, 75%=cycle 174, 100%=cycle 221; 운전 조건 0                     그림                 AE 경보 시작 cycle 195
+         a_전형엔진_FD004.png     FD004 sim_slider_degradation.csv 전형 엔진 cycle 1~230 진행도 0%=cycle 31, 25%=cycle 81, 50%=cycle 130, 75%=cycle 180, 100%=cycle 230; 운전 조건 5                     그림                 AE 경보 시작 cycle 212
+ b_fit엔진_FD001_unit10.png     FD001  prep/train_prep.csv fit unit 10 cycle 1~222               np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음                     그림 AE 경보 cycle 191 / 기준 IQR cycle 194
+ b_fit엔진_FD001_unit76.png     FD001  prep/train_prep.csv fit unit 76 cycle 1~210               np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음                     그림 AE 경보 cycle 187 / 기준 IQR cycle 167
+b_fit엔진_FD002_unit115.png     FD002 prep/train_prep.csv fit unit 115 cycle 1~206               np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음                     그림 AE 경보 cycle 201 / 기준 IQR cycle 186
+b_fit엔진_FD002_unit260.png     FD002 prep/train_prep.csv fit unit 260 cycle 1~316               np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음                     그림 AE 경보 cycle 246 / 기준 IQR cycle 236
+  b_fit엔진_FD003_unit9.png     FD003   prep/train_prep.csv fit unit 9 cycle 1~406               np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음                     그림 AE 경보 cycle 254 / 기준 IQR cycle 254
+ b_fit엔진_FD003_unit74.png     FD003  prep/train_prep.csv fit unit 74 cycle 1~193               np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음                     그림 AE 경보 cycle 152 / 기준 IQR cycle 152
+ b_fit엔진_FD004_unit27.png     FD004  prep/train_prep.csv fit unit 27 cycle 1~163               np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음                     그림 AE 경보 cycle 156 / 기준 IQR cycle 137
+b_fit엔진_FD004_unit126.png     FD004 prep/train_prep.csv fit unit 126 cycle 1~302               np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음                     그림 AE 경보 cycle 249 / 기준 IQR cycle 243
+        x_차단시연_cycle+1000     FD001                            전형 엔진 cycle +1000                                                                                  NaN 학습 범위 밖 199행 -> 그리지 않음                                NaN
+             x_차단시연_s11초과     FD001         전형 엔진 마지막 행 sensor_11 = 학습 최대+1 psia                                                                                  NaN   학습 범위 밖 1행 -> 그리지 않음                                NaN
+       c1_test_실제vs예측.png FD001~004 eval/test_predictions.csv (test 열람 1회 저장 결과)                   short_obs 또는 out_of_range 엔진은 점에서 뺌, RMSE는 eval_rul.csv(707대 전체) 값                     그림                    그림 608대 / 뺀 99대
+           c2_test_경보.png FD001~004                        eval/review_alarm.csv                                 AE N=3(run_engine alarm) vs 기준 IQR 3×3, test 잘린 시점까지                     그림                                   
+
+시뮬레이터 실행 완료: 대조 3종 모두 일치

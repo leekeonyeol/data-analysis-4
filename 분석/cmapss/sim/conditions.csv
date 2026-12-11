@@ -1,0 +1,17 @@
+figure,subset,input,condition,status,note
+a_전형엔진_FD001.png,FD001,sim_slider_degradation.csv 전형 엔진 cycle 1~199,"진행도 0%=cycle 31, 25%=cycle 73, 50%=cycle 115, 75%=cycle 157, 100%=cycle 199; 운전 조건 0",그림,AE 경보 시작 cycle 182
+a_전형엔진_FD002.png,FD002,sim_slider_degradation.csv 전형 엔진 cycle 1~199,"진행도 0%=cycle 31, 25%=cycle 73, 50%=cycle 115, 75%=cycle 157, 100%=cycle 199; 운전 조건 5",그림,AE 경보 없음
+a_전형엔진_FD003.png,FD003,sim_slider_degradation.csv 전형 엔진 cycle 1~221,"진행도 0%=cycle 31, 25%=cycle 78, 50%=cycle 126, 75%=cycle 174, 100%=cycle 221; 운전 조건 0",그림,AE 경보 시작 cycle 195
+a_전형엔진_FD004.png,FD004,sim_slider_degradation.csv 전형 엔진 cycle 1~230,"진행도 0%=cycle 31, 25%=cycle 81, 50%=cycle 130, 75%=cycle 180, 100%=cycle 230; 운전 조건 5",그림,AE 경보 시작 cycle 212
+b_fit엔진_FD001_unit10.png,FD001,prep/train_prep.csv fit unit 10 cycle 1~222,"np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음",그림,AE 경보 cycle 191 / 기준 IQR cycle 194
+b_fit엔진_FD001_unit76.png,FD001,prep/train_prep.csv fit unit 76 cycle 1~210,"np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음",그림,AE 경보 cycle 187 / 기준 IQR cycle 167
+b_fit엔진_FD002_unit115.png,FD002,prep/train_prep.csv fit unit 115 cycle 1~206,"np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음",그림,AE 경보 cycle 201 / 기준 IQR cycle 186
+b_fit엔진_FD002_unit260.png,FD002,prep/train_prep.csv fit unit 260 cycle 1~316,"np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음",그림,AE 경보 cycle 246 / 기준 IQR cycle 236
+b_fit엔진_FD003_unit9.png,FD003,prep/train_prep.csv fit unit 9 cycle 1~406,"np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음",그림,AE 경보 cycle 254 / 기준 IQR cycle 254
+b_fit엔진_FD003_unit74.png,FD003,prep/train_prep.csv fit unit 74 cycle 1~193,"np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음",그림,AE 경보 cycle 152 / 기준 IQR cycle 152
+b_fit엔진_FD004_unit27.png,FD004,prep/train_prep.csv fit unit 27 cycle 1~163,"np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음",그림,AE 경보 cycle 156 / 기준 IQR cycle 137
+b_fit엔진_FD004_unit126.png,FD004,prep/train_prep.csv fit unit 126 cycle 1~302,"np.random.default_rng(42).choice(fit units, 2) 서브셋 순서 FD001→004로 이어 뽑음",그림,AE 경보 cycle 249 / 기준 IQR cycle 243
+x_차단시연_cycle+1000,FD001,전형 엔진 cycle +1000,,학습 범위 밖 199행 -> 그리지 않음,
+x_차단시연_s11초과,FD001,전형 엔진 마지막 행 sensor_11 = 학습 최대+1 psia,,학습 범위 밖 1행 -> 그리지 않음,
+c1_test_실제vs예측.png,FD001~004,eval/test_predictions.csv (test 열람 1회 저장 결과),"short_obs 또는 out_of_range 엔진은 점에서 뺌, RMSE는 eval_rul.csv(707대 전체) 값",그림,그림 608대 / 뺀 99대
+c2_test_경보.png,FD001~004,eval/review_alarm.csv,"AE N=3(run_engine alarm) vs 기준 IQR 3×3, test 잘린 시점까지",그림,
