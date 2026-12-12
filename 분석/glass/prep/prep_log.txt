@@ -1,0 +1,149 @@
+
+======================================================================
+1. 처리 전 점검 (전체 행: 입력·setpoint / 1단 Actual은 fit만)
+======================================================================
+행 14088 / 컬럼 116
+time           1
+ambient        2
+m1_raw         4
+m1_proc        8
+m2_raw         4
+m2_proc        8
+m3_raw         4
+m3_proc        8
+combiner       3
+stage1_out    30
+m4             7
+m5             7
+stage2_out    30
+결측 칸: 0 / 숫자로 안 읽히는 칸: 0 / 완전 중복 행: 0 / time_stamp 뺀 중복: 0
+기간: 2019-03-06 10:52:33 ~ 2019-03-06 14:47:20 / 간격(초) 분포: {1.0: 14059, 0.0: 14, 2.0: 14}
+마지막-처음 초: 14087 = 행 수 - 1: 14087
+
+setpoint = 0 행(P7): 56 / 15개 지점이 같이 0인가: True / 구간: {'fit': 56}
+2단 setpoint 고유값: [1]
+
+======================================================================
+2. 시간 분할 (P3)
+======================================================================
+         행                   시작                    끝  purge  sp_zero  라벨 후보 행
+part                                                                         
+fit   8452  2019-03-06 10:52:33  2019-03-06 13:13:21      0       56     8396
+val   2818  2019-03-06 13:13:22  2019-03-06 14:00:22    120        0     2698
+test  2818  2019-03-06 14:00:23  2019-03-06 14:47:20    120        0     2698
+
+======================================================================
+3. 입력 후보 41개 (P9·P10: 전체 행, 입력은 정답이 아님)
+======================================================================
+                                                       group  fit_nunique     fit_min      fit_max  fit_skew  neg_all  zero_all  fit_iqr_out  val_out_of_fit_range  test_out_of_fit_range    use    drop_reason
+AmbientConditions.AmbientHumidity.U.Actual           ambient           20   14.650000    17.240000     -0.65        0         0            0                  2517                   2818   True               
+AmbientConditions.AmbientTemperature.U.Actual        ambient           20   23.020000    24.260000     -0.34        0         0            0                     0                   1136   True               
+Machine1.RawMaterial.Property1                        m1_raw            1   11.540000    11.540000       NaN        0         0            0                  2552                   1487  False  fit 상수(고유값 1)
+Machine1.RawMaterial.Property2                        m1_raw            1  200.000000   200.000000       NaN        0         0            0                  2552                   1487  False  fit 상수(고유값 1)
+Machine1.RawMaterial.Property3                        m1_raw            2  963.000000  1027.430000      0.64        0         0            0                   981                   1487   True               
+Machine1.RawMaterial.Property4                        m1_raw            1  247.000000   247.000000       NaN        0         0            0                  2552                   1487  False  fit 상수(고유값 1)
+Machine1.RawMaterialFeederParameter.U.Actual         m1_proc         4257  477.640000  1331.820000     -6.42        0         0          723                     0                      2   True               
+Machine1.Zone1Temperature.C.Actual                   m1_proc           10   71.900000    72.500000      3.91        0         0         1138                     0                      0   True               
+Machine1.Zone2Temperature.C.Actual                   m1_proc           44   71.300000    72.700000      0.02        0         0            0                     0                      0   True               
+Machine1.MotorAmperage.U.Actual                      m1_proc          238   44.400000    88.530000     -3.36        0         0         1090                     0                      0   True               
+Machine1.MotorRPM.C.Actual                           m1_proc           57   10.390000    11.160000      1.41        0         0          104                  2588                   2818   True               
+Machine1.MaterialPressure.U.Actual                   m1_proc         2100  400.410000   487.250000      1.50        0         0          291                  2454                    708   True               
+Machine1.MaterialTemperature.U.Actual                m1_proc           75   76.300000    82.000000     -3.49        0         0          352                   149                   2102   True               
+Machine1.ExitZoneTemperature.C.Actual                m1_proc           20   74.800000    75.100602     -0.18        0         0           31                   467                   2818   True               
+Machine2.RawMaterial.Property1                        m2_raw            2   12.590000    12.850000     -0.57        0         0            0                     0                      0   True               
+Machine2.RawMaterial.Property2                        m2_raw            2  236.000000   241.000000     -0.57        0         0            0                     0                      0   True               
+Machine2.RawMaterial.Property3                        m2_raw            2  556.700000   601.110000      0.57        0         0            0                     0                      0   True               
+Machine2.RawMaterial.Property4                        m2_raw            2  256.000000   257.000000      0.57        0         0            0                     0                      0   True               
+Machine2.RawMaterialFeederParameter.U.Actual         m2_proc         4113    0.000000   266.480000     -1.40        0         7          100                     0                      0   True               
+Machine2.Zone1Temperature.C.Actual                   m2_proc           80   68.670000    69.660000      8.18        0         0          257                     0                      0   True               
+Machine2.Zone2Temperature.C.Actual                   m2_proc          148   67.780000    69.940891      3.16        0         0          843                     0                      0   True               
+Machine2.MotorAmperage.U.Actual                      m2_proc           71   71.560000    74.250000     -0.45        0         0           19                     8                      1   True               
+Machine2.MotorRPM.C.Actual                           m2_proc           45   13.830000    13.970000     -0.13        0         0            0                     0                      2   True               
+Machine2.MaterialPressure.U.Actual                   m2_proc          686  219.866911   250.580000      1.45        0         0          222                    36                      6   True               
+Machine2.MaterialTemperature.U.Actual                m2_proc          118   68.800000    77.400000     -4.15        0         0         1256                     0                      0   True               
+Machine2.ExitZoneTemperature.C.Actual                m2_proc           40   59.598710    60.500000      0.10        0         0            0                     0                      0   True               
+Machine3.RawMaterial.Property1                        m3_raw            3    8.830000     9.860000      0.59        0         0            0                     0                      0   True               
+Machine3.RawMaterial.Property2                        m3_raw            3  186.000000   221.000000      1.28        0         0         1782                     0                      0   True               
+Machine3.RawMaterial.Property3                        m3_raw            3  408.970000   433.180000      0.19        0         0            0                     0                      0   True               
+Machine3.RawMaterial.Property4                        m3_raw            3  200.000000   205.000000      0.73        0         0            0                     0                      0   True               
+Machine3.RawMaterialFeederParameter.U.Actual         m3_proc         4137    0.000000   259.070000     -1.24        0        11          106                     0                      0   True               
+Machine3.Zone1Temperature.C.Actual                   m3_proc           20   77.278364    78.700000      0.09        0         0         1727                     0                      0   True               
+Machine3.Zone2Temperature.C.Actual                   m3_proc           39   77.700000    78.600000      0.49        0         0           41                     0                      0   True               
+Machine3.MotorAmperage.U.Actual                      m3_proc         3217  325.290000   374.320000      0.38        0         0            0                     0                      2   True               
+Machine3.MotorRPM.C.Actual                           m3_proc          115   13.060000    14.000000     -0.23        0         0            0                  1114                   2818   True               
+Machine3.MaterialPressure.U.Actual                   m3_proc         1605  235.060000   263.710000      0.09        0         0            0                     0                      0   True               
+Machine3.MaterialTemperature.U.Actual                m3_proc          109   65.300000    75.500000     -1.32        0         0          360                     0                      0   True               
+Machine3.ExitZoneTemperature.C.Actual                m3_proc           15   64.800000    65.200000      0.15        0         0         2992                     0                      0   True               
+FirstStage.CombinerOperation.Temperature1.U.Actual  combiner          119   97.200000   114.200000     -1.04        0         0          270                  2788                   2394   True               
+FirstStage.CombinerOperation.Temperature2.U.Actual  combiner          289   53.300000   115.200000      2.37        0         0          628                     0                      0   True               
+FirstStage.CombinerOperation.Temperature3.C.Actual  combiner           29   79.600000    80.321639     -0.39        0         0         1105                     0                      0   True               
+
+음수 값이 있는 입력 컬럼: []
+입력 후보 남은 수: 38 / 제외: ['Machine1.RawMaterial.Property1', 'Machine1.RawMaterial.Property2', 'Machine1.RawMaterial.Property4']
+
+======================================================================
+4. 1단 출력 지점 적격 (P5·P6, fit 구간 sp_zero 제외 행만)
+======================================================================
+누락으로 처리한 칸 종류별 합(fit): 0 26311 / 음수 -0.1 이상 36 / 뚜렷한 음수(< -0.1) 8 [[5, 1], [6, 3], [7, 1], [14, 3]] / 0 < v ≤ 0.001 20
+ point  setpoint  fit_rows  zero_rate  n_zero  n_neg_tiny  n_neg_clear  n_pos_tiny  nz_nunique  nz_std    nz_min  nz_median    nz_max  nz_skew  err_median  mad    tol      lo      hi  eligible  representative
+     0     13.75      8396     0.0017      14           0            0           0         115  0.1467 12.100000      13.03 13.450000    -0.89       -0.72 0.06 0.2669 12.7631 13.2969      True            True
+     1     22.74      8396     0.1725    1446           1            0           1         301  1.2458 10.302442      13.87 19.140000     0.81       -8.87 0.07 0.3113 13.5587 14.1813      True           False
+     2     13.02      8396     0.0031      26           0            0           0         282  0.6775  8.800000      11.26 20.830000     3.62       -1.76 0.12 0.5337 10.7263 11.7937      True           False
+     3     21.88      8396     0.0037      31           0            0           0          99  0.1715 17.780000      21.51 22.088393    -9.71       -0.37 0.04 0.1779 21.3321 21.6879      True           False
+     4     32.55      8396     0.0075      63           0            0           0         344  1.0495  2.403095      33.35 34.720000    -3.90        0.80 0.16 0.7116 32.6384 34.0616      True           False
+     5      2.74      8396     0.9659    8089           8            1          12          24  0.4331  0.100000       2.59  4.960000    -1.22       -0.15 0.03 0.1334  2.4566  2.7234     False           False
+     6      4.25      8396     0.2161    1807           2            3           2         241  0.7413  0.836836       1.79  7.030000     2.32       -2.46 0.12 0.5337  1.2563  2.3237     False           False
+     7      2.97      8396     0.3674    3081           3            1           0          44  0.0919  0.106929       2.91  5.190000    12.27       -0.06 0.02 0.0890  2.8210  2.9990     False           False
+     8     21.30      8396     0.0796     665           2            0           1          84  0.1063 16.590000      20.91 21.490000   -18.94       -0.39 0.03 0.1334 20.7766 21.0434      True           False
+     9     19.52      8396     0.0778     650           2            0           1         197  0.3457 15.800000      18.96 20.450000    -2.65       -0.56 0.11 0.4893 18.4707 19.4493      True           False
+    10      8.65      8396     0.0187     157           0            0           0         115  0.1819  4.219223       7.90 13.070000    11.63       -0.75 0.06 0.2669  7.6331  8.1669      True           False
+    11      6.16      8396     0.5698    4775           7            0           2          97  0.1865  1.089326       5.86  7.090000    -5.97       -0.30 0.04 0.1779  5.6821  6.0379     False           False
+    12      2.02      8396     0.3677    3080           6            0           1          81  0.1460  0.971417       1.59  2.754894     1.18       -0.43 0.05 0.2224  1.3676  1.8124     False           False
+    13      3.16      8396     0.0323     270           1            0           0         218  1.0149  0.020000       3.03  6.910000    -1.80       -0.13 0.06 0.2669  2.7631  3.2969      True           False
+    14     17.72      8396     0.2577    2157           4            3           0         206  0.6087  7.794189      15.77 22.301788    -0.68       -1.95 0.09 0.4003 15.3697 16.1703     False           False
+
+적격 지점: [0, 1, 2, 3, 4, 8, 9, 10, 13] (9개) / 대표 지점(P6): 0
+부적격 이유:
+  지점 5: 누락 비율 96.6% > 20%
+  지점 6: 누락 비율 21.6% > 20%
+  지점 7: 누락 비율 36.7% > 20%
+  지점 11: 누락 비율 57.0% > 20%
+  지점 12: 누락 비율 36.8% > 20%
+  지점 14: 누락 비율 25.8% > 20%
+
+참고(경보 정의 A1): setpoint와 fit 중앙값의 차 = err_median. |차| > tol 인 지점은 setpoint ± tol 로 잡으면 평소 대부분이 이탈이 된다: [0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 14]
+
+======================================================================
+5. 품질 이탈 사건 (A1·A2, fit 구간만, 기록용)
+======================================================================
+ point  eligible  out_1s_rate  events  event_sec  median_len
+     0      True       0.1348      85       1010         5.0
+     1      True       0.2663      33       1826         7.0
+     2      True       0.1526      44       1227         7.0
+     3      True       0.1011      42        731         4.0
+     4      True       0.3630      48       2988        11.5
+     5     False       0.0559       2          6         3.0
+     6     False       0.1697      31       1045         3.0
+     7     False       0.0096       7         25         3.0
+     8      True       0.0638      31        412         5.0
+     9      True       0.0657      32        468         3.0
+    10      True       0.0289      24        166         5.5
+    11     False       0.1260      20        401         4.0
+    12     False       0.1865      82        849         5.0
+    13      True       0.3115     128       2417         6.0
+    14     False       0.2595      34       1528         4.0
+
+라인 단위 이탈(A3, 적격 지점 중 하나라도 사건 중): 3460초 / 8452초 = 0.409, 구간 77개
+
+======================================================================
+6. 저장 + assert
+======================================================================
+assert 통과: 행 합 = 원본, 중복 0, 입력 빈 값 0, setpoint ≥ 0
+fit+val 1단 Actual 빈 값(= 0 누락, 지점별, fit만): [70, 1504, 82, 87, 119, 8166, 1870, 3141, 724, 709, 213, 4840, 3143, 327, 2220]
+처리 전후 행: 14088 -> 14088 (지운 행 0)
+처리 전후 컬럼: 116 -> 73 (fit+val) / 58 (test 입력) / 16 (test 라벨)
+저장: C:\Users\이건열\Desktop\agent\분석\glass\prep\fitval_prep.csv (11270, 73)
+저장: C:\Users\이건열\Desktop\agent\분석\glass\prep\test_inputs.csv (2818, 58)
+저장: C:\Users\이건열\Desktop\agent\분석\glass\prep\test_labels_locked.csv (2818, 16)
+저장: C:\Users\이건열\Desktop\agent\분석\glass\prep\targets.csv (15, 25)
+저장: C:\Users\이건열\Desktop\agent\분석\glass\prep\input_columns.csv (41, 13)

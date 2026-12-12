@@ -12,3 +12,8 @@ __pycache__/
 분석/cmapss/prep/*.csv
 분석/cmapss/html/cap/
 분석/cmapss/html/check/
+
+# Liveline 원본(재배포 허용 명시 없음)은 올리지 않는다
+분석/glass/raw/
+분석/glass/*.csv
+분석/glass/prep/*.csv

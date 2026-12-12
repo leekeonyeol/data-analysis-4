@@ -1,0 +1,10 @@
+point,max_feature,abs_spearman,alarm
+0,Machine1.MaterialTemperature.U.Actual|m300,0.5681185193706436,False
+1,Machine1.MaterialPressure.U.Actual|m300,0.39005908187808197,False
+2,Machine1.Zone1Temperature.C.Actual|m300,0.590093056995484,False
+3,Machine3.MotorRPM.C.Actual|cur,0.3175674198272244,False
+4,Machine1.MaterialTemperature.U.Actual|m300,0.7243398529384166,False
+8,Machine1.MotorAmperage.U.Actual|cur,0.6894982022544072,False
+9,Machine1.MaterialPressure.U.Actual|m300,0.4058992563756451,False
+10,Machine3.MotorAmperage.U.Actual|cur,0.6312740113470058,False
+13,Machine1.MotorAmperage.U.Actual|m300,0.5160041652342552,False
