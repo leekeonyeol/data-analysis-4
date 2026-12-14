@@ -1,0 +1,42 @@
+{
+ "errors": [
+  {
+   "job": "05_학습_05평가_x.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=5"
+  },
+  {
+   "job": "05_학습_05평가_x.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=5"
+  },
+  {
+   "job": "05_학습_05평가_x.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=5"
+  },
+  {
+   "job": "05_학습_05평가_x.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=5"
+  }
+ ],
+ "results": [
+  {
+   "job": "05_학습_05평가_x.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1280,64,1280],\"h3\":[\"오차는 mm, 기준은 직전 값\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":14.5,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":13,\"triangles\":58398},\"labels\":[\"HGB 0.090mm\",\"직전 값 유지 0.026mm\",\"평균 오차 (mm)\"],\"box\":[184,113,523,360],\"ms\":1.9},\"lblHero\":[[\"HGB 0.090mm\",120,15],[\"직전 값 유지 0.026mm\",160,32]],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":4,\"lblBar\":[],\"bars\":[[225,139,340,322],[377,249,475,339]],\"rowGap5\":5}"
+  },
+  {
+   "job": "06_예측_지점0_x.png",
+   "js": "{\"ch\":\"ch6\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:06 예측 결과 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"AI 모델은 8곳 모두 직전 값보다 오차가 컸다\",757,64,757],\"cell\":[206,219,790,365],\"s3\":{\"mode\":\"pred\",\"cam\":{\"dist\":5.5,\"th\":0.249,\"ph\":1.3},\"draw\":{\"calls\":92,\"triangles\":7738},\"labels\":[],\"box\":[87,25,689,126],\"ms\":4.2},\"lblHero\":[],\"plot6\":164,\"pw6\":356,\"pred6\":[470,22],\"whyBar\":0,\"tb6\":[0,0,0,0,0,0,0,0,0,0],\"roll\":-17.947,\"sub16\":{\"p.note#excl6:14\":1,\"p.hint#help6:14\":1,\"p.tag#tag6:14\":1,\"p.hint#help6b:14\":1,\"p.note#ttl6:14\":1,\"p.note#cond6:14\":1,\"p.note#drop6:14\":1,\"p.note:14\":1,\"p.src#src6:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "06_예측_학습범위와비교_x.png",
+   "js": "{\"ch\":\"ch6\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:06 예측 결과 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"AI 모델은 8곳 모두 직전 값보다 오차가 컸다\",757,64,757],\"cell\":[206,219,790,365],\"s3\":{\"mode\":\"pred\",\"cam\":{\"dist\":5.5,\"th\":0.248,\"ph\":1.3},\"draw\":{\"calls\":92,\"triangles\":7738},\"labels\":[],\"box\":[87,25,688,126],\"ms\":4.1},\"lblHero\":[],\"plot6\":164,\"pw6\":356,\"pred6\":[470,22],\"whyBar\":110,\"tb6\":[0,0,0,0,0,0,0,0,0,0],\"roll\":-17.804,\"sub16\":{\"p.note#excl6:14\":1,\"p.hint#help6:14\":1,\"p.tag#tag6:14\":1,\"p.hint#help6b:14\":1,\"p.note#ttl6:14\":1,\"p.note#cond6:14\":1,\"p.note#drop6:14\":1,\"p.note:14\":1,\"p.src#src6:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "07_해보기_범위밖_x.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습을 언제 끝내도 20분 안에 학습 범위를 넘었다\",858,64,858],\"s3\":{\"mode\":null,\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":1,\"triangles\":12},\"labels\":[],\"box\":null},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"p.note#r1x:14\":1,\"p.note#r3x:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#gAx:14\":1,\"p.note#gAn:14\":1,\"p.note#gBn:14\":1,\"p.src#src7:14\":1},\"textMin\":14}"
+  }
+ ]
+}

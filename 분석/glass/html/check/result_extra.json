@@ -1,0 +1,121 @@
+{
+ "errors": [
+  {
+   "job": "../check/tmp_resize_a.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "../check/tmp_resize_a.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "../check/tmp_resize_a.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "../check/tmp_resize_a.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  }
+ ],
+ "results": [
+  {
+   "job": "../check/tmp_resize_a.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 성형 설비 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1280,64,1280],\"h3\":[\"넘친 두 줄기가 한 장으로\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":25.6,\"th\":0.35,\"ph\":1.2},\"draw\":{\"calls\":243,\"triangles\":25112},\"labels\":[\"성형 직후 측정 지점 15곳(원래 데이터: 1단 출력 15개, mm)\"],\"box\":[141,53,566,340],\"ms\":8.2},\"lblHero\":[],\"roll\":-10.794,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2}"
+  },
+  {
+   "job": "확인_창크기변경_1280→1024.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 성형 설비 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1024,51,1024],\"h3\":[\"넘친 두 줄기가 한 장으로\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":27.3,\"th\":0.35,\"ph\":1.2},\"draw\":{\"calls\":223,\"triangles\":24568},\"labels\":[\"성형 직후 측정 지점 15곳(원래 데이터: 1단 출력 15개, mm)\"],\"box\":[25,66,453,358],\"ms\":7.4},\"lblHero\":[],\"roll\":-19.376,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2}"
+  },
+  {
+   "job": "확인_창크기변경_1024→1440.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1440x900\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 성형 설비 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1440,64,1440],\"h3\":[\"넘친 두 줄기가 한 장으로\",40,39.6],\"cell\":[30,329,899,816],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":24,\"th\":0.35,\"ph\":1.2},\"draw\":{\"calls\":230,\"triangles\":24844},\"labels\":[\"성형 직후 측정 지점 15곳(원래 데이터: 1단 출력 15개, mm)\"],\"box\":[144,53,723,440],\"ms\":7.8},\"lblHero\":[],\"roll\":-27.912,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2}"
+  },
+  {
+   "job": "06_예측_세로_768.png",
+   "js": "{\"ch\":\"ch6\",\"size\":\"768x1024\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"a:인트로\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:06 예측 결과 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"AI 모델은 8곳 모두 직전 값보다 오차가 컸다\",713,38,713],\"cell\":[20,346,733,756],\"s3\":{\"mode\":\"pred\",\"cam\":{\"dist\":11.8,\"th\":0.235,\"ph\":1.3},\"draw\":{\"calls\":141,\"triangles\":8582},\"labels\":[],\"box\":[60,137,736,264],\"ms\":4.3},\"lblHero\":[],\"plot6\":196,\"pw6\":485,\"pred6\":[583,32],\"whyBar\":0,\"tb6\":[0,0,0,0,0,0,0,0,0,0],\"roll\":-14.81,\"sub16\":{\"p.note#excl6:14\":1,\"p.hint#help6:14\":1,\"p.tag#tag6:14\":1,\"p.hint#help6b:14\":1,\"p.note#ttl6:14\":1,\"p.note#cond6:14\":1,\"p.note#drop6:14\":1,\"p.note:14\":1,\"p.src#src6:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "06_예측_세로_768.png tiles",
+   "js": "{\"out\":\"06_예측_세로_768.png\",\"H\":1596,\"tops\":[0,572]}"
+  },
+  {
+   "job": "확인_롤회전_a.png",
+   "js": "{\"roll\":-11.005,\"t\":5022.60000038147}"
+  },
+  {
+   "job": "확인_롤회전_b.png",
+   "js": "{\"roll\":-14.722,\"t\":6202.200000762939}"
+  },
+  {
+   "job": "6",
+   "js": "{\"th6\":0.207,\"t\":5024.299999237061}"
+  },
+  {
+   "js": "{\"th6\":0.249,\"t\":7040.5}"
+  },
+  {
+   "job": "07_해보기_세로_768.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"768x1024\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"a:인트로\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습을 언제 끝내도 20분 안에 학습 범위를 넘었다\",713,38,713],\"s3\":{\"mode\":null,\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":1,\"triangles\":12},\"labels\":[],\"box\":null},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt#r4n:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#gAx:14\":1,\"p.note#gAn:14\":1,\"p.note#gBn:14\":1,\"p.src#src7:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "07_해보기_세로_768.png tiles",
+   "js": "{\"out\":\"07_해보기_세로_768.png\",\"H\":1293,\"tops\":[0,269]}"
+  },
+  {
+   "job": "확인_툴팁_6장_Ridge_1280.png",
+   "js": "{\"tip\":\"단순 선형 모델(Ridge)은 8곳 모두 가장 나빴고(지점 2는 71.27mm), 원인은 해석 보류다.\",\"box\":[851,512,1171,610],\"win\":[1280,800],\"hidden\":false}"
+  },
+  {
+   "job": "확인_툴팁_6장_막대읽는법_1280.png",
+   "js": "{\"tip\":\"막대 = 평가 행(1초)마다 센 학습 범위 밖 입력 수의 최소·중앙값·최대. 중앙값은 평가 행의 절반이 이 값 이하인 값이다. 학습 범위는 칸마다 학습 구간의 최소~최대다.\",\"box\":[871,205,1191,327],\"win\":[1280,800],\"hidden\":false}"
+  },
+  {
+   "job": "확인_툴팁_7장_끊는시점_1280.png",
+   "js": "{\"tip\":\"처음 나오기까지 걸린 시간의 중앙값은 23초였다. 범위는 칸마다 최소~최대로 정해, 1초짜리 튐도 범위 밖으로 센다. 확인⁠·시험 구간에서 한 번이라도 범위 밖으로 나간 입력은 36개 중 12개다.\",\"box\":[550,323,870,469],\"win\":[1280,800],\"hidden\":false}"
+  },
+  {
+   "job": "확인_5장05_자세히_1280.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1280,64,1280],\"h3\":[\"오차는 mm, 기준은 직전 값\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":14.5,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":13,\"triangles\":58398},\"labels\":[\"HGB 0.090mm\",\"직전 값 유지 0.026mm\",\"평균 오차 (mm)\"],\"box\":[184,113,523,360],\"ms\":1.6},\"lblHero\":[[\"HGB 0.090mm\",120,15],[\"직전 값 유지 0.026mm\",160,32]],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":4,\"lblBar\":[],\"bars\":[[225,139,340,322],[377,249,475,339]],\"rowGap5\":5}"
+  },
+  {
+   "job": "확인_5장06_자세히_1280.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1280,64,1280],\"h3\":[\"결과는 6장, 조작은 7장\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":13.1,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":75,\"triangles\":59142},\"labels\":[\"6장 예측 결과\",\"7장 직접 해보기\"],\"box\":[111,105,596,368],\"ms\":2.3},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help5:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"lblBar\":[],\"bars\":[[-972,97,-779,196],[-892,161,-738,201]],\"rowGap5\":2}"
+  },
+  {
+   "job": "확인_인터넷없음_3장.png",
+   "js": "{\"msg\":[\"3D 화면을 불러오지 못했습니다. 3D 그림은 인터넷에 연결해야 받아 옵니다. 글과 탭·버튼은 그대로 쓸 수 있습니다.\"],\"three\":\"undefined\",\"panel\":\"넘친 두 줄기가 한 장으로\"}"
+  },
+  {
+   "job": "확인_인터넷없음_7장.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습을 언제 끝내도 20분 안에 학습 범위를 넘었다\",858,64,858],\"s3\":\"3D 없음\",\"lblHero\":[],\"sub16\":{\"p.hint#help7:14\":1,\"p.note#r1x:14\":1,\"p.note#r3x:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#gAx:14\":1,\"p.note#gAn:14\":1,\"p.note#gBn:14\":1,\"p.src#src7:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "1",
+   "js": "{\"end\":139.8,\"playing\":false,\"cur\":7,\"log\":[[0.26,\"ch1|||\"],[10.02,\"ch2|||\"],[10.26,\"ch2|① 원료 투입||\"],[13.77,\"ch2|② 용해로||\"],[17.26,\"ch2|③ 청징조||\"],[20.76,\"ch2|④ 교반조||\"],[24.26,\"ch2|⑤ 성형부||\"],[27.76,\"ch2|⑥ 성형 직후 측정||\"],[31.26,\"ch2|⑦ 서냉·절단범위 밖||\"],[34.86,\"ch3|00전체||\"],[38.27,\"ch3|01원료 투입||\"],[41.77,\"ch3|02용해로||\"],[45.26,\"ch3|03청징조||\"],[48.76,\"ch3|04교반조||\"],[52.27,\"ch3|05성형부||\"],[55.76,\"ch3|06직후 측정||\"],[59.53,\"ch4|1단 출력 15곳||\"],[62.76,\"ch4|01원본 복사||\"],[66.27,\"ch4|02점검||\"],[69.76,\"ch4|03시간 나누기||\"],[73.26,\"ch4|04입력 고르기||\"],[76.76,\"ch4|05누락·지점||\"],[80.26,\"ch4|06저장·잠금||\"],[83.76,\"ch4|07정답 만들기||\"],[87.26,\"ch4|08과거 평균||\"],[90.76,\"ch5|01입력||\"],[94.26,\"ch5|02데이터 나누기||\"],[97.77,\"ch5|03학습/나란히||\"],[101.25,\"ch5|04예측/나란히||\"],[104.77,\"ch5|05평가/나란히||\"],[108.26,\"ch5|06활용/나란히||\"],[111.76,\"ch6|지점 0대표/결과||\"],[115.27,\"ch6|지점 0대표/학습 범위와 비교||\"],[118.76,\"ch6|지점 2/결과||\"],[122.27,\"ch6|지점 3/결과||\"],[125.76,\"ch6|지점 3/결과|서랍|\"],[129.76,\"ch7|||140분\"],[131.01,\"ch7|||144분\"],[131.26,\"ch7|||148분\"],[131.51,\"ch7|||152분\"],[131.76,\"ch7|||156분\"],[132.01,\"ch7|||160분\"],[132.26,\"ch7|||164분\"],[132.52,\"ch7|||168분\"],[132.77,\"ch7|||172분\"],[133.02,\"ch7|||176분\"],[133.26,\"ch7|||180분\"],[133.51,\"ch7|||184분\"],[133.76,\"ch7|||188분\"],[134.01,\"ch7|||192분\"],[134.26,\"ch7|||196분\"],[134.51,\"ch7|||200분\"],[134.76,\"ch7|||204분\"],[135.01,\"ch7|||208분\"],[135.26,\"ch7|||212분\"],[135.52,\"ch7|||216분\"],[135.77,\"ch7|||220분\"],[136.01,\"ch7|||224분\"],[136.26,\"ch7|||228분\"],[136.51,\"ch7|||232분\"],[136.76,\"ch7|||234분\"]]}"
+  }
+ ]
+}

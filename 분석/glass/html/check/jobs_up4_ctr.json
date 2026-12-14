@@ -1,0 +1,224 @@
+{
+ "port": 9366,
+ "base": "file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html",
+ "out_dir": "C:\\Users\\이건열\\Desktop\\agent\\분석\\glass\\html\\check\\ctr4",
+ "errors_out": "../result_up4_ctr.json",
+ "jobs": [
+  {
+   "hash": "1&it=0",
+   "wait": 6000,
+   "w": 1280,
+   "h": 800,
+   "out": "1장_00초_1280.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "1&it=3.5",
+   "wait": 6000,
+   "w": 1280,
+   "h": 800,
+   "out": "1장_03.5초_1280.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "1&it=6.5",
+   "wait": 6000,
+   "w": 1280,
+   "h": 800,
+   "out": "1장_06.5초_1280.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "1&it=9.99",
+   "wait": 6000,
+   "w": 1280,
+   "h": 800,
+   "out": "1장_10초_1280.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "2",
+   "wait": 6000,
+   "w": 1280,
+   "h": 800,
+   "out": "2장_전체_1280.png",
+   "js": "(function(){document.querySelector(\"#ovBtn\").click();var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 3000
+  },
+  {
+   "hash": "2&zone=1",
+   "wait": 6000,
+   "w": 1280,
+   "h": 800,
+   "out": "2장_구역1_1280.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "2&zone=2",
+   "wait": 6000,
+   "w": 1280,
+   "h": 800,
+   "out": "2장_구역2_1280.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "2&zone=3",
+   "wait": 6000,
+   "w": 1280,
+   "h": 800,
+   "out": "2장_구역3_1280.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "2&zone=4",
+   "wait": 6000,
+   "w": 1280,
+   "h": 800,
+   "out": "2장_구역4_1280.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "2&zone=5",
+   "wait": 6000,
+   "w": 1280,
+   "h": 800,
+   "out": "2장_구역5_1280.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "2&zone=6",
+   "wait": 6000,
+   "w": 1280,
+   "h": 800,
+   "out": "2장_구역6_1280.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "2&zone=7",
+   "wait": 6000,
+   "w": 1280,
+   "h": 800,
+   "out": "2장_구역7_1280.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "1&it=0",
+   "wait": 6000,
+   "w": 1024,
+   "h": 768,
+   "out": "1장_00초_1024.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "1&it=3.5",
+   "wait": 6000,
+   "w": 1024,
+   "h": 768,
+   "out": "1장_03.5초_1024.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "1&it=6.5",
+   "wait": 6000,
+   "w": 1024,
+   "h": 768,
+   "out": "1장_06.5초_1024.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "1&it=9.99",
+   "wait": 6000,
+   "w": 1024,
+   "h": 768,
+   "out": "1장_10초_1024.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "2",
+   "wait": 6000,
+   "w": 1024,
+   "h": 768,
+   "out": "2장_전체_1024.png",
+   "js": "(function(){document.querySelector(\"#ovBtn\").click();var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 3000
+  },
+  {
+   "hash": "2&zone=1",
+   "wait": 6000,
+   "w": 1024,
+   "h": 768,
+   "out": "2장_구역1_1024.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "2&zone=2",
+   "wait": 6000,
+   "w": 1024,
+   "h": 768,
+   "out": "2장_구역2_1024.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "2&zone=3",
+   "wait": 6000,
+   "w": 1024,
+   "h": 768,
+   "out": "2장_구역3_1024.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "2&zone=4",
+   "wait": 6000,
+   "w": 1024,
+   "h": 768,
+   "out": "2장_구역4_1024.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "2&zone=5",
+   "wait": 6000,
+   "w": 1024,
+   "h": 768,
+   "out": "2장_구역5_1024.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "2&zone=6",
+   "wait": 6000,
+   "w": 1024,
+   "h": 768,
+   "out": "2장_구역6_1024.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  },
+  {
+   "hash": "2&zone=7",
+   "wait": 6000,
+   "w": 1024,
+   "h": 768,
+   "out": "2장_구역7_1024.png",
+   "js": "(function(){var sec=document.querySelector(\".ch.in\"),R={},bx=function(e){var g=document.createRange();g.selectNodeContents(e);var r=g.getBoundingClientRect();return [Math.floor(r.left),Math.floor(r.top),Math.ceil(r.right),Math.ceil(r.bottom)]};\n  [[\"eye\",sec.querySelector(\".eye\")],[\"title\",sec.querySelector(\"h2\")],[\"cur\",document.querySelector(\"#pager .cur\")],[\"tot\",document.querySelector(\"#pager .tot\")]].forEach(function(a){if(!a[1])return;R[a[0]]=bx(a[1]);a[1].style.color=\"transparent\"});\n  document.querySelector(\"#pager .bar\").style.visibility=\"hidden\";return JSON.stringify(R)})()",
+   "jsWait": 300
+  }
+ ]
+}

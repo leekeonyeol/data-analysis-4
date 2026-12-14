@@ -1,0 +1,38 @@
+{
+ "errors": [
+  {
+   "job": "../check/try7_tmp.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&check=1"
+  },
+  {
+   "job": "../check/try7_tmp.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&check=1"
+  },
+  {
+   "job": "../check/try7_tmp.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&check=1"
+  },
+  {
+   "job": "../check/try7_tmp.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&check=1"
+  }
+ ],
+ "results": [
+  {
+   "job": "07_해보기_범위밖요청_t99999_1280.png",
+   "js": "{\"min\":\"234분\",\"slider\":\"234\",\"max\":\"234\"}"
+  },
+  {
+   "job": "../check/try7_tmp.png",
+   "js": "{\"min\":\"0분\",\"slider\":\"0\"}"
+  },
+  {
+   "job": "../check/try7_tmp.png",
+   "js": "{\"min\":\"140분\",\"slider\":\"140\"}"
+  }
+ ]
+}

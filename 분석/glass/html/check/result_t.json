@@ -1,0 +1,30 @@
+{
+ "errors": [
+  {
+   "job": "05_학습_03나란히_t.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=3"
+  },
+  {
+   "job": "05_학습_03나란히_t.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=3"
+  },
+  {
+   "job": "05_학습_03나란히_t.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=3"
+  },
+  {
+   "job": "05_학습_03나란히_t.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=3"
+  }
+ ],
+ "results": [
+  {
+   "job": "05_학습_03나란히_t.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 구간으로 채점했다\",1280,64,1280],\"h3\":[\"정답을 쓰나, 안 쓰나\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":31.9,\"th\":0.3,\"ph\":1.32},\"draw\":{\"calls\":53,\"triangles\":66018},\"labels\":[\"지도학습: 정답을 보고 배운다\",\"정답 = 60초 뒤 측정값\",\"비지도학습: 정답 없이 입력의 모양을 배운다\",\"정답 안 씀\"],\"box\":[247,53,660,368],\"ms\":1.4},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14}"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+// 검사 결과 요약: node sum.mjs result_<이름>.json
+import fs from "fs";
+const r = JSON.parse(fs.readFileSync(process.argv[2], "utf8")), full = process.argv[3];
+const errs = r.errors.filter((e) => !/Tracking Prevention/.test(e.text));
+console.log("콘솔 전체", r.errors.length, "/ Tracking Prevention 경고 뺀 오류", errs.length); errs.slice(0, 8).forEach((e) => console.log(" ", e.job, e.kind, e.text.slice(0, 400)));
+r.results.forEach((x) => { let o; try { o = JSON.parse(x.js); } catch (e) { console.log(x.job, "검사 실패", x.js); return; }
+  console.log(x.job.replace(/_[^_]+\.png$/, ""), "| 겹침", o.overlap, "| 최소 글자", o.minFont, "| 잘림", o.clipN, "| 최저 대비", o.minContrast, "| 넘침", o.overflow.length, "| 제목", o.title ? o.title[1] + "x" + o.title[2] : "", "| h3줄", o.h3 ? Math.round(o.h3[1] / o.h3[2]) : "", "| h3높이", o.h3 ? o.h3[1] : "", "| 3D상자", o.s3.box ? (o.s3.box[2] - o.s3.box[0]) + "x" + (o.s3.box[3] - o.s3.box[1]) : "", "| 칸", o.cell ? (o.cell[2] - o.cell[0]) + "x" + (o.cell[3] - o.cell[1]) : "", "| 라벨∩주인공", JSON.stringify(o.lblHero || []), o.plot6 ? "| 그래프칸 " + o.plot6 + " 폭 " + o.pw6 + " 측정점폭·고리 " + JSON.stringify(o.pred6) + " 막대 " + o.whyBar + " 표행 " + JSON.stringify(o.tb6) : "", "| 핵심줄", o.coreLines || "", o.lblBar ? "| 막대 " + JSON.stringify(o.bars) + " 라벨∩막대 " + JSON.stringify(o.lblBar) + " 줄간격 " + o.rowGap5 : "", "| 글최소", o.textMin, JSON.stringify(o.sub16 || {}), "| 라벨", JSON.stringify(o.s3.labels || []));
+  if (full || o.overlap || o.clipN || o.overflow.length) console.log("   ", JSON.stringify(o.pairs), JSON.stringify(o.clip), JSON.stringify(o.overflow), o.minFontEl, "|", o.minContrastEl); });

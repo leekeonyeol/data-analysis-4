@@ -1,0 +1,89 @@
+{
+ "port": 9367,
+ "base": "file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html",
+ "out_dir": "C:\\Users\\이건열\\Desktop\\agent\\분석\\glass\\html\\cap",
+ "errors_out": "../check/result_up_fps_window.json",
+ "jobs": [
+  {
+   "hash": "1",
+   "wait": 5000,
+   "w": 1280,
+   "h": 800,
+   "out": null,
+   "js": "(function(){Scene3D.fps();return new Promise(function(r){setTimeout(function(){r(JSON.stringify({fps5s:Scene3D.fps(),mode:Scene3D.debug().mode,draw:Scene3D.debug().draw,ms:Scene3D.debug().ms,gpu:(function(){try{var g=document.querySelector(\"canvas\").getContext(\"webgl2\")||document.querySelector(\"canvas\").getContext(\"webgl\");var e=g.getExtension(\"WEBGL_debug_renderer_info\");return e?g.getParameter(e.UNMASKED_RENDERER_WEBGL):\"?\"}catch(x){return String(x)}})(),win:[innerWidth,innerHeight],vis:document.visibilityState}))},5000)})})()",
+   "tag": "fps 1장"
+  },
+  {
+   "hash": "2",
+   "wait": 5000,
+   "w": 1280,
+   "h": 800,
+   "out": null,
+   "js": "(function(){Scene3D.fps();return new Promise(function(r){setTimeout(function(){r(JSON.stringify({fps5s:Scene3D.fps(),mode:Scene3D.debug().mode,draw:Scene3D.debug().draw,ms:Scene3D.debug().ms,gpu:(function(){try{var g=document.querySelector(\"canvas\").getContext(\"webgl2\")||document.querySelector(\"canvas\").getContext(\"webgl\");var e=g.getExtension(\"WEBGL_debug_renderer_info\");return e?g.getParameter(e.UNMASKED_RENDERER_WEBGL):\"?\"}catch(x){return String(x)}})(),win:[innerWidth,innerHeight],vis:document.visibilityState}))},5000)})})()",
+   "tag": "fps 2장 전체"
+  },
+  {
+   "hash": "2&zone=5",
+   "wait": 5000,
+   "w": 1280,
+   "h": 800,
+   "out": null,
+   "js": "(function(){Scene3D.fps();return new Promise(function(r){setTimeout(function(){r(JSON.stringify({fps5s:Scene3D.fps(),mode:Scene3D.debug().mode,draw:Scene3D.debug().draw,ms:Scene3D.debug().ms,gpu:(function(){try{var g=document.querySelector(\"canvas\").getContext(\"webgl2\")||document.querySelector(\"canvas\").getContext(\"webgl\");var e=g.getExtension(\"WEBGL_debug_renderer_info\");return e?g.getParameter(e.UNMASKED_RENDERER_WEBGL):\"?\"}catch(x){return String(x)}})(),win:[innerWidth,innerHeight],vis:document.visibilityState}))},5000)})})()",
+   "tag": "fps 2장 구역5"
+  },
+  {
+   "hash": "3",
+   "wait": 5000,
+   "w": 1280,
+   "h": 800,
+   "out": null,
+   "js": "(function(){Scene3D.fps();return new Promise(function(r){setTimeout(function(){r(JSON.stringify({fps5s:Scene3D.fps(),mode:Scene3D.debug().mode,draw:Scene3D.debug().draw,ms:Scene3D.debug().ms,gpu:(function(){try{var g=document.querySelector(\"canvas\").getContext(\"webgl2\")||document.querySelector(\"canvas\").getContext(\"webgl\");var e=g.getExtension(\"WEBGL_debug_renderer_info\");return e?g.getParameter(e.UNMASKED_RENDERER_WEBGL):\"?\"}catch(x){return String(x)}})(),win:[innerWidth,innerHeight],vis:document.visibilityState}))},5000)})})()",
+   "tag": "fps 3장"
+  },
+  {
+   "hash": "3&mod=5",
+   "wait": 5000,
+   "w": 1280,
+   "h": 800,
+   "out": null,
+   "js": "(function(){Scene3D.fps();return new Promise(function(r){setTimeout(function(){r(JSON.stringify({fps5s:Scene3D.fps(),mode:Scene3D.debug().mode,draw:Scene3D.debug().draw,ms:Scene3D.debug().ms,gpu:(function(){try{var g=document.querySelector(\"canvas\").getContext(\"webgl2\")||document.querySelector(\"canvas\").getContext(\"webgl\");var e=g.getExtension(\"WEBGL_debug_renderer_info\");return e?g.getParameter(e.UNMASKED_RENDERER_WEBGL):\"?\"}catch(x){return String(x)}})(),win:[innerWidth,innerHeight],vis:document.visibilityState}))},5000)})})()",
+   "tag": "fps 3장 05"
+  },
+  {
+   "hash": "4",
+   "wait": 5000,
+   "w": 1280,
+   "h": 800,
+   "out": null,
+   "js": "(function(){Scene3D.fps();return new Promise(function(r){setTimeout(function(){r(JSON.stringify({fps5s:Scene3D.fps(),mode:Scene3D.debug().mode,draw:Scene3D.debug().draw,ms:Scene3D.debug().ms,gpu:(function(){try{var g=document.querySelector(\"canvas\").getContext(\"webgl2\")||document.querySelector(\"canvas\").getContext(\"webgl\");var e=g.getExtension(\"WEBGL_debug_renderer_info\");return e?g.getParameter(e.UNMASKED_RENDERER_WEBGL):\"?\"}catch(x){return String(x)}})(),win:[innerWidth,innerHeight],vis:document.visibilityState}))},5000)})})()",
+   "tag": "fps 4장"
+  },
+  {
+   "hash": "5&card=3",
+   "wait": 5000,
+   "w": 1280,
+   "h": 800,
+   "out": null,
+   "js": "(function(){Scene3D.fps();return new Promise(function(r){setTimeout(function(){r(JSON.stringify({fps5s:Scene3D.fps(),mode:Scene3D.debug().mode,draw:Scene3D.debug().draw,ms:Scene3D.debug().ms,gpu:(function(){try{var g=document.querySelector(\"canvas\").getContext(\"webgl2\")||document.querySelector(\"canvas\").getContext(\"webgl\");var e=g.getExtension(\"WEBGL_debug_renderer_info\");return e?g.getParameter(e.UNMASKED_RENDERER_WEBGL):\"?\"}catch(x){return String(x)}})(),win:[innerWidth,innerHeight],vis:document.visibilityState}))},5000)})})()",
+   "tag": "fps 5장 03"
+  },
+  {
+   "hash": "6",
+   "wait": 5000,
+   "w": 1280,
+   "h": 800,
+   "out": null,
+   "js": "(function(){Scene3D.fps();return new Promise(function(r){setTimeout(function(){r(JSON.stringify({fps5s:Scene3D.fps(),mode:Scene3D.debug().mode,draw:Scene3D.debug().draw,ms:Scene3D.debug().ms,gpu:(function(){try{var g=document.querySelector(\"canvas\").getContext(\"webgl2\")||document.querySelector(\"canvas\").getContext(\"webgl\");var e=g.getExtension(\"WEBGL_debug_renderer_info\");return e?g.getParameter(e.UNMASKED_RENDERER_WEBGL):\"?\"}catch(x){return String(x)}})(),win:[innerWidth,innerHeight],vis:document.visibilityState}))},5000)})})()",
+   "tag": "fps 6장"
+  },
+  {
+   "hash": "7&tab=a&t=5400",
+   "wait": 5000,
+   "w": 1280,
+   "h": 800,
+   "out": null,
+   "js": "(function(){Scene3D.fps();return new Promise(function(r){setTimeout(function(){r(JSON.stringify({fps5s:Scene3D.fps(),mode:Scene3D.debug().mode,draw:Scene3D.debug().draw,ms:Scene3D.debug().ms,gpu:(function(){try{var g=document.querySelector(\"canvas\").getContext(\"webgl2\")||document.querySelector(\"canvas\").getContext(\"webgl\");var e=g.getExtension(\"WEBGL_debug_renderer_info\");return e?g.getParameter(e.UNMASKED_RENDERER_WEBGL):\"?\"}catch(x){return String(x)}})(),win:[innerWidth,innerHeight],vis:document.visibilityState}))},5000)})})()",
+   "tag": "fps 7장 경보"
+  }
+ ]
+}

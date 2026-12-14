@@ -18,6 +18,7 @@ from sklearn.dummy import DummyRegressor
 from common import (HERE, POINTS, REP, SEED, FIT_END, ar_features, features, folds, label, load, mae, make_ae,
                     n_out, persistence, recon_error, run_flag)
 from cv import hgb, ridge
+from cv_followup import ae_scale, zs   # Q10′: 표준편차 하한 1e-6, z ±10 자르기
 
 BLOCK, N_BOOT = 300, 1000   # R16
 
@@ -117,19 +118,22 @@ def main(mode):
 
     # ---- 오토인코더·단순 규칙 표시 (Q10)
     cur = tr_df[main_in]
-    mu, sd = cur[tr_mask].mean(), cur[tr_mask].std(ddof=0).replace(0, 1)
+    mu, sd = ae_scale(cur[tr_mask])
     norm_rows = (tr_mask & (tr_df.a4_normal == 1)).to_numpy()
-    Ztr = ((cur - mu) / sd).to_numpy()
+    Ztr = zs(cur, mu, sd)
     ae = make_ae().fit(Ztr[norm_rows], Ztr[norm_rows])
-    thr = ch["ae_threshold"]
-    Zall = ((data[main_in] - mu) / sd).to_numpy()
-    err = recon_error(ae, Zall)
+    err = recon_error(ae, zs(data[main_in], mu, sd))
+    # Q10′: 임계값 = 학습 행 a4_normal 재구성 오차 99퍼센타일(표본 안). cv_choice.json 의 ae_threshold(옛 6e27)는 쓰지 않는다.
+    thr = float(np.percentile(err[:len(tr_df)][norm_rows], 99))
+    assert np.isfinite(thr) and 0 < thr < 100, thr
     nall = n_out(data, main_in, lo, hi).to_numpy()
     ae_flag, rule_flag = run_flag(err > thr), run_flag(nall >= 1)
     em = ev_mask.to_numpy()
     trm = np.r_[tr_mask.to_numpy(), np.zeros(len(data) - len(tr_df), bool)]
     print(f"\nAE 표시(임계값 {thr:.4f}, 10초 연속) — 학습 행(표본 안) {ae_flag[trm].mean():.4f} / 평가 행 {ae_flag[em].mean():.4f}")
     print(f"단순 규칙(학습 min~max 밖 입력 ≥ 1, 10초 연속) — 학습 행 {rule_flag[trm].mean():.4f} / 평가 행 {rule_flag[em].mean():.4f}")
+    print(f"AE 임계값 초과(1초) — 학습 a4_normal 행 {np.mean(err[:len(tr_df)][norm_rows] > thr):.4f}"
+          f" / 평가 행 범위 밖 입력 수 중앙값 {np.median(nall[em]):.0f}개(36개 중)")
     print(f"평가 행 AE·규칙 둘 다 {np.mean(ae_flag[em] & rule_flag[em]):.4f}, AE만 {np.mean(ae_flag[em] & ~rule_flag[em]):.4f},"
           f" 규칙만 {np.mean(~ae_flag[em] & rule_flag[em]):.4f}")
     flags = pd.DataFrame({"t": data.t[em], "recon_error": err[em], "ae_flag": ae_flag[em], "n_out": nall[em], "rule_flag": rule_flag[em]})

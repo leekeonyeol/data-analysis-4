@@ -1,0 +1,489 @@
+{
+ "errors": [
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "7&tab=a&t=4680",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4680"
+  },
+  {
+   "job": "7&tab=a&t=4680",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4680"
+  },
+  {
+   "job": "7&tab=a&t=4680",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4680"
+  },
+  {
+   "job": "7&tab=a&t=4680",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4680"
+  },
+  {
+   "job": "7&t=5400&hist=1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "7&t=5400&hist=1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "7&t=5400&hist=1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "7&t=5400&hist=1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "7&tab=a&t=5400",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "7&tab=a&t=5400",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "7&tab=a&t=5400",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "7&tab=a&t=5400",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "up_07_해보기_경보탭_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "up_07_해보기_경보탭_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "up_07_해보기_경보탭_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "up_07_해보기_경보탭_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "up_07_해보기_그래프탭_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400"
+  },
+  {
+   "job": "up_07_해보기_그래프탭_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400"
+  },
+  {
+   "job": "up_07_해보기_그래프탭_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400"
+  },
+  {
+   "job": "up_07_해보기_그래프탭_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400"
+  },
+  {
+   "job": "up_06_예측_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "up_06_예측_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "up_06_예측_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "up_06_예측_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#2"
+  },
+  {
+   "job": "2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#2"
+  },
+  {
+   "job": "2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#2"
+  },
+  {
+   "job": "2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#2"
+  },
+  {
+   "job": "2&zone=5",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=5"
+  },
+  {
+   "job": "2&zone=5",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=5"
+  },
+  {
+   "job": "2&zone=5",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=5"
+  },
+  {
+   "job": "2&zone=5",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=5"
+  },
+  {
+   "job": "3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#3"
+  },
+  {
+   "job": "3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#3"
+  },
+  {
+   "job": "3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#3"
+  },
+  {
+   "job": "3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#3"
+  },
+  {
+   "job": "3&mod=5",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "3&mod=5",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "3&mod=5",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "3&mod=5",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "5&card=3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=3"
+  },
+  {
+   "job": "5&card=3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=3"
+  },
+  {
+   "job": "5&card=3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=3"
+  },
+  {
+   "job": "5&card=3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=3"
+  },
+  {
+   "job": "6",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "6",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "6",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "6",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "7&tab=a&t=5400",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "7&tab=a&t=5400",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "7&tab=a&t=5400",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "7&tab=a&t=5400",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  }
+ ],
+ "results": [
+  {
+   "job": "7&tab=a&t=4680",
+   "js": "{\"tab\":\"a\",\"t\":5400,\"line\":3,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400]}"
+  },
+  {
+   "js": "{\"tab\":\"a\",\"t\":4680,\"line\":0,\"snd\":true,\"ac\":\"running\",\"beeps\":[],\"seq\":[4680,4740,5280,5400]}"
+  },
+  {
+   "job": "up_07_해보기_경보음1회_1280.png",
+   "js": "{\"tab\":\"a\",\"t\":5400,\"line\":3,\"snd\":true,\"ac\":\"running\",\"beeps\":[5400],\"seq\":[4680,4740,5280,5400]}"
+  },
+  {
+   "js": "{\"tab\":\"a\",\"t\":5400,\"line\":3,\"snd\":true,\"ac\":\"running\",\"beeps\":[5400],\"seq\":[4680,4740,5280,5400]}"
+  },
+  {
+   "js": "{\"tab\":\"a\",\"t\":5460,\"line\":1,\"snd\":true,\"ac\":\"running\",\"beeps\":[5400],\"seq\":[4680,4740,5280,5400]}"
+  },
+  {
+   "js": "{\"beepShown\":false,\"a\":{\"tab\":\"a\",\"t\":5460,\"line\":1,\"snd\":true,\"ac\":\"running\",\"beeps\":[5400],\"seq\":[4680,4740,5280,5400]}}"
+  },
+  {
+   "js": "{\"tab\":\"a\",\"t\":4680,\"line\":0,\"snd\":false,\"ac\":\"running\",\"beeps\":[5400],\"seq\":[4680,4740,5280,5400]}"
+  },
+  {
+   "js": "{\"tab\":\"a\",\"t\":5400,\"line\":3,\"snd\":false,\"ac\":\"running\",\"beeps\":[5400],\"seq\":[4680,4740,5280,5400]}"
+  },
+  {
+   "js": "{\"tab\":\"a\",\"t\":3660,\"line\":null,\"snd\":true,\"ac\":\"running\",\"beeps\":[5400],\"seq\":[4680,4740,5280,5400]}"
+  },
+  {
+   "js": "{\"tab\":\"a\",\"t\":3720,\"line\":3,\"snd\":true,\"ac\":\"running\",\"beeps\":[5400,3720],\"seq\":[4680,4740,5280,5400]}"
+  },
+  {
+   "job": "7&t=5400&hist=1",
+   "js": "닫음"
+  },
+  {
+   "js": "{\"ch\":\"ch7\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"onColor\":2,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습을 언제 끝내도 20분 안에 학습 범위를 넘었다\",858,64,858],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":41,\"triangles\":5540},\"labels\":[],\"box\":[17,30,513,132],\"ms\":1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"p.note#r1x:14\":1,\"p.note#r3x:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"app\":{\"tab\":\"a\",\"t\":5400,\"line\":3,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400]},\"rect\":{\"#ban7\":[185,104,706,140],\"#ch7 .eye\":[30,108,166,139],\"#badge7\":[785,108,1026,140],\"#ch7 h2\":[30,139,888,203],\".panel7\":[640,219,1206,722],\".tabs7\":[657,232,1189,272],\"#snd7\":[1065,232,1189,272],\"#ls7\":[657,284,877,332],\"#lsd7\":[889,288,1082,328],\"#basis7\":[657,340,1189,380],\"#a3d\":[657,388,1189,528],\"#nums7\":[657,530,1189,548],\"#chips7\":[657,556,1189,662],\"#d28\":[657,666,1189,686],\".hist7\":[657,688,1189,707],\"#st7\":[44,333,606,339],\"#tSlider\":[30,305,620,333],\"#hw7\":null,\"#src7\":[30,730,1206,774],\"#pgG\":null},\"banGap\":{\"eye\":19,\"badge\":79,\"h2\":-1},\"ban\":\"위험 · 지점 13 4.298 mm · 위험 경계 3.297 mm 넘음 · 관리도 규칙\",\"banS\":\"위험 · 지점 13 · 관리도 규칙\",\"beep\":null,\"tab\":\"경보 패널위험\",\"ls\":\"위험\",\"lsd\":\"라인 상태 = 9곳 중 가장 나쁜 곳90분 시점 · 값은 60~69초 뒤 실측\",\"basis\":\"판정: 관리도 규칙(AI 모델 판정 아님) · 값: 그 시점의 60~69초 뒤 실측 10초 평균주의 ±1σ⁠·경고 ±2σ는 설명용 기준, 위험은 학습 구간 허용 범위(±3σ) · σ = 평소 흔들림 폭\",\"sel\":\"지점 13 · 4.298 mm · 위험 경계 2.763~3.297 mm\",\"chips\":[\"지점 0정상\",\"지점 1정상\",\"지점 2주의\",\"지점 3정상\",\"지점 4주의\",\"지점 8정상\",\"지점 9정상\",\"지점 10경고\",\"지점 13위험\"],\"nums\":[727,755,782,810,838,866,894,922,950,978,1006,1034,1062,1089,1117],\"d28\":\"기준은 학습 141분의 평소 폭이라, 뒤 구간은 대부분 위험으로 나온다(추정).\",\"hist\":\"90분 주의→위험 발생 · 지점 13\",\"snd\":\"경보음 꺼짐/false\",\"hrows\":null,\"hn\":20,\"hdots\":20,\"srcLines\":2,\"d3\":{\"worst\":13,\"pulse\":false,\"edge\":\"#ff3b30\",\"dots\":[\"#2ecc71\",\"#2ecc71\",\"#f5c518\",\"#2ecc71\",\"#f5c518\",\"#666666\",\"#666666\",\"#666666\",\"#2ecc71\",\"#2ecc71\",\"#ff8c1a\",\"#666666\",\"#666666\",\"#ff3b30\",\"#666666\"],\"bands\":4}}}"
+  },
+  {
+   "job": "7&tab=a&t=5400",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"onColor\":2,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습을 언제 끝내도 20분 안에 학습 범위를 넘었다\",858,64,858],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":41,\"triangles\":5540},\"labels\":[],\"box\":[17,30,513,132],\"ms\":1.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"p.note#r1x:14\":1,\"p.note#r3x:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"app\":{\"tab\":\"a\",\"t\":5400,\"line\":3,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400]},\"rect\":{\"#ban7\":[185,104,706,140],\"#ch7 .eye\":[30,108,166,139],\"#badge7\":[785,108,1026,140],\"#ch7 h2\":[30,139,888,203],\".panel7\":[640,219,1206,722],\".tabs7\":[657,232,1189,272],\"#snd7\":[1065,232,1189,272],\"#ls7\":[657,284,877,332],\"#lsd7\":[889,288,1082,328],\"#basis7\":[657,340,1189,380],\"#a3d\":[657,388,1189,528],\"#nums7\":[657,530,1189,548],\"#chips7\":[657,556,1189,662],\"#d28\":[657,666,1189,686],\".hist7\":[657,688,1189,707],\"#st7\":[44,333,606,339],\"#tSlider\":[30,305,620,333],\"#hw7\":null,\"#src7\":[30,730,1206,774],\"#pgG\":null},\"banGap\":{\"eye\":19,\"badge\":79,\"h2\":-1},\"ban\":\"위험 · 지점 13 4.298 mm · 위험 경계 3.297 mm 넘음 · 관리도 규칙\",\"banS\":\"위험 · 지점 13 · 관리도 규칙\",\"beep\":null,\"tab\":\"경보 패널위험\",\"ls\":\"위험\",\"lsd\":\"라인 상태 = 9곳 중 가장 나쁜 곳90분 시점 · 값은 60~69초 뒤 실측\",\"basis\":\"판정: 관리도 규칙(AI 모델 판정 아님) · 값: 그 시점의 60~69초 뒤 실측 10초 평균주의 ±1σ⁠·경고 ±2σ는 설명용 기준, 위험은 학습 구간 허용 범위(±3σ) · σ = 평소 흔들림 폭\",\"sel\":\"지점 13 · 4.298 mm · 위험 경계 2.763~3.297 mm\",\"chips\":[\"지점 0정상\",\"지점 1정상\",\"지점 2주의\",\"지점 3정상\",\"지점 4주의\",\"지점 8정상\",\"지점 9정상\",\"지점 10경고\",\"지점 13위험\"],\"nums\":[727,755,782,810,838,866,894,922,950,978,1006,1034,1062,1089,1117],\"d28\":\"기준은 학습 141분의 평소 폭이라, 뒤 구간은 대부분 위험으로 나온다(추정).\",\"hist\":\"90분 주의→위험 발생 · 지점 13\",\"snd\":\"경보음 꺼짐/false\",\"hrows\":null,\"hn\":-1,\"hdots\":0,\"srcLines\":2,\"d3\":{\"worst\":13,\"pulse\":false,\"edge\":\"#ff3b30\",\"dots\":[\"#2ecc71\",\"#2ecc71\",\"#f5c518\",\"#2ecc71\",\"#f5c518\",\"#666666\",\"#666666\",\"#666666\",\"#2ecc71\",\"#2ecc71\",\"#ff8c1a\",\"#666666\",\"#666666\",\"#ff3b30\",\"#666666\"],\"bands\":4}}}"
+  },
+  {
+   "job": "up_확인_창크기변경_7장_1280→1024.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"onColor\":2,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습을 언제 끝내도 20분 안에 학습 범위를 넘었다\",686,51,686],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.7,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":41,\"triangles\":5540},\"labels\":[],\"box\":[9,33,401,113],\"ms\":1.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt#r4n:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"app\":{\"tab\":\"a\",\"t\":5400,\"line\":3,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400]},\"rect\":{\"#ban7\":[160,82,400,114],\"#ch7 .eye\":[30,88,138,113],\"#badge7\":[528,80,770,108],\"#ch7 h2\":[30,114,716,165],\".panel7\":[512,180,950,696],\".tabs7\":[525,193,937,229],\"#snd7\":[853,193,937,229],\"#ls7\":[525,237,705,277],\"#lsd7\":[713,237,907,277],\"#basis7\":[525,283,937,363],\"#a3d\":[525,369,937,493],\"#nums7\":[525,495,937,513],\"#chips7\":[525,519,937,615],\"#d28\":[525,619,937,659],\".hist7\":[525,661,937,680],\"#st7\":[44,308,478,314],\"#tSlider\":[30,280,492,308],\"#hw7\":null,\"#src7\":[30,704,950,748],\"#pgG\":null},\"banGap\":{\"eye\":22,\"badge\":128,\"h2\":0},\"ban\":\"위험 · 지점 13 4.298 mm · 위험 경계 3.297 mm 넘음 · 관리도 규칙\",\"banS\":\"위험 · 지점 13 · 관리도 규칙\",\"beep\":null,\"tab\":\"경보 패널위험\",\"ls\":\"위험\",\"lsd\":\"라인 상태 = 9곳 중 가장 나쁜 곳90분 시점 · 값은 60~69초 뒤 실측\",\"basis\":\"판정: 관리도 규칙(AI 모델 판정 아님) · 값: 그 시점의 60~69초 뒤 실측 10초 평균주의 ±1σ⁠·경고 ±2σ는 설명용 기준, 위험은 학습 구간 허용 범위(±3σ) · σ = 평소 흔들림 폭\",\"sel\":\"지점 13 · 4.298 mm · 위험 경계 2.763~3.297 mm\",\"chips\":[\"지점 0정상\",\"지점 1정상\",\"지점 2주의\",\"지점 3정상\",\"지점 4주의\",\"지점 8정상\",\"지점 9정상\",\"지점 10경고\",\"지점 13위험\"],\"nums\":[575,597,619,641,663,686,708,730,752,774,797,819,841,863,885],\"d28\":\"기준은 학습 141분의 평소 폭이라, 뒤 구간은 대부분 위험으로 나온다(추정).\",\"hist\":\"90분 주의→위험 발생 · 지점 13\",\"snd\":\"경보음 꺼짐/false\",\"hrows\":null,\"hn\":-1,\"hdots\":0,\"srcLines\":2,\"d3\":{\"worst\":13,\"pulse\":false,\"edge\":\"#ff3b30\",\"dots\":[\"#2ecc71\",\"#2ecc71\",\"#f5c518\",\"#2ecc71\",\"#f5c518\",\"#666666\",\"#666666\",\"#666666\",\"#2ecc71\",\"#2ecc71\",\"#ff8c1a\",\"#666666\",\"#666666\",\"#ff3b30\",\"#666666\"],\"bands\":4}}}"
+  },
+  {
+   "job": "up_확인_창크기변경_7장_1024→1440.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1440x900\",\"overlap\":0,\"pairs\":[],\"onColor\":2,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습을 언제 끝내도 20분 안에 학습 범위를 넘었다\",858,64,858],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":41,\"triangles\":5540},\"labels\":[],\"box\":[57,30,553,132],\"ms\":1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"p.note#r1x:14\":1,\"p.note#r3x:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"app\":{\"tab\":\"a\",\"t\":5400,\"line\":3,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400]},\"rect\":{\"#ban7\":[185,104,706,140],\"#ch7 .eye\":[30,108,166,139],\"#badge7\":[945,108,1186,140],\"#ch7 h2\":[30,139,888,203],\".panel7\":[720,219,1366,822],\".tabs7\":[737,232,1349,272],\"#snd7\":[1225,232,1349,272],\"#ls7\":[737,284,957,332],\"#lsd7\":[969,288,1162,328],\"#basis7\":[737,340,1349,380],\"#a3d\":[737,388,1349,528],\"#nums7\":[737,530,1349,548],\"#chips7\":[737,556,1349,662],\"#d28\":[737,666,1349,686],\".hist7\":[737,688,1349,707],\"#st7\":[44,333,686,339],\"#tSlider\":[30,305,700,333],\"#hw7\":null,\"#src7\":[30,830,1366,874],\"#pgG\":null},\"banGap\":{\"eye\":19,\"badge\":239,\"h2\":-1},\"ban\":\"위험 · 지점 13 4.298 mm · 위험 경계 3.297 mm 넘음 · 관리도 규칙\",\"banS\":\"위험 · 지점 13 · 관리도 규칙\",\"beep\":null,\"tab\":\"경보 패널위험\",\"ls\":\"위험\",\"lsd\":\"라인 상태 = 9곳 중 가장 나쁜 곳90분 시점 · 값은 60~69초 뒤 실측\",\"basis\":\"판정: 관리도 규칙(AI 모델 판정 아님) · 값: 그 시점의 60~69초 뒤 실측 10초 평균주의 ±1σ⁠·경고 ±2σ는 설명용 기준, 위험은 학습 구간 허용 범위(±3σ) · σ = 평소 흔들림 폭\",\"sel\":\"지점 13 · 4.298 mm · 위험 경계 2.763~3.297 mm\",\"chips\":[\"지점 0정상\",\"지점 1정상\",\"지점 2주의\",\"지점 3정상\",\"지점 4주의\",\"지점 8정상\",\"지점 9정상\",\"지점 10경고\",\"지점 13위험\"],\"nums\":[847,875,902,930,958,986,1014,1042,1070,1098,1126,1154,1182,1209,1237],\"d28\":\"기준은 학습 141분의 평소 폭이라, 뒤 구간은 대부분 위험으로 나온다(추정).\",\"hist\":\"90분 주의→위험 발생 · 지점 13\",\"snd\":\"경보음 꺼짐/false\",\"hrows\":null,\"hn\":-1,\"hdots\":0,\"srcLines\":2,\"d3\":{\"worst\":13,\"pulse\":false,\"edge\":\"#ff3b30\",\"dots\":[\"#2ecc71\",\"#2ecc71\",\"#f5c518\",\"#2ecc71\",\"#f5c518\",\"#666666\",\"#666666\",\"#666666\",\"#2ecc71\",\"#2ecc71\",\"#ff8c1a\",\"#666666\",\"#666666\",\"#ff3b30\",\"#666666\"],\"bands\":4}}}"
+  },
+  {
+   "job": "up_07_해보기_경보탭_세로_768.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"768x1024\",\"overlap\":0,\"pairs\":[],\"onColor\":2,\"minFont\":14,\"minFontEl\":\"a:인트로\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습을 언제 끝내도 20분 안에 학습 범위를 넘었다\",713,38,713],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.2,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":41,\"triangles\":5540},\"labels\":[],\"box\":[119,30,566,122],\"ms\":1.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt#r4n:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"app\":{\"tab\":\"a\",\"t\":5400,\"line\":3,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400]},\"rect\":{\"#ban7\":[20,88,733,128],\"#ch7 .eye\":[20,128,128,153],\"#badge7\":[20,196,262,224],\"#ch7 h2\":[20,153,733,190],\".panel7\":[20,666,733,1127],\".tabs7\":[33,679,720,715],\"#snd7\":[636,679,720,715],\"#ls7\":[33,723,213,763],\"#lsd7\":[221,723,415,763],\"#basis7\":[33,769,720,809],\"#a3d\":[33,815,720,945],\"#nums7\":[33,947,720,965],\"#chips7\":[33,971,720,1067],\"#d28\":[33,1071,720,1091],\".hist7\":[33,1093,720,1112],\"#st7\":[34,344,719,350],\"#tSlider\":[20,316,733,344],\"#hw7\":null,\"#src7\":[20,1137,733,1200],\"#pgG\":null},\"banGap\":{\"eye\":-108,\"badge\":-713,\"h2\":25},\"ban\":\"위험 · 지점 13 4.298 mm · 위험 경계 3.297 mm 넘음 · 관리도 규칙\",\"banS\":\"위험 · 지점 13 · 관리도 규칙\",\"beep\":null,\"tab\":\"경보 패널위험\",\"ls\":\"위험\",\"lsd\":\"라인 상태 = 9곳 중 가장 나쁜 곳90분 시점 · 값은 60~69초 뒤 실측\",\"basis\":\"판정: 관리도 규칙(AI 모델 판정 아님) · 값: 그 시점의 60~69초 뒤 실측 10초 평균주의 ±1σ⁠·경고 ±2σ는 설명용 기준, 위험은 학습 구간 허용 범위(±3σ) · σ = 평소 흔들림 폭\",\"sel\":\"지점 13 · 4.298 mm · 위험 경계 2.763~3.297 mm\",\"chips\":[\"지점 0정상\",\"지점 1정상\",\"지점 2주의\",\"지점 3정상\",\"지점 4주의\",\"지점 8정상\",\"지점 9정상\",\"지점 10경고\",\"지점 13위험\"],\"nums\":[199,224,250,275,300,325,350,376,401,426,451,476,501,527,552],\"d28\":\"기준은 학습 141분의 평소 폭이라, 뒤 구간은 대부분 위험으로 나온다(추정).\",\"hist\":\"90분 주의→위험 발생 · 지점 13\",\"snd\":\"경보음 꺼짐/false\",\"hrows\":null,\"hn\":-1,\"hdots\":0,\"srcLines\":3,\"d3\":{\"worst\":13,\"pulse\":false,\"edge\":\"#ff3b30\",\"dots\":[\"#2ecc71\",\"#2ecc71\",\"#f5c518\",\"#2ecc71\",\"#f5c518\",\"#666666\",\"#666666\",\"#666666\",\"#2ecc71\",\"#2ecc71\",\"#ff8c1a\",\"#666666\",\"#666666\",\"#ff3b30\",\"#666666\"],\"bands\":4}}}"
+  },
+  {
+   "job": "up_07_해보기_경보탭_세로_768.png tiles",
+   "js": "{\"out\":\"up_07_해보기_경보탭_세로_768.png\",\"H\":1280,\"tops\":[0,256]}"
+  },
+  {
+   "job": "up_07_해보기_그래프탭_세로_768.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"768x1024\",\"overlap\":0,\"pairs\":[],\"onColor\":1,\"minFont\":14,\"minFontEl\":\"a:인트로\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습을 언제 끝내도 20분 안에 학습 범위를 넘었다\",713,38,713],\"s3\":{\"mode\":null,\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":1,\"triangles\":12},\"labels\":[],\"box\":null},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt#r4n:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#gAx:14\":1,\"p.note#gAn:14\":1,\"p.note#gBn:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"app\":{\"tab\":\"g\",\"t\":5400,\"line\":3,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400]},\"rect\":{\"#ban7\":[20,88,733,128],\"#ch7 .eye\":[20,128,128,153],\"#badge7\":[20,196,262,224],\"#ch7 h2\":[20,153,733,190],\".panel7\":[20,666,733,1253],\".tabs7\":[33,679,720,715],\"#snd7\":[636,679,720,715],\"#ls7\":null,\"#lsd7\":null,\"#basis7\":null,\"#a3d\":null,\"#nums7\":null,\"#chips7\":null,\"#d28\":null,\".hist7\":null,\"#st7\":[34,344,719,350],\"#tSlider\":[20,316,733,344],\"#hw7\":null,\"#src7\":[20,1263,733,1326],\"#pgG\":[33,723,720,1238]},\"banGap\":{\"eye\":-108,\"badge\":-713,\"h2\":25},\"ban\":\"위험 · 지점 13 4.298 mm · 위험 경계 3.297 mm 넘음 · 관리도 규칙\",\"banS\":\"위험 · 지점 13 · 관리도 규칙\",\"beep\":null,\"tab\":\"경보 패널위험\",\"ls\":null,\"lsd\":null,\"basis\":null,\"sel\":null,\"chips\":[\"지점 0정상\",\"지점 1정상\",\"지점 2주의\",\"지점 3정상\",\"지점 4주의\",\"지점 8정상\",\"지점 9정상\",\"지점 10경고\",\"지점 13위험\"],\"nums\":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],\"d28\":null,\"hist\":null,\"snd\":\"경보음 꺼짐/false\",\"hrows\":null,\"hn\":-1,\"hdots\":0,\"srcLines\":3,\"d3\":null}}"
+  },
+  {
+   "job": "up_07_해보기_그래프탭_세로_768.png tiles",
+   "js": "{\"out\":\"up_07_해보기_그래프탭_세로_768.png\",\"H\":1406,\"tops\":[0,382]}"
+  },
+  {
+   "job": "up_06_예측_세로_768.png",
+   "js": "{\"ch\":\"ch6\",\"size\":\"768x1024\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"a:인트로\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:06 예측 결과 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"AI 모델은 8곳 모두 직전 값보다 오차가 컸다\",713,38,713],\"cell\":[20,346,733,756],\"s3\":{\"mode\":\"pred\",\"cam\":{\"dist\":11.8,\"th\":0.243,\"ph\":1.3},\"draw\":{\"calls\":77,\"triangles\":12670},\"labels\":[],\"box\":[62,136,737,265],\"ms\":2.1},\"lblHero\":[],\"plot6\":196,\"pw6\":485,\"pred6\":[582,32],\"whyBar\":0,\"tb6\":[0,0,0,0,0,0,0,0,0,0],\"roll\":-16.214,\"sub16\":{\"p.note#excl6:14\":1,\"p.hint#help6:14\":1,\"p.tag#tag6:14\":1,\"p.hint#help6b:14\":1,\"p.note#ttl6:14\":1,\"p.note#cond6:14\":1,\"p.note#drop6:14\":1,\"p.note:14\":1,\"p.src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "up_06_예측_세로_768.png tiles",
+   "js": "{\"out\":\"up_06_예측_세로_768.png\",\"H\":1539,\"tops\":[0,515]}"
+  },
+  {
+   "job": "1",
+   "js": "{\"fps5s\":60.1,\"mode\":\"intro\",\"draw\":{\"calls\":269,\"triangles\":77374},\"ms\":7.1}"
+  },
+  {
+   "job": "2",
+   "js": "{\"fps5s\":60,\"mode\":\"site\",\"draw\":{\"calls\":254,\"triangles\":78306},\"ms\":10}"
+  },
+  {
+   "job": "2&zone=5",
+   "js": "{\"fps5s\":60,\"mode\":\"site\",\"draw\":{\"calls\":254,\"triangles\":78306},\"ms\":8.9}"
+  },
+  {
+   "job": "3",
+   "js": "{\"fps5s\":60,\"mode\":\"plant\",\"draw\":{\"calls\":147,\"triangles\":34886},\"ms\":5.2}"
+  },
+  {
+   "job": "3&mod=5",
+   "js": "{\"fps5s\":60,\"mode\":\"plant\",\"draw\":{\"calls\":154,\"triangles\":36400},\"ms\":4.6}"
+  },
+  {
+   "job": "4",
+   "js": "{\"fps5s\":60,\"mode\":\"flow\",\"draw\":{\"calls\":206,\"triangles\":65814},\"ms\":5.3}"
+  },
+  {
+   "job": "5&card=3",
+   "js": "{\"fps5s\":60,\"mode\":\"learn\",\"draw\":{\"calls\":52,\"triangles\":66018},\"ms\":1.6}"
+  },
+  {
+   "job": "6",
+   "js": "{\"fps5s\":60,\"mode\":\"pred\",\"draw\":{\"calls\":73,\"triangles\":12446},\"ms\":2.4}"
+  },
+  {
+   "job": "7&tab=a&t=5400",
+   "js": "{\"fps5s\":60.1,\"mode\":\"alarm\",\"draw\":{\"calls\":41,\"triangles\":5540},\"ms\":1.1}"
+  },
+  {
+   "job": "up_확인_인터넷없음_7장_경보탭.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"onColor\":2,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습을 언제 끝내도 20분 안에 학습 범위를 넘었다\",858,64,858],\"s3\":\"3D 없음\",\"lblHero\":[],\"sub16\":{\"p.hint#help7:14\":1,\"p.note#r1x:14\":1,\"p.note#r3x:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"app\":{\"tab\":\"a\",\"t\":5400,\"line\":3,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400]},\"rect\":{\"#ban7\":[185,104,706,140],\"#ch7 .eye\":[30,108,166,139],\"#badge7\":[785,108,1026,140],\"#ch7 h2\":[30,139,888,203],\".panel7\":[640,219,1206,722],\".tabs7\":[657,232,1189,272],\"#snd7\":[1065,232,1189,272],\"#ls7\":[657,284,877,332],\"#lsd7\":[889,288,1082,328],\"#basis7\":[657,340,1189,380],\"#a3d\":[657,388,1189,528],\"#nums7\":[657,530,1189,548],\"#chips7\":[657,556,1189,662],\"#d28\":[657,666,1189,686],\".hist7\":[657,688,1189,707],\"#st7\":[44,333,606,339],\"#tSlider\":[30,305,620,333],\"#hw7\":null,\"#src7\":[30,730,1206,774],\"#pgG\":null},\"banGap\":{\"eye\":19,\"badge\":79,\"h2\":-1},\"ban\":\"위험 · 지점 13 4.298 mm · 위험 경계 3.297 mm 넘음 · 관리도 규칙\",\"banS\":\"위험 · 지점 13 · 관리도 규칙\",\"beep\":null,\"tab\":\"경보 패널위험\",\"ls\":\"위험\",\"lsd\":\"라인 상태 = 9곳 중 가장 나쁜 곳90분 시점 · 값은 60~69초 뒤 실측\",\"basis\":\"판정: 관리도 규칙(AI 모델 판정 아님) · 값: 그 시점의 60~69초 뒤 실측 10초 평균주의 ±1σ⁠·경고 ±2σ는 설명용 기준, 위험은 학습 구간 허용 범위(±3σ) · σ = 평소 흔들림 폭\",\"sel\":\"지점 13 · 4.298 mm · 위험 경계 2.763~3.297 mm\",\"chips\":[\"지점 0정상\",\"지점 1정상\",\"지점 2주의\",\"지점 3정상\",\"지점 4주의\",\"지점 8정상\",\"지점 9정상\",\"지점 10경고\",\"지점 13위험\"],\"nums\":[675,710,746,781,817,852,888,923,958,994,1029,1065,1100,1136,1171],\"d28\":\"기준은 학습 141분의 평소 폭이라, 뒤 구간은 대부분 위험으로 나온다(추정).\",\"hist\":\"90분 주의→위험 발생 · 지점 13\",\"snd\":\"경보음 꺼짐/false\",\"hrows\":null,\"hn\":-1,\"hdots\":0,\"srcLines\":2,\"d3\":null}}"
+  },
+  {
+   "job": "up_확인_인터넷없음_2장.png",
+   "js": "{\"msg\":[\"3D 화면을 불러오지 못했습니다. 3D 그림은 인터넷에 연결해야 받아 옵니다. 글과 탭·버튼은 그대로 쓸 수 있습니다.\"],\"three\":\"undefined\"}"
+  },
+  {
+   "job": "1",
+   "js": "{\"end\":152.8,\"playing\":false,\"cur\":7,\"alarm\":{\"tab\":\"a\",\"t\":5400,\"line\":3,\"snd\":true,\"ac\":\"running\",\"beeps\":[],\"seq\":[4680,4740,5280,5400]},\"log\":[[0.26,\"ch1|||\"],[10.02,\"ch2|||\"],[10.28,\"ch2|① 원료 투입||\"],[13.77,\"ch2|② 용해로||\"],[17.25,\"ch2|③ 청징조||\"],[20.76,\"ch2|④ 교반조||\"],[24.27,\"ch2|⑤ 성형부||\"],[27.77,\"ch2|⑥ 성형 직후 측정||\"],[31.26,\"ch2|⑦ 서냉·절단범위 밖||\"],[34.75,\"ch3|00전체||\"],[38.25,\"ch3|01원료 투입||\"],[41.75,\"ch3|02용해로||\"],[45.25,\"ch3|03청징조||\"],[48.75,\"ch3|04교반조||\"],[52.25,\"ch3|05성형부||\"],[55.75,\"ch3|06직후 측정||\"],[59.42,\"ch4|1단 출력 15곳||\"],[62.75,\"ch4|01원본 복사||\"],[66.25,\"ch4|02점검||\"],[69.75,\"ch4|03시간 나누기||\"],[73.25,\"ch4|04입력 고르기||\"],[76.75,\"ch4|05누락·지점||\"],[80.25,\"ch4|06저장·잠금||\"],[83.75,\"ch4|07정답 만들기||\"],[87.25,\"ch4|08과거 평균||\"],[90.75,\"ch5|01입력||\"],[94.25,\"ch5|02데이터 나누기||\"],[97.75,\"ch5|03학습/나란히||\"],[101.25,\"ch5|04예측/나란히||\"],[104.75,\"ch5|05평가/나란히||\"],[108.25,\"ch5|06활용/나란히||\"],[111.75,\"ch6|지점 0대표/결과||\"],[115.25,\"ch6|지점 0대표/학습 범위와 비교||\"],[118.75,\"ch6|지점 2/결과||\"],[122.25,\"ch6|지점 3/결과||\"],[125.75,\"ch6|지점 3/결과|서랍|\"],[129.75,\"ch7|범위⁠·예측 그래프||140분 값 없음\"],[130.75,\"ch7|범위⁠·예측 그래프||141분 값 없음\"],[131,\"ch7|범위⁠·예측 그래프||145분 값 없음\"],[131.25,\"ch7|범위⁠·예측 그래프||149분 경고\"],[131.5,\"ch7|범위⁠·예측 그래프||153분 경고\"],[131.75,\"ch7|범위⁠·예측 그래프||157분 위험 배너\"],[132,\"ch7|범위⁠·예측 그래프||161분 경고\"],[132.25,\"ch7|범위⁠·예측 그래프||165분 위험 배너\"],[132.5,\"ch7|범위⁠·예측 그래프||169분 위험 배너\"],[132.75,\"ch7|범위⁠·예측 그래프||173분 위험 배너\"],[133,\"ch7|범위⁠·예측 그래프||177분 위험 배너\"],[133.26,\"ch7|범위⁠·예측 그래프||181분 위험 배너\"],[133.5,\"ch7|범위⁠·예측 그래프||185분 위험 배너\"],[133.75,\"ch7|범위⁠·예측 그래프||189분 값 없음\"],[134,\"ch7|범위⁠·예측 그래프||193분 값 없음\"],[134.25,\"ch7|범위⁠·예측 그래프||197분 위험 배너\"],[134.5,\"ch7|범위⁠·예측 그래프||201분 위험 배너\"],[134.75,\"ch7|범위⁠·예측 그래프||205분 위험 배너\"],[135,\"ch7|범위⁠·예측 그래프||209분 위험 배너\"],[135.25,\"ch7|범위⁠·예측 그래프||213분 경고\"],[135.5,\"ch7|범위⁠·예측 그래프||216분 위험 배너\"],[135.75,\"ch7|범위⁠·예측 그래프||220분 위험 배너\"],[136,\"ch7|범위⁠·예측 그래프||224분 위험 배너\"],[136.25,\"ch7|범위⁠·예측 그래프||228분 위험 배너\"],[136.5,\"ch7|범위⁠·예측 그래프||232분 위험 배너\"],[136.75,\"ch7|범위⁠·예측 그래프||234분 값 없음\"],[139.25,\"ch7|경보 패널값 없음||234분 값 없음\"],[139.75,\"ch7|경보 패널정상||78분 정상\"],[142.25,\"ch7|경보 패널주의||79분 주의\"],[144.75,\"ch7|경보 패널경고||88분 경고\"],[147.25,\"ch7|경보 패널위험||90분 위험 배너\"]]}"
+  }
+ ]
+}

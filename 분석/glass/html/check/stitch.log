@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\이건열\AppData\Local\Python\pythoncore-3.15-64\Lib\shutil.py", line 929, in move
+    os.rename(src, real_dst)
+    ~~~~~~~~~^^^^^^^^^^^^^^^
+PermissionError: [WinError 32] 다른 프로세스가 파일을 사용 중이기 때문에 프로세스가 액세스 할 수 없습니다: 'C:\\Users\\이건열\\Desktop\\agent\\분석\\glass\\html\\cap\\06_예측_세로_768_0.png' -> 'C:\\Users\\이건열\\AppData\\Local\\Temp\\claude\\s\\291642908359\\scratchpad\\old_cap\\06_예측_세로_768_0.png'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\이건열\Desktop\agent\분석\glass\html\check\stitch.py", line 12, in <module>
+    sheet.save(cap / t["out"]); [shutil.move(str(p), str(OLD / p.name)) for p in tiles]   # 조각은 지우지 않고 임시 폴더로 옮긴다
+                                 ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\이건열\AppData\Local\Python\pythoncore-3.15-64\Lib\shutil.py", line 950, in move
+    os.unlink(src)
+    ~~~~~~~~~^^^^^
+PermissionError: [WinError 32] 다른 프로세스가 파일을 사용 중이기 때문에 프로세스가 액세스 할 수 없습니다: 'C:\\Users\\이건열\\Desktop\\agent\\분석\\glass\\html\\cap\\06_예측_세로_768_0.png'

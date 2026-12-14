@@ -1,0 +1,162 @@
+{
+ "errors": [
+  {
+   "job": "01_인트로_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "01_인트로_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "01_인트로_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "01_인트로_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  }
+ ],
+ "results": [
+  {
+   "job": "01_인트로_1024.png",
+   "js": "{\"ch\":\"ch1\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:01 인트로 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"60초 뒤를 예측했지만직전 값이 더 정확했다\",512,106,512],\"s3\":{\"mode\":\"intro\",\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":85,\"triangles\":5398},\"labels\":[\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":1.6},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.intro-src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "02_현장_구역5_1024.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"원료가 판이 되는 7구역, 측정은 성형 바로 아래\",1024,51,1024],\"h3\":[\"넘친 유리가 한 장의 판이 된다\",32,31.6809],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":197.5,\"th\":-0.432,\"ph\":1.364},\"draw\":{\"calls\":59,\"triangles\":5746},\"labels\":[\"⑤ 성형부\",\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":3.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.eye2:14\":1,\"p.bn:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":3}"
+  },
+  {
+   "job": "02_현장_구역1_1024.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"원료가 판이 되는 7구역, 측정은 성형 바로 아래\",1024,51,1024],\"h3\":[\"원료 가루를 정한 양만큼 넣는다\",32,31.6809],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":299.1,\"th\":-0.353,\"ph\":1.153},\"draw\":{\"calls\":79,\"triangles\":5114},\"labels\":[],\"box\":null,\"ms\":3.6},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.eye2:14\":1,\"p.bn:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":3}"
+  },
+  {
+   "job": "01_인트로_비행00초_1024.png",
+   "js": "{\"ch\":\"ch1\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:01 인트로 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"60초 뒤를 예측했지만직전 값이 더 정확했다\",512,106,512],\"s3\":{\"mode\":\"intro\",\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":50,\"triangles\":3134},\"labels\":[\"① 원료 투입\"],\"box\":null,\"ms\":1.7},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.intro-src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "01_인트로_비행02.5초_1024.png",
+   "js": "{\"ch\":\"ch1\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:01 인트로 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"60초 뒤를 예측했지만직전 값이 더 정확했다\",512,106,512],\"s3\":{\"mode\":\"intro\",\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":65,\"triangles\":3386},\"labels\":[\"③ 청징조\"],\"box\":null,\"ms\":2.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.intro-src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "01_인트로_비행05초_1024.png",
+   "js": "{\"ch\":\"ch1\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:01 인트로 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"60초 뒤를 예측했지만직전 값이 더 정확했다\",512,106,512],\"s3\":{\"mode\":\"intro\",\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":82,\"triangles\":5362},\"labels\":[\"⑤ 성형부\"],\"box\":null,\"ms\":2.4},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.intro-src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "01_인트로_비행07.5초_1024.png",
+   "js": "{\"ch\":\"ch1\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:01 인트로 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"60초 뒤를 예측했지만직전 값이 더 정확했다\",512,106,512],\"s3\":{\"mode\":\"intro\",\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":83,\"triangles\":5334},\"labels\":[\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":2.3},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.intro-src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "01_인트로_비행10초_1024.png",
+   "js": "{\"ch\":\"ch1\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:01 인트로 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"60초 뒤를 예측했지만직전 값이 더 정확했다\",512,106,512],\"s3\":{\"mode\":\"intro\",\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":49,\"triangles\":3122},\"labels\":[\"① 원료 투입\"],\"box\":null,\"ms\":2},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.intro-src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "03_설비_00전체_1024.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 성형 설비 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1024,51,1024],\"h3\":[\"원료가 네 번 바뀌어 판으로\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":81.4,\"th\":0.22,\"ph\":1.36},\"draw\":{\"calls\":384,\"triangles\":32516},\"labels\":[\"투입 1⁠·2⁠·3\",\"분석 범위 밖\",\"02 용해로\",\"03 청징조\"],\"box\":[296,173,446,265],\"ms\":4.7},\"lblHero\":[],\"roll\":-20.646,\"sub16\":{\"p.tag:14\":1,\"p.hint#help3:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":3}"
+  },
+  {
+   "job": "03_설비_01원료투입_1024.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 성형 설비 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1024,51,1024],\"h3\":[\"세 갈래 원료가 한 입구로\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":35.8,\"th\":0.45,\"ph\":1.2},\"draw\":{\"calls\":142,\"triangles\":20732},\"labels\":[\"투입 1⁠·2⁠·3\"],\"box\":[99,101,379,359],\"ms\":2.7},\"lblHero\":[],\"roll\":-20.546,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2}"
+  },
+  {
+   "job": "03_설비_02용해로_1024.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 성형 설비 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1024,51,1024],\"h3\":[\"가루가 녹아 유리가 된다\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":37.5,\"th\":0.4,\"ph\":1.15},\"draw\":{\"calls\":168,\"triangles\":24756},\"labels\":[],\"box\":[61,80,417,340],\"ms\":3.9},\"lblHero\":[],\"roll\":-20.659,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2}"
+  },
+  {
+   "job": "03_설비_03청징조_1024.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 성형 설비 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1024,51,1024],\"h3\":[\"백금 관에서 기포가 빠진다\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":28.2,\"th\":0.3,\"ph\":1.25},\"draw\":{\"calls\":110,\"triangles\":24120},\"labels\":[],\"box\":[61,102,417,318],\"ms\":3.2},\"lblHero\":[],\"roll\":-20.515,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2}"
+  },
+  {
+   "job": "03_설비_05성형부_1024.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 성형 설비 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1024,51,1024],\"h3\":[\"넘친 두 줄기가 한 장으로\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":27.3,\"th\":0.35,\"ph\":1.2},\"draw\":{\"calls\":223,\"triangles\":24568},\"labels\":[\"성형 직후 측정 지점 15곳(원래 데이터: 1단 출력 15개, mm)\"],\"box\":[25,66,453,358],\"ms\":4.3},\"lblHero\":[],\"roll\":-20.501,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2}"
+  },
+  {
+   "job": "03_설비_06측정_1024.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 성형 설비 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1024,51,1024],\"h3\":[\"바 하나가 15곳을 읽는다\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":29.5,\"th\":0.12,\"ph\":1.4},\"draw\":{\"calls\":214,\"triangles\":23112},\"labels\":[\"성형 직후 측정 지점 15곳(원래 데이터: 1단 출력 15개, mm)\",\"분석 범위 밖\"],\"box\":[61,147,417,273],\"ms\":5.4},\"lblHero\":[],\"roll\":-20.654,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":3}"
+  },
+  {
+   "job": "03_설비_04교반조_1024.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 성형 설비 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1024,51,1024],\"h3\":[\"날개가 돌며 고르게 섞는다\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":25.8,\"th\":0.35,\"ph\":1.3},\"draw\":{\"calls\":104,\"triangles\":22412},\"labels\":[],\"box\":[86,61,392,359],\"ms\":3.6},\"lblHero\":[],\"roll\":-20.61,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2}"
+  },
+  {
+   "job": "03_설비_분해_1024.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 성형 설비 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1024,51,1024],\"h3\":[\"원료가 네 번 바뀌어 판으로\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":97,\"th\":0.22,\"ph\":1.36},\"draw\":{\"calls\":384,\"triangles\":32516},\"labels\":[\"투입 1⁠·2⁠·3\",\"분석 범위 밖\",\"02 용해로\",\"03 청징조\"],\"box\":[321,166,449,243],\"ms\":6.2},\"lblHero\":[],\"roll\":-20.519,\"sub16\":{\"p.tag:14\":1,\"p.hint#help3:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":3}"
+  },
+  {
+   "job": "04_흐름_수집_1024.png",
+   "js": "{\"ch\":\"ch4\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:04 데이터 흐름 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"기록 36칸에 과거 평균을 더해 108개로 늘린다\",1024,51,1024],\"h3\":[\"1단 출력 15곳(42~71번) · mm\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"flow\",\"cam\":{\"dist\":59.2,\"th\":0.25,\"ph\":1.22},\"draw\":{\"calls\":442,\"triangles\":51212},\"labels\":[\"1단 출력 15곳(42~71번) · mm\",\"72~115번 · 이번 분석 밖\"],\"box\":[29,120,449,348],\"ms\":6.7},\"lblHero\":[],\"roll\":-19.943,\"sub16\":{\"p.tag:14\":1,\"p.hint#help4:14\":1,\"th:14\":1,\"th.r:14\":1,\"td:14\":1,\"td.r:14\":1,\"p.note:14\":1,\"p.src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "04_흐름_04입력고르기_1024.png",
+   "js": "{\"ch\":\"ch4\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:04 데이터 흐름 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"기록 36칸에 과거 평균을 더해 108개로 늘린다\",1024,51,1024],\"h3\":[\"값이 하나뿐인 3칸을 뺀다\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"flow\",\"cam\":{\"dist\":17.5,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":33,\"triangles\":33544},\"labels\":[\"전 41열\",\"후 38열\"],\"box\":[53,167,437,242],\"ms\":2.2},\"lblHero\":[],\"roll\":-19.628,\"sub16\":{\"p.tag:14\":1,\"p.hint#help4:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":1}"
+  },
+  {
+   "job": "04_흐름_06저장잠금_1024.png",
+   "js": "{\"ch\":\"ch4\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:04 데이터 흐름 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"기록 36칸에 과거 평균을 더해 108개로 늘린다\",1024,51,1024],\"h3\":[\"시험 정답은 잠가 둔다\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"flow\",\"cam\":{\"dist\":25.4,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":33,\"triangles\":33544},\"labels\":[\"전 116열\",\"후 73열 / 58열 / 16열\"],\"box\":[38,153,449,270],\"ms\":2.1},\"lblHero\":[],\"roll\":-20.191,\"sub16\":{\"p.tag:14\":1,\"p.hint#help4:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2}"
+  },
+  {
+   "job": "04_흐름_08과거평균_1024.png",
+   "js": "{\"ch\":\"ch4\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:04 데이터 흐름 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"기록 36칸에 과거 평균을 더해 108개로 늘린다\",1024,51,1024],\"h3\":[\"과거 평균을 더해 108개\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"flow\",\"cam\":{\"dist\":21.5,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":37,\"triangles\":33592},\"labels\":[\"전 36열\",\"후 108열\",\"→ 5장 학습으로 108개\"],\"box\":[43,147,349,264],\"ms\":1.9},\"lblHero\":[],\"roll\":-20.035,\"sub16\":{\"p.tag:14\":1,\"p.hint#help4:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2}"
+  },
+  {
+   "job": "05_학습_01입력_1024.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1024,51,1024],\"h3\":[\"지점마다 108개 값을 받는다\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":18.2,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":7,\"triangles\":58350},\"labels\":[\"입력 108개 = 36 × 3\"],\"box\":[21,159,457,341],\"ms\":1.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help5:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"lblBar\":[],\"bars\":[[-4163,-105,-3688,-8],[-4115,-101,-3747,-63]],\"rowGap5\":13}"
+  },
+  {
+   "job": "05_학습_02나누기_1024.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1024,51,1024],\"h3\":[\"세 구간은 겹치지 않는다\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":33.6,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":38,\"triangles\":58798},\"labels\":[\"학습(fit) 141분\",\"확인(val) 41분\",\"시험(test, 잠금)\",\"경계 6분\"],\"box\":[21,167,457,287],\"ms\":1.4},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help5:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"lblBar\":[],\"bars\":[[-57033,-4378,-17474,-824],[-39000,-2912,-17688,-1146]],\"rowGap5\":176}"
+  },
+  {
+   "job": "05_학습_03나란히_1024.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1024,51,1024],\"h3\":[\"정답을 쓰나, 안 쓰나\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":57.9,\"th\":0.3,\"ph\":1.32},\"draw\":{\"calls\":53,\"triangles\":66018},\"labels\":[\"지도학습: 정답을 보고 배운다\",\"정답 = 60초 뒤 측정값\",\"비지도학습: 정답 없이 입력의 모양을 배운다\",\"정답 안 씀\"],\"box\":[127,132,351,320],\"ms\":1.5},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"lblBar\":[],\"bars\":[[2572,433,3018,570],[2759,511,3157,595]],\"rowGap5\":11}"
+  },
+  {
+   "job": "05_학습_03지도학습만_1024.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1024,51,1024],\"h3\":[\"정답을 쓰나, 안 쓰나\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":26.7,\"th\":0.3,\"ph\":1.32},\"draw\":{\"calls\":50,\"triangles\":9938},\"labels\":[\"지도학습: 정답을 보고 배운다\",\"정답 = 60초 뒤 측정값\"],\"box\":[21,145,457,387],\"ms\":1.6},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"lblBar\":[],\"bars\":[[-18041,-2946,-8366,-981],[-13992,-2202,-8252,-1172]],\"rowGap5\":144}"
+  },
+  {
+   "job": "05_학습_03비지도학습만_1024.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1024,51,1024],\"h3\":[\"정답을 쓰나, 안 쓰나\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":29,\"th\":0.3,\"ph\":1.32},\"draw\":{\"calls\":7,\"triangles\":57390},\"labels\":[\"비지도학습: 정답 없이 입력의 모양을 배운다\",\"정답 안 씀\",\"표시용 · 성능 판정 없음\"],\"box\":[21,167,457,325],\"ms\":1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"lblBar\":[],\"bars\":[[-20033,-1470,-8712,-233],[-15080,-1057,-8576,-469]],\"rowGap5\":46}"
+  },
+  {
+   "job": "05_학습_04예측_1024.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1024,51,1024],\"h3\":[\"60초 뒤 값을 지점마다 낸다\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":28.8,\"th\":0.22,\"ph\":1.05},\"draw\":{\"calls\":56,\"triangles\":68154},\"labels\":[\"HGB 예측\",\"실제\",\"직전 값 유지\",\"측정값 (mm)\",\"시간\"],\"box\":[25,123,327,303],\"ms\":1.4},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help5:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"lblBar\":[],\"bars\":[[1731,345,2246,517],[1902,435,2281,545]],\"rowGap5\":18}"
+  },
+  {
+   "job": "05_학습_05평가_1024.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1024,51,1024],\"h3\":[\"오차는 mm, 기준은 직전 값\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":13.9,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":13,\"triangles\":58398},\"labels\":[\"HGB 0.090mm\",\"직전 값 유지 0.026mm\",\"평균 오차 (mm)\"],\"box\":[47,113,431,391],\"ms\":1.2},\"lblHero\":[[\"HGB 0.090mm\",120,18],[\"직전 값 유지 0.026mm\",161,32]],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":4,\"lblBar\":[],\"bars\":[[93,142,223,348],[265,266,375,367]],\"rowGap5\":5}"
+  },
+  {
+   "job": "05_학습_06활용_1024.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1024,51,1024],\"h3\":[\"결과는 6장, 조작은 7장\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":15.4,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":75,\"triangles\":59142},\"labels\":[\"6장 예측 결과\",\"7장 직접 해보기\"],\"box\":[21,131,457,373],\"ms\":1.9},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help5:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"lblBar\":[],\"bars\":[[-1068,116,-889,214],[-989,180,-845,219]],\"rowGap5\":3}"
+  },
+  {
+   "job": "06_예측_지점0_1024.png",
+   "js": "{\"ch\":\"ch6\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:06 예측 결과 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"AI 모델은 8곳 모두 직전 값보다 오차가 컸다\",605,51,605],\"cell\":[172,180,578,340],\"s3\":{\"mode\":\"pred\",\"cam\":{\"dist\":8.4,\"th\":0.246,\"ph\":1.3},\"draw\":{\"calls\":119,\"triangles\":8246},\"labels\":[],\"box\":[48,40,430,108],\"ms\":3.1},\"lblHero\":[],\"plot6\":153,\"pw6\":264,\"pred6\":[320,17],\"whyBar\":0,\"tb6\":[0,0,0,0,0,0,0,0,0,0],\"roll\":-20.875,\"sub16\":{\"p.note#excl6:14\":1,\"p.hint#help6:14\":1,\"p.tag#tag6:14\":1,\"p.hint#help6b:14\":1,\"p.note#ttl6:14\":1,\"p.note#cond6:14\":1,\"p.note#drop6:14\":1,\"p.note:14\":1,\"p.src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "06_예측_지점9_1024.png",
+   "js": "{\"ch\":\"ch6\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:06 예측 결과 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"AI 모델은 8곳 모두 직전 값보다 오차가 컸다\",605,51,605],\"cell\":[172,180,578,340],\"s3\":{\"mode\":\"pred\",\"cam\":{\"dist\":8.4,\"th\":0.247,\"ph\":1.3},\"draw\":{\"calls\":119,\"triangles\":8246},\"labels\":[],\"box\":[48,40,430,108],\"ms\":2.7},\"lblHero\":[],\"plot6\":197,\"pw6\":264,\"pred6\":[320,21],\"whyBar\":0,\"tb6\":[0,0,0,0,0,0,0,0,0,0],\"roll\":-20.806,\"sub16\":{\"p.note#excl6:14\":1,\"p.hint#help6:14\":1,\"p.tag#tag6:14\":1,\"p.hint#help6b:14\":1,\"p.note#ttl6:14\":1,\"p.note#cond6:14\":1,\"p.src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "06_예측_학습범위와비교_1024.png",
+   "js": "{\"ch\":\"ch6\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:06 예측 결과 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"AI 모델은 8곳 모두 직전 값보다 오차가 컸다\",605,51,605],\"cell\":[172,180,578,340],\"s3\":{\"mode\":\"pred\",\"cam\":{\"dist\":8.4,\"th\":0.246,\"ph\":1.3},\"draw\":{\"calls\":119,\"triangles\":8246},\"labels\":[],\"box\":[48,40,430,108],\"ms\":3.4},\"lblHero\":[],\"plot6\":153,\"pw6\":264,\"pred6\":[320,17],\"whyBar\":99,\"tb6\":[0,0,0,0,0,0,0,0,0,0],\"roll\":-20.828,\"sub16\":{\"p.note#excl6:14\":1,\"p.hint#help6:14\":1,\"p.tag#tag6:14\":1,\"p.hint#help6b:14\":1,\"p.note#ttl6:14\":1,\"p.note#cond6:14\":1,\"p.note#drop6:14\":1,\"p.note:14\":1,\"p.src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "06_예측_서랍_1024.png",
+   "js": "{\"ch\":\"ch6\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:06 예측 결과 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"AI 모델은 8곳 모두 직전 값보다 오차가 컸다\",605,51,605],\"cell\":[172,180,578,340],\"s3\":{\"mode\":\"pred\",\"cam\":{\"dist\":8.4,\"th\":0,\"ph\":1.3},\"draw\":{\"calls\":1,\"triangles\":12},\"labels\":[],\"box\":[-3023,-1332,-508,-651]},\"lblHero\":[],\"plot6\":153,\"pw6\":264,\"pred6\":[1495,94],\"whyBar\":0,\"tb6\":[32,32,32,32,32,32,32,32,32,32],\"roll\":0,\"sub16\":{\"p.note#excl6:14\":1,\"p.hint#help6:14\":1,\"p.tag#tag6:14\":1,\"p.hint#help6b:14\":1,\"p.note#ttl6:14\":1,\"p.note#cond6:14\":1,\"p.note#drop6:14\":1,\"p.note:14\":1,\"p.src:14\":1,\"th:14\":2,\"th.r:14\":5,\"td:14\":18,\"td.r:14\":43,\"p.src#src6d:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "07_해보기_기본_1024.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습을 언제 끝내도 20분 안에 학습 범위를 넘었다\",686,51,686],\"s3\":{\"mode\":null,\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":1,\"triangles\":12},\"labels\":[],\"box\":null},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt#r4n:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#gAx:14\":1,\"p.note#gAn:14\":1,\"p.note#gBn:14\":1,\"p.src#src7:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "07_해보기_범위밖_1024.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습을 언제 끝내도 20분 안에 학습 범위를 넘었다\",686,51,686],\"s3\":{\"mode\":null,\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":1,\"triangles\":12},\"labels\":[],\"box\":null},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt#r4n:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#gAx:14\":1,\"p.note#gAn:14\":1,\"p.note#gBn:14\":1,\"p.src#src7:14\":1},\"textMin\":14}"
+  }
+ ]
+}

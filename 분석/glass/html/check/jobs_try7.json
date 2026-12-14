@@ -1,0 +1,5 @@
+{"port":9366,"base":"file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html","out_dir":"../cap","errors_out":"../check/result_try7.json","jobs":[
+{"hash":"7&check=1","wait":3000,"w":1280,"h":800,"out":"../check/try7_tmp.png","dump":"document.querySelector('#check').textContent","dumpOut":"../check/try7_dom.json"},
+{"hash":"7&t=99999","wait":3000,"w":1280,"h":800,"out":"07_해보기_범위밖요청_t99999_1280.png","js":"JSON.stringify({min:document.querySelector('#sl7v').textContent,slider:document.querySelector('#tSlider').value,max:document.querySelector('#tSlider').max})"},
+{"hash":"7&t=-500","wait":3000,"w":1280,"h":800,"out":"../check/try7_tmp.png","js":"JSON.stringify({min:document.querySelector('#sl7v').textContent,slider:document.querySelector('#tSlider').value})"},
+{"hash":"7&t=abc","wait":3000,"w":1280,"h":800,"out":"../check/try7_tmp.png","js":"JSON.stringify({min:document.querySelector('#sl7v').textContent,slider:document.querySelector('#tSlider').value})"}]}

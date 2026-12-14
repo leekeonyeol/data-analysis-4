@@ -1,0 +1,12 @@
+샘플 t = 10011 (val), 입력 이력 10012행
+지점 0: predict.py 13.087167 / final.py 13.087167
+지점 1: predict.py 13.134499 / final.py nan (그 t 정답 없음)
+지점 2: predict.py 11.431924 / final.py 11.431924
+지점 3: predict.py 21.599901 / final.py 21.599901
+지점 4: predict.py 33.463221 / final.py 33.463221
+지점 8: predict.py 20.880197 / final.py 20.880197
+지점 9: predict.py 19.196608 / final.py 19.196608
+지점 10: predict.py 7.940153 / final.py 7.940153
+지점 13: predict.py 3.213250 / final.py 3.213250
+n_out 3 / 3, recon_error 7.743848 / 7.743848, ae_flag True / True
+통과: predict.py 출력 = final.py val 출력

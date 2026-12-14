@@ -1,0 +1,434 @@
+{
+ "errors": [
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "up4_01_인트로_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "up4_01_인트로_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "up4_01_인트로_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "up4_01_인트로_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "up4_01_인트로_비행00초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=0"
+  },
+  {
+   "job": "up4_01_인트로_비행00초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=0"
+  },
+  {
+   "job": "up4_01_인트로_비행00초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=0"
+  },
+  {
+   "job": "up4_01_인트로_비행00초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=0"
+  },
+  {
+   "job": "up4_01_인트로_비행03.5초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=3.5"
+  },
+  {
+   "job": "up4_01_인트로_비행03.5초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=3.5"
+  },
+  {
+   "job": "up4_01_인트로_비행03.5초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=3.5"
+  },
+  {
+   "job": "up4_01_인트로_비행03.5초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=3.5"
+  },
+  {
+   "job": "up4_01_인트로_비행05초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=5"
+  },
+  {
+   "job": "up4_01_인트로_비행05초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=5"
+  },
+  {
+   "job": "up4_01_인트로_비행05초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=5"
+  },
+  {
+   "job": "up4_01_인트로_비행05초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=5"
+  },
+  {
+   "job": "up4_01_인트로_비행06.5초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=6.5"
+  },
+  {
+   "job": "up4_01_인트로_비행06.5초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=6.5"
+  },
+  {
+   "job": "up4_01_인트로_비행06.5초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=6.5"
+  },
+  {
+   "job": "up4_01_인트로_비행06.5초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=6.5"
+  },
+  {
+   "job": "up4_01_인트로_비행10초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=9.99"
+  },
+  {
+   "job": "up4_01_인트로_비행10초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=9.99"
+  },
+  {
+   "job": "up4_01_인트로_비행10초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=9.99"
+  },
+  {
+   "job": "up4_01_인트로_비행10초_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=9.99"
+  },
+  {
+   "job": "up4_02_현장_구역7_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=7"
+  },
+  {
+   "job": "up4_02_현장_구역7_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=7"
+  },
+  {
+   "job": "up4_02_현장_구역7_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=7"
+  },
+  {
+   "job": "up4_02_현장_구역7_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=7"
+  },
+  {
+   "job": "up4_04_흐름_수집_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "up4_04_흐름_수집_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "up4_04_흐름_수집_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "up4_04_흐름_수집_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "up4_07_해보기_그래프탭_기본_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7"
+  },
+  {
+   "job": "up4_07_해보기_그래프탭_기본_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7"
+  },
+  {
+   "job": "up4_07_해보기_그래프탭_기본_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7"
+  },
+  {
+   "job": "up4_07_해보기_그래프탭_기본_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7"
+  },
+  {
+   "job": "up4_07_해보기_그래프탭_범위밖_배너_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=12600"
+  },
+  {
+   "job": "up4_07_해보기_그래프탭_범위밖_배너_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=12600"
+  },
+  {
+   "job": "up4_07_해보기_그래프탭_범위밖_배너_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=12600"
+  },
+  {
+   "job": "up4_07_해보기_그래프탭_범위밖_배너_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=12600"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_0정상_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4680"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_0정상_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4680"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_0정상_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4680"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_0정상_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4680"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_1주의_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4740"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_1주의_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4740"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_1주의_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4740"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_1주의_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4740"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_2경고_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5280"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_2경고_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5280"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_2경고_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5280"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_2경고_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5280"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_3위험_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_3위험_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_3위험_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_3위험_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_값없음_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=8400"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_값없음_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=8400"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_값없음_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=8400"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_값없음_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=8400"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_지점고름_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400&sp=10"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_지점고름_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400&sp=10"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_지점고름_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400&sp=10"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_지점고름_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400&sp=10"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_이력서랍_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_이력서랍_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_이력서랍_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_이력서랍_1024.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  }
+ ],
+ "results": [
+  {
+   "job": "up4_01_인트로_1024.png",
+   "js": "{\"ch\":\"ch1\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:01 인트로 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"60초 뒤를 예측했지만직전 값이 더 정확했다\",512,106,512],\"s3\":{\"mode\":\"intro\",\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":256,\"triangles\":77442},\"labels\":[],\"box\":null,\"ms\":6},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.intro-src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "up4_01_인트로_비행00초_1024.png",
+   "js": "{\"ch\":\"ch1\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:01 인트로 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"60초 뒤를 예측했지만직전 값이 더 정확했다\",512,106,512],\"s3\":{\"mode\":\"intro\",\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":208,\"triangles\":73314},\"labels\":[\"① 원료 투입\"],\"box\":null,\"ms\":6.2},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.intro-src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "up4_01_인트로_비행03.5초_1024.png",
+   "js": "{\"ch\":\"ch1\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:01 인트로 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"60초 뒤를 예측했지만직전 값이 더 정확했다\",512,106,512],\"s3\":{\"mode\":\"intro\",\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":202,\"triangles\":73242},\"labels\":[\"② 용해로\"],\"box\":null,\"ms\":5.7},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.intro-src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "up4_01_인트로_비행05초_1024.png",
+   "js": "{\"ch\":\"ch1\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:01 인트로 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"60초 뒤를 예측했지만직전 값이 더 정확했다\",512,106,512],\"s3\":{\"mode\":\"intro\",\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":231,\"triangles\":74870},\"labels\":[\"④ 교반조\"],\"box\":null,\"ms\":5.8},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.intro-src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "up4_01_인트로_비행06.5초_1024.png",
+   "js": "{\"ch\":\"ch1\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:01 인트로 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"60초 뒤를 예측했지만직전 값이 더 정확했다\",512,106,512],\"s3\":{\"mode\":\"intro\",\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":254,\"triangles\":77438},\"labels\":[\"⑤ 성형부\"],\"box\":null,\"ms\":5.8},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.intro-src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "up4_01_인트로_비행10초_1024.png",
+   "js": "{\"ch\":\"ch1\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:01 인트로 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"60초 뒤를 예측했지만직전 값이 더 정확했다\",512,106,512],\"s3\":{\"mode\":\"intro\",\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":270,\"triangles\":77530},\"labels\":[],\"box\":null,\"ms\":5.5},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.intro-src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "up4_02_현장_구역7_1024.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"원료가 판이 되는 7구역, 측정은 성형 바로 아래\",1024,51,1024],\"h3\":[\"식히고 자르는 곳은 분석 밖이다\",32,31.6809],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":95,\"th\":0.45,\"ph\":1.2},\"draw\":{\"calls\":263,\"triangles\":78478},\"labels\":[\"⑦ 서냉·절단\"],\"box\":null,\"ms\":6.2},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.eye2:14\":1,\"p.bn:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":3}"
+  },
+  {
+   "job": "up4_04_흐름_수집_1024.png",
+   "js": "{\"ch\":\"ch4\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:04 데이터 흐름 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"기록 36칸마다 지난 60초⁠·300초 평균을 더해 1\",1024,51,1024],\"h3\":[\"1단 출력 15곳(42~71번) · mm\",32,31.6809],\"cell\":[30,272,510,690],\"s3\":{\"mode\":\"flow\",\"cam\":{\"dist\":72.4,\"th\":0.25,\"ph\":1.22},\"draw\":{\"calls\":206,\"triangles\":65814},\"labels\":[\"현장 수집함(설명용 예시)\",\"기록 서버 — 1초에 한 줄, 115칸\",\"72~115번 · 이번 분석 밖\"],\"box\":[29,137,449,331],\"ms\":5},\"lblHero\":[[\"기록 서버 — 1초에 한 줄,\",195,7],[\"72~115번 · 이번 분석 \",155,8]],\"roll\":-17.752,\"sub16\":{\"p.tag:14\":1,\"p.hint#help4:14\":1,\"th:14\":1,\"th.r:14\":1,\"td:14\":1,\"td.r:14\":1,\"p.note:14\":1,\"p.src:14\":1},\"textMin\":14}"
+  },
+  {
+   "job": "up4_07_해보기_그래프탭_기본_1024.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",929,51,929],\"s3\":{\"mode\":null,\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":1,\"triangles\":12},\"labels\":[],\"box\":null},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.note#gAx:14\":1,\"p.note#gAn:14\":1,\"p.note#gBn:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"numsVis\":\"visible\",\"numsOut\":0,\"sndT\":\"소리 꺼짐꺼짐\",\"sndOver\":false,\"basisLines\":null,\"basisRows\":[0,0,0,0,0],\"selTab\":\"rgb(255, 255, 255) / rgba(255, 255, 255, 0.12)\",\"app\":{\"tab\":\"g\",\"t\":8400,\"line\":null,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400],\"kinds\":[28,17,13,4,3,1]},\"rect\":{\"#ban7\":null,\"#ch7 .eye\":[30,88,138,113],\"#badge7\":[30,558,180,606],\"#ch7 h2\":[30,114,959,165],\".panel7\":[512,180,950,696],\".tabs7\":[525,193,937,229],\"#snd7\":[853,193,937,229],\"#ls7\":null,\"#lsd7\":null,\"#basis7\":null,\"#a3d\":null,\"#nums7\":null,\"#chips7\":null,\"#d28\":null,\".hist7\":null,\"#st7\":[44,308,478,314],\"#tSlider\":[30,280,492,308],\"#hw7\":null,\"#src7\":[30,704,950,748],\"#pgG\":[525,235,937,689]},\"banGap\":null,\"ban\":null,\"badgeT\":\"설명용 예시(모델 예측) · HGB 지점 0\",\"rng\":\"입력 학습 범위(입력의 최소~최대)와 출력 허용 범위(측정값 ±3σ)는 다르다i.\",\"help\":\"손잡이를 끌거나 ←⁠·→로 시간을 옮겨 보세요.\",\"hlim\":\"60초 표본 235칸에서 라인 상태가 65번 바뀌었다. 위험에 새로 들어간 것은 16번이다. 지연(늦춤)⁠·불감대(작은 흔들림 무시 폭) 없이 칸마다 바로 판정한다.\",\"th\":\"\",\"tips\":[\"그래서 같은 시점에 '학습 범위 안'과 '위험'이 함께 나올 수 있다.\",\"강건 표준편차는 튀는 값에 덜 흔들리게 중앙값으로 잰 흩어짐 폭이다. 오차는 측정값에서 목표값을 뺀 값이다.\",\"뒤 구간에 위험이 많은 원인은 해석 보류다.\",\"이 판정 규칙(A1)은 모델링 때 다른 규칙(R1)으로 바꾼 옛 정의다. 이 패널은 경보 성능을 주장하지 않는다.\"],\"banS\":null,\"beep\":null,\"tab\":\"경보 패널값 없음\",\"ls\":null,\"lsd\":null,\"basis\":null,\"sel\":null,\"chips\":[\"지점 0값 없음\",\"지점 1값 없음\",\"지점 2값 없음\",\"지점 3값 없음\",\"지점 4값 없음\",\"지점 8값 없음\",\"지점 9값 없음\",\"지점 10값 없음\",\"지점 13값 없음\"],\"nums\":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],\"d28\":null,\"hist\":null,\"snd\":\"경보음 꺼짐/false\",\"hrows\":null,\"hn\":-1,\"hdots\":0,\"srcLines\":2,\"d3\":null}}"
+  },
+  {
+   "job": "up4_07_해보기_그래프탭_범위밖_배너_1024.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"onColor\":1,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",929,51,929],\"s3\":{\"mode\":null,\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":1,\"triangles\":12},\"labels\":[],\"box\":null},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.note#gAx:14\":1,\"p.note#gAn:14\":1,\"p.note#gBn:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"numsVis\":\"visible\",\"numsOut\":0,\"sndT\":\"소리 꺼짐꺼짐\",\"sndOver\":false,\"basisLines\":null,\"basisRows\":[0,0,0,0,0],\"selTab\":\"rgb(255, 255, 255) / rgba(255, 255, 255, 0.12)\",\"app\":{\"tab\":\"g\",\"t\":12600,\"line\":3,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400],\"kinds\":[28,17,13,4,3,1]},\"rect\":{\"#ban7\":[160,82,527,114],\"#ch7 .eye\":[30,88,138,113],\"#badge7\":[30,558,180,606],\"#ch7 h2\":[30,114,959,165],\".panel7\":[512,180,950,696],\".tabs7\":[525,193,937,229],\"#snd7\":[853,193,937,229],\"#ls7\":null,\"#lsd7\":null,\"#basis7\":null,\"#a3d\":null,\"#nums7\":null,\"#chips7\":null,\"#d28\":null,\".hist7\":null,\"#st7\":[44,308,478,314],\"#tSlider\":[30,280,492,308],\"#hw7\":null,\"#src7\":[30,704,950,748],\"#pgG\":[525,235,937,689]},\"banGap\":{\"eye\":22,\"h2\":0},\"ban\":\"위험 · 측정 211:00~211:09 · 지점 13 3.333 mm · 위험 경계 3.297 mm 넘음 · 관리도 규칙\",\"badgeT\":\"설명용 예시(모델 예측) · HGB 지점 0\",\"rng\":\"입력 학습 범위(입력의 최소~최대)와 출력 허용 범위(측정값 ±3σ)는 다르다i.\",\"help\":\"손잡이를 끌거나 ←⁠·→로 시간을 옮겨 보세요.\",\"hlim\":\"60초 표본 235칸에서 라인 상태가 65번 바뀌었다. 위험에 새로 들어간 것은 16번이다. 지연(늦춤)⁠·불감대(작은 흔들림 무시 폭) 없이 칸마다 바로 판정한다.\",\"th\":\"\",\"tips\":[\"그래서 같은 시점에 '학습 범위 안'과 '위험'이 함께 나올 수 있다.\",\"강건 표준편차는 튀는 값에 덜 흔들리게 중앙값으로 잰 흩어짐 폭이다. 오차는 측정값에서 목표값을 뺀 값이다.\",\"뒤 구간에 위험이 많은 원인은 해석 보류다.\",\"이 판정 규칙(A1)은 모델링 때 다른 규칙(R1)으로 바꾼 옛 정의다. 이 패널은 경보 성능을 주장하지 않는다.\"],\"banS\":\"위험 · 측정 211:00~09 · 지점 13 · 관리도 규칙\",\"beep\":null,\"tab\":\"경보 패널위험\",\"ls\":null,\"lsd\":null,\"basis\":null,\"sel\":null,\"chips\":[\"지점 0주의\",\"지점 1값 없음\",\"지점 2정상\",\"지점 3경고\",\"지점 4위험\",\"지점 8정상\",\"지점 9정상\",\"지점 10경고\",\"지점 13위험\"],\"nums\":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],\"d28\":null,\"hist\":null,\"snd\":\"경보음 꺼짐/false\",\"hrows\":null,\"hn\":-1,\"hdots\":0,\"srcLines\":2,\"d3\":null}}"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_0정상_1024.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"onColor\":1,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",929,51,929],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.5,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":37,\"triangles\":5532},\"labels\":[],\"box\":[16,30,394,108],\"ms\":1.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"numsVis\":\"visible\",\"numsOut\":0,\"sndT\":\"소리 꺼짐꺼짐\",\"sndOver\":false,\"basisLines\":3,\"basisRows\":[1,0,1,2,1],\"selTab\":\"rgb(255, 255, 255) / rgba(255, 255, 255, 0.12)\",\"app\":{\"tab\":\"a\",\"t\":4680,\"line\":0,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400],\"kinds\":[28,17,13,4,3,1]},\"rect\":{\"#ban7\":null,\"#ch7 .eye\":[30,88,138,113],\"#badge7\":[30,558,180,606],\"#ch7 h2\":[30,114,959,165],\".panel7\":[512,180,950,696],\".tabs7\":[525,193,937,229],\"#snd7\":[853,193,937,229],\"#ls7\":[525,235,665,275],\"#lsd7\":[673,235,920,275],\"#basis7\":[525,279,937,340],\"#a3d\":[525,344,937,460],\"#nums7\":[525,460,937,478],\"#chips7\":[525,482,937,576],\"#d28\":[525,576,937,664],\".hist7\":[525,664,937,683],\"#st7\":[44,308,478,314],\"#tSlider\":[30,280,492,308],\"#hw7\":null,\"#src7\":[30,704,950,748],\"#pgG\":null},\"banGap\":null,\"ban\":null,\"badgeT\":\"설명용 예시(모델 예측) · HGB 지점 0\",\"rng\":\"입력 학습 범위(입력의 최소~최대)와 출력 허용 범위(측정값 ±3σ)는 다르다i.\",\"help\":\"손잡이를 끌거나 ←⁠·→로 시간을 옮겨 보세요.\",\"hlim\":\"60초 표본 235칸에서 라인 상태가 65번 바뀌었다. 위험에 새로 들어간 것은 16번이다. 지연(늦춤)⁠·불감대(작은 흔들림 무시 폭) 없이 칸마다 바로 판정한다.\",\"th\":\"\",\"tips\":[\"그래서 같은 시점에 '학습 범위 안'과 '위험'이 함께 나올 수 있다.\",\"강건 표준편차는 튀는 값에 덜 흔들리게 중앙값으로 잰 흩어짐 폭이다. 오차는 측정값에서 목표값을 뺀 값이다.\",\"뒤 구간에 위험이 많은 원인은 해석 보류다.\",\"이 판정 규칙(A1)은 모델링 때 다른 규칙(R1)으로 바꾼 옛 정의다. 이 패널은 경보 성능을 주장하지 않는다.\"],\"banS\":null,\"beep\":null,\"tab\":\"경보 패널정상\",\"ls\":\"정상\",\"lsd\":\"라인 상태 = 9곳 중 가장 나쁜 곳슬라이더 78분 시점 · 값은 60~69초 뒤 실측\",\"basis\":\"판정: 관리도 규칙(AI 모델 판정 아님) · 10초 평균 · 값: 그 시점의 60~69초 뒤 실측 10초 평균주의 ±1σ⁠·경고 ±2σ는 설명용 기준, 위험은 학습 구간 허용 범위(±3σ) · σ = 학습 구간 1초 오차의 강건 표준편차(중앙값 기준)i\",\"sel\":\"지점 10 · 7.849 mm · 위험 경계 7.633~8.167 mm\",\"chips\":[\"지점 0정상\",\"지점 1정상\",\"지점 2정상\",\"지점 3정상\",\"지점 4정상\",\"지점 8정상\",\"지점 9정상\",\"지점 10정상\",\"지점 13정상\"],\"nums\":[581,602,623,645,666,687,709,730,751,773,794,815,837,858,879],\"d28\":\"학습 구간도 값 있는 139칸 중 59칸(42%)이 위험이었다. 학습 뒤 평가 구간은 80칸 중 68칸(85%)이 위험이었다i. 이 기준은 '평소와 다름'을 가리는 경보로 쓸 수 없다고 추정된다i.\",\"hist\":\"측정 79:00 주의→정상 정상 복귀 · 지점 10\",\"snd\":\"경보음 꺼짐/false\",\"hrows\":null,\"hn\":-1,\"hdots\":0,\"srcLines\":2,\"d3\":{\"worst\":-1,\"pulse\":false,\"edge\":\"#2ecc71\",\"dots\":[\"#2ecc71\",\"#2ecc71\",\"#2ecc71\",\"#2ecc71\",\"#2ecc71\",\"#666666\",\"#666666\",\"#666666\",\"#2ecc71\",\"#2ecc71\",\"#2ecc71\",\"#666666\",\"#666666\",\"#2ecc71\",\"#666666\"],\"bands\":0}}}"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_1주의_1024.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"onColor\":1,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",929,51,929],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.5,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":38,\"triangles\":5534},\"labels\":[],\"box\":[16,30,394,108],\"ms\":1.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"numsVis\":\"visible\",\"numsOut\":0,\"sndT\":\"소리 꺼짐꺼짐\",\"sndOver\":false,\"basisLines\":3,\"basisRows\":[1,0,1,2,1],\"selTab\":\"rgb(255, 255, 255) / rgba(255, 255, 255, 0.12)\",\"app\":{\"tab\":\"a\",\"t\":4740,\"line\":1,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400],\"kinds\":[28,17,13,4,3,1]},\"rect\":{\"#ban7\":null,\"#ch7 .eye\":[30,88,138,113],\"#badge7\":[30,558,180,606],\"#ch7 h2\":[30,114,959,165],\".panel7\":[512,180,950,696],\".tabs7\":[525,193,937,229],\"#snd7\":[853,193,937,229],\"#ls7\":[525,235,665,275],\"#lsd7\":[673,235,920,275],\"#basis7\":[525,279,937,340],\"#a3d\":[525,344,937,460],\"#nums7\":[525,460,937,478],\"#chips7\":[525,482,937,576],\"#d28\":[525,576,937,664],\".hist7\":[525,664,937,683],\"#st7\":[44,308,478,314],\"#tSlider\":[30,280,492,308],\"#hw7\":null,\"#src7\":[30,704,950,748],\"#pgG\":null},\"banGap\":null,\"ban\":null,\"badgeT\":\"설명용 예시(모델 예측) · HGB 지점 0\",\"rng\":\"입력 학습 범위(입력의 최소~최대)와 출력 허용 범위(측정값 ±3σ)는 다르다i.\",\"help\":\"손잡이를 끌거나 ←⁠·→로 시간을 옮겨 보세요.\",\"hlim\":\"60초 표본 235칸에서 라인 상태가 65번 바뀌었다. 위험에 새로 들어간 것은 16번이다. 지연(늦춤)⁠·불감대(작은 흔들림 무시 폭) 없이 칸마다 바로 판정한다.\",\"th\":\"\",\"tips\":[\"그래서 같은 시점에 '학습 범위 안'과 '위험'이 함께 나올 수 있다.\",\"강건 표준편차는 튀는 값에 덜 흔들리게 중앙값으로 잰 흩어짐 폭이다. 오차는 측정값에서 목표값을 뺀 값이다.\",\"뒤 구간에 위험이 많은 원인은 해석 보류다.\",\"이 판정 규칙(A1)은 모델링 때 다른 규칙(R1)으로 바꾼 옛 정의다. 이 패널은 경보 성능을 주장하지 않는다.\"],\"banS\":null,\"beep\":null,\"tab\":\"경보 패널주의\",\"ls\":\"주의\",\"lsd\":\"라인 상태 = 9곳 중 가장 나쁜 곳슬라이더 79분 시점 · 값은 60~69초 뒤 실측\",\"basis\":\"판정: 관리도 규칙(AI 모델 판정 아님) · 10초 평균 · 값: 그 시점의 60~69초 뒤 실측 10초 평균주의 ±1σ⁠·경고 ±2σ는 설명용 기준, 위험은 학습 구간 허용 범위(±3σ) · σ = 학습 구간 1초 오차의 강건 표준편차(중앙값 기준)i\",\"sel\":\"지점 10 · 7.784 mm · 위험 경계 7.633~8.167 mm\",\"chips\":[\"지점 0정상\",\"지점 1정상\",\"지점 2정상\",\"지점 3정상\",\"지점 4정상\",\"지점 8정상\",\"지점 9정상\",\"지점 10주의\",\"지점 13정상\"],\"nums\":[581,602,623,645,666,687,709,730,751,773,794,815,837,858,879],\"d28\":\"학습 구간도 값 있는 139칸 중 59칸(42%)이 위험이었다. 학습 뒤 평가 구간은 80칸 중 68칸(85%)이 위험이었다i. 이 기준은 '평소와 다름'을 가리는 경보로 쓸 수 없다고 추정된다i.\",\"hist\":\"측정 80:00 정상→주의 나빠짐 · 지점 10\",\"snd\":\"경보음 꺼짐/false\",\"hrows\":null,\"hn\":-1,\"hdots\":0,\"srcLines\":2,\"d3\":{\"worst\":-1,\"pulse\":false,\"edge\":\"#f5c518\",\"dots\":[\"#2ecc71\",\"#2ecc71\",\"#2ecc71\",\"#2ecc71\",\"#2ecc71\",\"#666666\",\"#666666\",\"#666666\",\"#2ecc71\",\"#2ecc71\",\"#f5c518\",\"#666666\",\"#666666\",\"#2ecc71\",\"#666666\"],\"bands\":1}}}"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_2경고_1024.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"onColor\":1,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",929,51,929],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.5,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":38,\"triangles\":5534},\"labels\":[],\"box\":[16,30,394,108],\"ms\":1.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"numsVis\":\"visible\",\"numsOut\":0,\"sndT\":\"소리 꺼짐꺼짐\",\"sndOver\":false,\"basisLines\":3,\"basisRows\":[1,0,1,2,1],\"selTab\":\"rgb(255, 255, 255) / rgba(255, 255, 255, 0.12)\",\"app\":{\"tab\":\"a\",\"t\":5280,\"line\":2,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400],\"kinds\":[28,17,13,4,3,1]},\"rect\":{\"#ban7\":null,\"#ch7 .eye\":[30,88,138,113],\"#badge7\":[30,558,180,606],\"#ch7 h2\":[30,114,959,165],\".panel7\":[512,180,950,696],\".tabs7\":[525,193,937,229],\"#snd7\":[853,193,937,229],\"#ls7\":[525,235,665,275],\"#lsd7\":[673,235,920,275],\"#basis7\":[525,279,937,340],\"#a3d\":[525,344,937,460],\"#nums7\":[525,460,937,478],\"#chips7\":[525,482,937,576],\"#d28\":[525,576,937,664],\".hist7\":[525,664,937,683],\"#st7\":[44,308,478,314],\"#tSlider\":[30,280,492,308],\"#hw7\":null,\"#src7\":[30,704,950,748],\"#pgG\":null},\"banGap\":null,\"ban\":null,\"badgeT\":\"설명용 예시(모델 예측) · HGB 지점 0\",\"rng\":\"입력 학습 범위(입력의 최소~최대)와 출력 허용 범위(측정값 ±3σ)는 다르다i.\",\"help\":\"손잡이를 끌거나 ←⁠·→로 시간을 옮겨 보세요.\",\"hlim\":\"60초 표본 235칸에서 라인 상태가 65번 바뀌었다. 위험에 새로 들어간 것은 16번이다. 지연(늦춤)⁠·불감대(작은 흔들림 무시 폭) 없이 칸마다 바로 판정한다.\",\"th\":\"\",\"tips\":[\"그래서 같은 시점에 '학습 범위 안'과 '위험'이 함께 나올 수 있다.\",\"강건 표준편차는 튀는 값에 덜 흔들리게 중앙값으로 잰 흩어짐 폭이다. 오차는 측정값에서 목표값을 뺀 값이다.\",\"뒤 구간에 위험이 많은 원인은 해석 보류다.\",\"이 판정 규칙(A1)은 모델링 때 다른 규칙(R1)으로 바꾼 옛 정의다. 이 패널은 경보 성능을 주장하지 않는다.\"],\"banS\":null,\"beep\":null,\"tab\":\"경보 패널경고\",\"ls\":\"경고\",\"lsd\":\"라인 상태 = 9곳 중 가장 나쁜 곳슬라이더 88분 시점 · 값은 60~69초 뒤 실측\",\"basis\":\"판정: 관리도 규칙(AI 모델 판정 아님) · 10초 평균 · 값: 그 시점의 60~69초 뒤 실측 10초 평균주의 ±1σ⁠·경고 ±2σ는 설명용 기준, 위험은 학습 구간 허용 범위(±3σ) · σ = 학습 구간 1초 오차의 강건 표준편차(중앙값 기준)i\",\"sel\":\"지점 10 · 7.717 mm · 위험 경계 7.633~8.167 mm\",\"chips\":[\"지점 0정상\",\"지점 1정상\",\"지점 2정상\",\"지점 3정상\",\"지점 4정상\",\"지점 8정상\",\"지점 9정상\",\"지점 10경고\",\"지점 13정상\"],\"nums\":[581,602,623,645,666,687,709,730,751,773,794,815,837,858,879],\"d28\":\"학습 구간도 값 있는 139칸 중 59칸(42%)이 위험이었다. 학습 뒤 평가 구간은 80칸 중 68칸(85%)이 위험이었다i. 이 기준은 '평소와 다름'을 가리는 경보로 쓸 수 없다고 추정된다i.\",\"hist\":\"측정 89:00 주의→경고 나빠짐 · 지점 10\",\"snd\":\"경보음 꺼짐/false\",\"hrows\":null,\"hn\":-1,\"hdots\":0,\"srcLines\":2,\"d3\":{\"worst\":-1,\"pulse\":false,\"edge\":\"#ff8c1a\",\"dots\":[\"#2ecc71\",\"#2ecc71\",\"#2ecc71\",\"#2ecc71\",\"#2ecc71\",\"#666666\",\"#666666\",\"#666666\",\"#2ecc71\",\"#2ecc71\",\"#ff8c1a\",\"#666666\",\"#666666\",\"#2ecc71\",\"#666666\"],\"bands\":1}}}"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_3위험_1024.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"onColor\":2,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",929,51,929],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.5,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":41,\"triangles\":5540},\"labels\":[],\"box\":[16,30,394,108],\"ms\":0.8},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"numsVis\":\"visible\",\"numsOut\":0,\"sndT\":\"소리 꺼짐꺼짐\",\"sndOver\":false,\"basisLines\":3,\"basisRows\":[1,0,1,2,1],\"selTab\":\"rgb(255, 255, 255) / rgba(255, 255, 255, 0.12)\",\"app\":{\"tab\":\"a\",\"t\":5400,\"line\":3,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400],\"kinds\":[28,17,13,4,3,1]},\"rect\":{\"#ban7\":[160,82,518,114],\"#ch7 .eye\":[30,88,138,113],\"#badge7\":[30,558,180,606],\"#ch7 h2\":[30,114,959,165],\".panel7\":[512,180,950,696],\".tabs7\":[525,193,937,229],\"#snd7\":[853,193,937,229],\"#ls7\":[525,235,665,275],\"#lsd7\":[673,235,920,275],\"#basis7\":[525,279,937,340],\"#a3d\":[525,344,937,460],\"#nums7\":[525,460,937,478],\"#chips7\":[525,482,937,576],\"#d28\":[525,576,937,664],\".hist7\":[525,664,937,683],\"#st7\":[44,308,478,314],\"#tSlider\":[30,280,492,308],\"#hw7\":null,\"#src7\":[30,704,950,748],\"#pgG\":null},\"banGap\":{\"eye\":22,\"h2\":0},\"ban\":\"위험 · 측정 91:00~91:09 · 지점 13 4.298 mm · 위험 경계 3.297 mm 넘음 · 관리도 규칙\",\"badgeT\":\"설명용 예시(모델 예측) · HGB 지점 0\",\"rng\":\"입력 학습 범위(입력의 최소~최대)와 출력 허용 범위(측정값 ±3σ)는 다르다i.\",\"help\":\"손잡이를 끌거나 ←⁠·→로 시간을 옮겨 보세요.\",\"hlim\":\"60초 표본 235칸에서 라인 상태가 65번 바뀌었다. 위험에 새로 들어간 것은 16번이다. 지연(늦춤)⁠·불감대(작은 흔들림 무시 폭) 없이 칸마다 바로 판정한다.\",\"th\":\"\",\"tips\":[\"그래서 같은 시점에 '학습 범위 안'과 '위험'이 함께 나올 수 있다.\",\"강건 표준편차는 튀는 값에 덜 흔들리게 중앙값으로 잰 흩어짐 폭이다. 오차는 측정값에서 목표값을 뺀 값이다.\",\"뒤 구간에 위험이 많은 원인은 해석 보류다.\",\"이 판정 규칙(A1)은 모델링 때 다른 규칙(R1)으로 바꾼 옛 정의다. 이 패널은 경보 성능을 주장하지 않는다.\"],\"banS\":\"위험 · 측정 91:00~09 · 지점 13 · 관리도 규칙\",\"beep\":null,\"tab\":\"경보 패널위험\",\"ls\":\"위험\",\"lsd\":\"라인 상태 = 9곳 중 가장 나쁜 곳슬라이더 90분 시점 · 값은 60~69초 뒤 실측\",\"basis\":\"판정: 관리도 규칙(AI 모델 판정 아님) · 10초 평균 · 값: 그 시점의 60~69초 뒤 실측 10초 평균주의 ±1σ⁠·경고 ±2σ는 설명용 기준, 위험은 학습 구간 허용 범위(±3σ) · σ = 학습 구간 1초 오차의 강건 표준편차(중앙값 기준)i\",\"sel\":\"지점 13 · 4.298 mm · 위험 경계 2.763~3.297 mm\",\"chips\":[\"지점 0정상\",\"지점 1정상\",\"지점 2주의\",\"지점 3정상\",\"지점 4주의\",\"지점 8정상\",\"지점 9정상\",\"지점 10경고\",\"지점 13위험\"],\"nums\":[581,602,623,645,666,687,709,730,751,773,794,815,837,858,879],\"d28\":\"학습 구간도 값 있는 139칸 중 59칸(42%)이 위험이었다. 학습 뒤 평가 구간은 80칸 중 68칸(85%)이 위험이었다i. 이 기준은 '평소와 다름'을 가리는 경보로 쓸 수 없다고 추정된다i.\",\"hist\":\"측정 91:00 주의→위험 나빠짐 · 지점 13\",\"snd\":\"경보음 꺼짐/false\",\"hrows\":null,\"hn\":-1,\"hdots\":0,\"srcLines\":2,\"d3\":{\"worst\":13,\"pulse\":false,\"edge\":\"#ff3b30\",\"dots\":[\"#2ecc71\",\"#2ecc71\",\"#f5c518\",\"#2ecc71\",\"#f5c518\",\"#666666\",\"#666666\",\"#666666\",\"#2ecc71\",\"#2ecc71\",\"#ff8c1a\",\"#666666\",\"#666666\",\"#ff3b30\",\"#666666\"],\"bands\":4}}}"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_값없음_1024.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",929,51,929],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.5,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":37,\"triangles\":5424},\"labels\":[],\"box\":[16,30,394,108],\"ms\":1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"numsVis\":\"visible\",\"numsOut\":0,\"sndT\":\"소리 꺼짐꺼짐\",\"sndOver\":false,\"basisLines\":3,\"basisRows\":[1,0,1,2,1],\"selTab\":\"rgb(255, 255, 255) / rgba(255, 255, 255, 0.12)\",\"app\":{\"tab\":\"a\",\"t\":8400,\"line\":null,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400],\"kinds\":[28,17,13,4,3,1]},\"rect\":{\"#ban7\":null,\"#ch7 .eye\":[30,88,138,113],\"#badge7\":[30,558,180,606],\"#ch7 h2\":[30,114,959,165],\".panel7\":[512,180,950,696],\".tabs7\":[525,193,937,229],\"#snd7\":[853,193,937,229],\"#ls7\":[525,235,665,275],\"#lsd7\":[673,235,928,275],\"#basis7\":[525,279,937,340],\"#a3d\":[525,344,937,460],\"#nums7\":[525,460,937,478],\"#chips7\":[525,482,937,576],\"#d28\":[525,576,937,664],\".hist7\":[525,664,937,683],\"#st7\":[44,308,478,314],\"#tSlider\":[30,280,492,308],\"#hw7\":null,\"#src7\":[30,704,950,748],\"#pgG\":null},\"banGap\":null,\"ban\":null,\"badgeT\":\"설명용 예시(모델 예측) · HGB 지점 0\",\"rng\":\"입력 학습 범위(입력의 최소~최대)와 출력 허용 범위(측정값 ±3σ)는 다르다i.\",\"help\":\"손잡이를 끌거나 ←⁠·→로 시간을 옮겨 보세요.\",\"hlim\":\"60초 표본 235칸에서 라인 상태가 65번 바뀌었다. 위험에 새로 들어간 것은 16번이다. 지연(늦춤)⁠·불감대(작은 흔들림 무시 폭) 없이 칸마다 바로 판정한다.\",\"th\":\"\",\"tips\":[\"그래서 같은 시점에 '학습 범위 안'과 '위험'이 함께 나올 수 있다.\",\"강건 표준편차는 튀는 값에 덜 흔들리게 중앙값으로 잰 흩어짐 폭이다. 오차는 측정값에서 목표값을 뺀 값이다.\",\"뒤 구간에 위험이 많은 원인은 해석 보류다.\",\"이 판정 규칙(A1)은 모델링 때 다른 규칙(R1)으로 바꾼 옛 정의다. 이 패널은 경보 성능을 주장하지 않는다.\"],\"banS\":null,\"beep\":null,\"tab\":\"경보 패널값 없음\",\"ls\":\"값 없음\",\"lsd\":\"라인 상태 = 9곳 중 가장 나쁜 곳슬라이더 140분 시점 · 값은 60~69초 뒤 실측\",\"basis\":\"판정: 관리도 규칙(AI 모델 판정 아님) · 10초 평균 · 값: 그 시점의 60~69초 뒤 실측 10초 평균주의 ±1σ⁠·경고 ±2σ는 설명용 기준, 위험은 학습 구간 허용 범위(±3σ) · σ = 학습 구간 1초 오차의 강건 표준편차(중앙값 기준)i\",\"sel\":null,\"chips\":[\"지점 0값 없음\",\"지점 1값 없음\",\"지점 2값 없음\",\"지점 3값 없음\",\"지점 4값 없음\",\"지점 8값 없음\",\"지점 9값 없음\",\"지점 10값 없음\",\"지점 13값 없음\"],\"nums\":[581,602,623,645,666,687,709,730,751,773,794,815,837,858,879],\"d28\":\"학습 구간도 값 있는 139칸 중 59칸(42%)이 위험이었다. 학습 뒤 평가 구간은 80칸 중 68칸(85%)이 위험이었다i. 이 기준은 '평소와 다름'을 가리는 경보로 쓸 수 없다고 추정된다i.\",\"hist\":\"측정 141:00 주의→값 없음 · 값 없음\",\"snd\":\"경보음 꺼짐/false\",\"hrows\":null,\"hn\":-1,\"hdots\":0,\"srcLines\":2,\"d3\":{\"worst\":-1,\"pulse\":false,\"edge\":\"#ffffff\",\"dots\":[\"ring\",\"ring\",\"ring\",\"ring\",\"ring\",\"#666666\",\"#666666\",\"#666666\",\"ring\",\"ring\",\"ring\",\"#666666\",\"#666666\",\"ring\",\"#666666\"],\"bands\":0}}}"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_지점고름_1024.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"onColor\":2,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",929,51,929],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.5,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":41,\"triangles\":5540},\"labels\":[],\"box\":[16,30,394,108],\"ms\":1.2},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"numsVis\":\"visible\",\"numsOut\":0,\"sndT\":\"소리 꺼짐꺼짐\",\"sndOver\":false,\"basisLines\":3,\"basisRows\":[1,0,1,2,1],\"selTab\":\"rgb(255, 255, 255) / rgba(255, 255, 255, 0.12)\",\"app\":{\"tab\":\"a\",\"t\":5400,\"line\":3,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400],\"kinds\":[28,17,13,4,3,1]},\"rect\":{\"#ban7\":[160,82,518,114],\"#ch7 .eye\":[30,88,138,113],\"#badge7\":[30,558,180,606],\"#ch7 h2\":[30,114,959,165],\".panel7\":[512,180,950,696],\".tabs7\":[525,193,937,229],\"#snd7\":[853,193,937,229],\"#ls7\":[525,235,665,275],\"#lsd7\":[673,235,920,275],\"#basis7\":[525,279,937,340],\"#a3d\":[525,344,937,460],\"#nums7\":[525,460,937,478],\"#chips7\":[525,482,937,576],\"#d28\":[525,576,937,664],\".hist7\":[525,664,937,683],\"#st7\":[44,308,478,314],\"#tSlider\":[30,280,492,308],\"#hw7\":null,\"#src7\":[30,704,950,748],\"#pgG\":null},\"banGap\":{\"eye\":22,\"h2\":0},\"ban\":\"위험 · 측정 91:00~91:09 · 지점 13 4.298 mm · 위험 경계 3.297 mm 넘음 · 관리도 규칙\",\"badgeT\":\"설명용 예시(모델 예측) · HGB 지점 0\",\"rng\":\"입력 학습 범위(입력의 최소~최대)와 출력 허용 범위(측정값 ±3σ)는 다르다i.\",\"help\":\"손잡이를 끌거나 ←⁠·→로 시간을 옮겨 보세요.\",\"hlim\":\"60초 표본 235칸에서 라인 상태가 65번 바뀌었다. 위험에 새로 들어간 것은 16번이다. 지연(늦춤)⁠·불감대(작은 흔들림 무시 폭) 없이 칸마다 바로 판정한다.\",\"th\":\"\",\"tips\":[\"그래서 같은 시점에 '학습 범위 안'과 '위험'이 함께 나올 수 있다.\",\"강건 표준편차는 튀는 값에 덜 흔들리게 중앙값으로 잰 흩어짐 폭이다. 오차는 측정값에서 목표값을 뺀 값이다.\",\"뒤 구간에 위험이 많은 원인은 해석 보류다.\",\"이 판정 규칙(A1)은 모델링 때 다른 규칙(R1)으로 바꾼 옛 정의다. 이 패널은 경보 성능을 주장하지 않는다.\"],\"banS\":\"위험 · 측정 91:00~09 · 지점 13 · 관리도 규칙\",\"beep\":null,\"tab\":\"경보 패널위험\",\"ls\":\"위험\",\"lsd\":\"라인 상태 = 9곳 중 가장 나쁜 곳슬라이더 90분 시점 · 값은 60~69초 뒤 실측\",\"basis\":\"판정: 관리도 규칙(AI 모델 판정 아님) · 10초 평균 · 값: 그 시점의 60~69초 뒤 실측 10초 평균주의 ±1σ⁠·경고 ±2σ는 설명용 기준, 위험은 학습 구간 허용 범위(±3σ) · σ = 학습 구간 1초 오차의 강건 표준편차(중앙값 기준)i\",\"sel\":\"지점 10 · 7.700 mm · 위험 경계 7.633~8.167 mm\",\"chips\":[\"지점 0정상\",\"지점 1정상\",\"지점 2주의\",\"지점 3정상\",\"지점 4주의\",\"지점 8정상\",\"지점 9정상\",\"지점 10경고 [고름]\",\"지점 13위험\"],\"nums\":[581,602,623,645,666,687,709,730,751,773,794,815,837,858,879],\"d28\":\"학습 구간도 값 있는 139칸 중 59칸(42%)이 위험이었다. 학습 뒤 평가 구간은 80칸 중 68칸(85%)이 위험이었다i. 이 기준은 '평소와 다름'을 가리는 경보로 쓸 수 없다고 추정된다i.\",\"hist\":\"측정 91:00 주의→위험 나빠짐 · 지점 13\",\"snd\":\"경보음 꺼짐/false\",\"hrows\":null,\"hn\":-1,\"hdots\":0,\"srcLines\":2,\"d3\":{\"worst\":13,\"pulse\":false,\"edge\":\"#ff3b30\",\"dots\":[\"#2ecc71\",\"#2ecc71\",\"#f5c518\",\"#2ecc71\",\"#f5c518\",\"#666666\",\"#666666\",\"#666666\",\"#2ecc71\",\"#2ecc71\",\"#ff8c1a\",\"#666666\",\"#666666\",\"#ff3b30\",\"#666666\"],\"bands\":4}}}"
+  },
+  {
+   "job": "up4_07_해보기_경보탭_이력서랍_1024.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"onColor\":2,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",929,51,929],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.5,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":1,\"triangles\":12},\"labels\":[],\"box\":[-1397,-726,null,null]},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.note#hcap:14\":1,\"th.r:14\":2,\"th:14\":2,\"td.r:14\":40,\"td:14\":40,\"p.note#hnote:14\":1,\"p.note#hlim:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"al\":{\"numsVis\":\"hidden\",\"numsOut\":0,\"sndT\":\"소리 꺼짐꺼짐\",\"sndOver\":false,\"basisLines\":3,\"basisRows\":[1,0,1,2,1],\"selTab\":\"rgb(255, 255, 255) / rgba(255, 255, 255, 0.12)\",\"app\":{\"tab\":\"a\",\"t\":5400,\"line\":3,\"snd\":false,\"ac\":null,\"beeps\":[],\"seq\":[4680,4740,5280,5400],\"kinds\":[28,17,13,4,3,1]},\"rect\":{\"#ban7\":[160,82,518,114],\"#ch7 .eye\":[30,88,138,113],\"#badge7\":[30,558,180,606],\"#ch7 h2\":[30,114,959,165],\".panel7\":[512,180,950,696],\".tabs7\":[525,193,937,229],\"#snd7\":[853,193,937,229],\"#ls7\":[525,235,665,275],\"#lsd7\":[673,235,920,275],\"#basis7\":[525,279,937,340],\"#a3d\":[525,344,937,460],\"#nums7\":[525,460,937,478],\"#chips7\":[525,482,937,576],\"#d28\":[525,576,937,664],\".hist7\":[525,664,937,683],\"#st7\":[44,308,478,314],\"#tSlider\":[30,280,492,308],\"#hw7\":[513,237,949,695],\"#src7\":[30,704,950,748],\"#pgG\":null},\"banGap\":{\"eye\":22,\"h2\":0},\"ban\":\"위험 · 측정 91:00~91:09 · 지점 13 4.298 mm · 위험 경계 3.297 mm 넘음 · 관리도 규칙\",\"badgeT\":\"설명용 예시(모델 예측) · HGB 지점 0\",\"rng\":\"입력 학습 범위(입력의 최소~최대)와 출력 허용 범위(측정값 ±3σ)는 다르다i.\",\"help\":\"손잡이를 끌거나 ←⁠·→로 시간을 옮겨 보세요.\",\"hlim\":\"60초 표본 235칸에서 라인 상태가 65번 바뀌었다. 위험에 새로 들어간 것은 16번이다. 지연(늦춤)⁠·불감대(작은 흔들림 무시 폭) 없이 칸마다 바로 판정한다.\",\"th\":\"측정 시작(분:초)|바뀜|구분|가장 나쁜 지점\",\"tips\":[\"그래서 같은 시점에 '학습 범위 안'과 '위험'이 함께 나올 수 있다.\",\"강건 표준편차는 튀는 값에 덜 흔들리게 중앙값으로 잰 흩어짐 폭이다. 오차는 측정값에서 목표값을 뺀 값이다.\",\"뒤 구간에 위험이 많은 원인은 해석 보류다.\",\"이 판정 규칙(A1)은 모델링 때 다른 규칙(R1)으로 바꾼 옛 정의다. 이 패널은 경보 성능을 주장하지 않는다.\"],\"banS\":\"위험 · 측정 91:00~09 · 지점 13 · 관리도 규칙\",\"beep\":null,\"tab\":\"경보 패널위험\",\"ls\":\"위험\",\"lsd\":\"라인 상태 = 9곳 중 가장 나쁜 곳슬라이더 90분 시점 · 값은 60~69초 뒤 실측\",\"basis\":\"판정: 관리도 규칙(AI 모델 판정 아님) · 10초 평균 · 값: 그 시점의 60~69초 뒤 실측 10초 평균주의 ±1σ⁠·경고 ±2σ는 설명용 기준, 위험은 학습 구간 허용 범위(±3σ) · σ = 학습 구간 1초 오차의 강건 표준편차(중앙값 기준)i\",\"sel\":\"지점 13 · 4.298 mm · 위험 경계 2.763~3.297 mm\",\"chips\":[\"지점 0정상\",\"지점 1정상\",\"지점 2주의\",\"지점 3정상\",\"지점 4주의\",\"지점 8정상\",\"지점 9정상\",\"지점 10경고\",\"지점 13위험\"],\"nums\":[525,525,525,525,525,525,525,525,525,525,525,525,525,525,525],\"d28\":\"학습 구간도 값 있는 139칸 중 59칸(42%)이 위험이었다. 학습 뒤 평가 구간은 80칸 중 68칸(85%)이 위험이었다i. 이 기준은 '평소와 다름'을 가리는 경보로 쓸 수 없다고 추정된다i.\",\"hist\":\"측정 91:00 주의→위험 나빠짐 · 지점 13\",\"snd\":\"경보음 꺼짐/false\",\"hrows\":[\"측정 시작(분:초)바뀜구분가장 나쁜 지점\",\"91:00주의 → 위험나빠짐13 [지금]\",\"90:00경고 → 주의나아짐10\",\"89:00주의 → 경고나빠짐10\"],\"hn\":20,\"hdots\":20,\"srcLines\":2,\"d3\":{\"worst\":13,\"pulse\":false,\"edge\":\"#ff3b30\",\"dots\":[\"#2ecc71\",\"#2ecc71\",\"#f5c518\",\"#2ecc71\",\"#f5c518\",\"#666666\",\"#666666\",\"#666666\",\"#2ecc71\",\"#2ecc71\",\"#ff8c1a\",\"#666666\",\"#666666\",\"#ff3b30\",\"#666666\"],\"bands\":4}}}"
+  }
+ ]
+}

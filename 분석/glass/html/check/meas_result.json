@@ -1,0 +1,34 @@
+{
+ "errors": [
+  {
+   "job": "t_a_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "t_a_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "t_a_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "t_a_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/%EC%9D%B4%EA%B1%B4%EC%97%B4/Desktop/agent/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  }
+ ],
+ "results": [
+  {
+   "job": "t_a_1280.png",
+   "js": "{\".pa7\":[657,280,1189,715],\".row7\":[657,280,1189,320],\"#basis7\":[657,326,1189,387],\"#a3d\":[657,393,1189,510],\"#chips7\":[657,536,1189,630],\"#d28\":[657,634,1189,694],\".hist7\":[657,696,1189,715],\".l7\":[30,219,620,722],\"#rng7\":[30,700,620,722],\"#ban7\":[185,104,850,140],\"px\":[308,330,351],\"rsmallMax\":[692,61]}"
+  },
+  {
+   "job": "t_a_1024.png",
+   "js": "{\".pa7\":[525,235,937,689],\".row7\":[525,235,937,275],\"#basis7\":[525,279,937,360],\"#a3d\":[525,364,937,486],\"#chips7\":[525,510,937,604],\"#d28\":[525,606,937,668],\".hist7\":[525,670,937,689],\".l7\":[30,180,492,696],\"#rng7\":[30,674,492,696],\"#ban7\":[160,82,518,114],\"px\":[249,271,294],\"rsmallMax\":[647,0]}"
+  }
+ ]
+}

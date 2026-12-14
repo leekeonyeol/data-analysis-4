@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>유리 판 측정값 60초 뒤 예측 — 가상의 디스플레이 유리 기판 공장</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- 문장은 content.js, 숫자는 glass_data.js에서 app.js가 채운다. 이 파일에는 틀만 둔다 -->
+<header id="hd">
+  <a class="logo" href="#1"><span class="lg-l"></span><span class="lg-s"></span></a>
+  <nav class="gnb" aria-label="장 메뉴"></nav>
+  <button type="button" id="autoBtn" class="auto-btn" aria-pressed="false">자동 재생</button>
+</header>
+<nav class="quick" aria-label="장 이동"></nav>
+<div class="pager" id="pager" aria-hidden="true"><span class="cur">01</span><span class="bar"><i></i></span><span class="tot">07</span></div>
+<div id="tip" role="tooltip" hidden></div>
+
+<main id="wrap">
+
+<section class="ch" id="ch1">
+  <div class="stage" data-mode="intro"></div>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="fit">
+    <div class="intro-txt">
+      <p class="eye fx"></p>
+      <h1 class="fx"></h1>
+      <p class="sub1 fx"></p>
+      <ul class="facts fx"></ul>
+      <div class="btns fx">
+        <button type="button" class="btn" id="introAuto">자동 재생</button>
+        <button type="button" class="btn" data-go="2">02장으로</button>
+      </div>
+    </div>
+    <p class="intro-src src"></p>
+  </div>
+</section>
+
+<section class="ch" id="ch2">
+  <div class="stage" data-mode="site"></div>
+  <div class="fit">
+    <div class="top-c"><p class="eye fx"></p><h2 class="fx"></h2></div>
+    <div class="tabs fx" role="tablist" id="zoneTabs" aria-label="구역"></div>
+    <p class="lead2 fx" id="lead2"></p>
+    <div class="info card2 fx" id="zoneInfo" aria-live="polite"></div>
+    <div class="row-b zoom">
+      <button type="button" class="circ" data-zoom="-1" aria-label="확대">+</button>
+      <button type="button" class="circ" data-zoom="1" aria-label="축소">−</button>
+      <button type="button" class="btn" id="ovBtn">전체 보기</button>
+      <span class="hint" id="help2"></span>
+    </div>
+  </div>
+</section>
+
+<section class="ch c3d" id="ch3">
+  <div class="fit">
+    <div class="top-c"><p class="eye fx"></p><h2 class="fx"></h2></div>
+    <div class="tabs pm fx" role="tablist" id="modTabs" aria-label="설비"></div>
+    <div class="cell"><div class="stage" data-mode="plant"></div><p class="tag"></p><p class="hint cell-hint" id="help3"></p></div>
+    <svg class="conn" aria-hidden="true"><line/><circle r="3"/></svg>
+    <div class="info fx" id="modInfo" aria-live="polite"></div>
+    <div class="row-b">
+      <button type="button" class="btn" id="btnExplode"></button>
+      <button type="button" class="btn" id="btnAssemble"></button>
+      <button type="button" class="btn" id="btnFlow" aria-pressed="true"></button>
+      <button type="button" class="circ" data-zoom="-1" aria-label="확대">+</button>
+      <button type="button" class="circ" data-zoom="1" aria-label="축소">−</button>
+    </div>
+  </div>
+</section>
+
+<section class="ch c3d" id="ch4">
+  <div class="fit">
+    <div class="top-c"><p class="eye fx"></p><h2 class="fx"></h2></div>
+    <div class="tabs pm dense fx" role="tablist" id="flowTabs" aria-label="흐름 단계"></div>
+    <div class="cell"><div class="stage" data-mode="flow"></div><p class="tag"></p><p class="hint cell-hint" id="help4"></p></div>
+    <svg class="conn" aria-hidden="true"><line/><circle r="3"/></svg>
+    <div class="info fx" id="flowInfo" aria-live="polite"></div>
+    <div class="row-b">
+      <button type="button" class="btn sm" data-step="-1" aria-label="이전 단계">←</button>
+      <button type="button" class="btn sm" data-step="1" aria-label="다음 단계">→</button>
+      <button type="button" class="circ" data-zoom="-1" aria-label="확대">+</button>
+      <button type="button" class="circ" data-zoom="1" aria-label="축소">−</button>
+    </div>
+  </div>
+</section>
+
+<section class="ch c3d" id="ch5">
+  <div class="fit">
+    <div class="top-c"><p class="eye fx"></p><h2 class="fx"></h2></div>
+    <div class="tabs pm fx" role="tablist" id="learnTabs" aria-label="학습 단계"></div>
+    <div class="cell"><div class="stage" data-mode="learn"></div><p class="tag"></p><p class="hint cell-hint" id="help5"></p></div>
+    <div class="under" id="under5"></div>
+    <svg class="conn" aria-hidden="true"><line/><circle r="3"/></svg>
+    <div class="info fx" id="learnInfo" aria-live="polite"></div>
+    <div class="row-b">
+      <button type="button" class="btn sm" data-step="-1" aria-label="이전 단계">←</button>
+      <button type="button" class="btn sm" data-step="1" aria-label="다음 단계">→</button>
+      <button type="button" class="circ" data-zoom="-1" aria-label="확대">+</button>
+      <button type="button" class="circ" data-zoom="1" aria-label="축소">−</button>
+      <span class="lanes" id="lanes5" hidden></span>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="ch6">
+  <div class="fit" data-scroll>
+    <div class="top-l"><p class="eye fx"></p><h2 class="fx"></h2></div>
+    <div class="m6">
+      <div class="pts6"><div id="pts6" role="tablist" aria-label="측정 지점"></div><p class="note" id="excl6"></p><p class="hint" id="help6"></p></div>
+      <div class="b3d" id="b3d"><div class="stage" data-mode="pred"></div><p class="tag" id="tag6"></p><p class="hint b3d-hint" id="help6b"></p></div>
+      <div class="tl6"><p class="key6"><b id="key6"></b> <span id="key6s"></span></p><p class="note" id="ttl6"></p><svg id="tl6" role="img"></svg><p class="note" id="cond6"></p><p class="note" id="drop6"></p></div>
+      <div class="info p6" id="p6" aria-live="polite"></div>
+    </div>
+    <button type="button" class="hd6" id="hd6" aria-expanded="false"><b id="hd6t"></b><i aria-hidden="true">▲</i><span id="hd6s"></span></button>
+    <div class="dw6" id="dw6" hidden>
+      <button type="button" class="btn sm" id="dw6x">닫기</button>
+      <p class="note" id="th6"></p>
+      <div class="tw"><table id="tb6"></table></div>
+      <button type="button" class="more6" id="more6" aria-expanded="false">자세히</button>
+      <p class="note" id="lim6"></p>
+      <p class="src" id="src6d"></p>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="ch7">
+  <div class="fit" data-scroll>
+    <div class="top-l"><p class="eye fx"></p><h2 class="fx"></h2></div>
+    <div class="ban7" id="ban7" role="alert" hidden><span class="ic" id="ban7i"></span><span class="bt" id="ban7t"></span><span class="bs" id="ban7s"></span><span class="beep7" id="beep7" hidden></span></div>
+    <div class="l7">
+      <p class="lead7" id="lead7"></p>
+      <div class="sl7">
+        <div class="sl7h"><label for="tSlider" id="sl7n"></label><b id="sl7v"></b></div>
+        <div class="band7" id="band7" aria-hidden="true"></div>
+        <input type="range" id="tSlider" min="0" step="1">
+        <div class="st7" id="st7" aria-hidden="true"></div>
+        <div class="bandn7" id="bandn7"></div>
+        <p class="hint" id="help7"></p>
+      </div>
+      <dl class="res7" id="res7">
+        <div class="r-main"><dt id="r1n"></dt><dd><b id="rOut"></b><span id="rOutU"></span> <span class="state" id="rChip"></span><p class="note" id="r1x"></p></dd></div>
+        <div><dt id="r2n"></dt><dd id="rGrp"></dd></div>
+        <div><dt id="r3n"></dt><dd><span id="rPart"></span><p class="note" id="r3x"></p></dd></div>
+        <div class="r-small"><dt><span id="r4n"></span><span class="badge7" id="badge7"></span></dt><dd><span id="rPred"></span>&nbsp;<span id="rBase"></span><p class="note" id="rTail"></p><p class="note" id="r4x"></p></dd></div>
+      </dl>
+      <p class="note rng7" id="rng7"></p>
+    </div>
+    <div class="panel7">
+      <div class="tabs7">
+        <div class="tl7" role="tablist" aria-label="오른쪽 판"><button type="button" role="tab" id="tabA" aria-selected="false" aria-controls="pgA"><span id="tabAt"></span><span class="tchip" id="tabChip"></span></button><button type="button" role="tab" id="tabG" aria-selected="true" aria-controls="pgG"></button></div>
+        <button type="button" class="snd7" id="snd7" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path class="wv" d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="mx" d="M16 9l6 6M22 9l-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sl" id="snd7t"></span><span class="ss" id="snd7s"></span></button><span class="sr7" id="beepL" aria-live="polite"></span>
+      </div>
+      <div class="pg7" id="pgG" role="tabpanel">
+        <p class="key6"><b id="gAt"></b></p><svg id="gA" role="img"></svg><p class="note" id="gAx"></p><p class="note" id="gAn"></p>
+        <p class="key6"><b id="gBt"></b></p><svg id="gB" role="img"></svg><p class="note" id="gBn"></p>
+      </div>
+      <div class="pa7" id="pgA" role="tabpanel" hidden>
+        <div class="row7"><div class="ls7" id="ls7" aria-live="polite"></div><p class="lsd7" id="lsd7"></p></div>
+        <p class="basis7" id="basis7"></p>
+        <div class="a3d" id="a3d"><div class="stage" data-mode="alarm"></div><p class="sel7" id="sel7"></p></div>
+        <div class="nums7" id="nums7" aria-hidden="true"></div>
+        <div class="chips7" id="chips7"></div>
+        <p class="d28" id="d28"></p>
+        <div class="hist7"><span id="hist1"></span><button type="button" id="histBtn" aria-expanded="false"></button></div>
+      </div>
+      <div class="hw7" id="hw7" hidden>
+        <button type="button" class="btn sm" id="hw7x">닫기</button>
+        <p class="note" id="hcap"></p><svg id="hdots" role="img"></svg>
+        <div class="tw"><table id="htb"></table></div>
+        <p class="note" id="hnote"></p><p class="note" id="hlim"></p>
+      </div>
+    </div>
+    <p class="src foot7" id="src7"></p>
+  </div>
+  <pre id="check" hidden></pre>
+</section>
+
+</main>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="glass_data.js"></script>
+<script src="content.js"></script>
+<script src="scene.js"></script>
+<script src="scene_plant.js"></script>
+<script src="scene_data.js"></script>
+<script src="scene_alarm.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

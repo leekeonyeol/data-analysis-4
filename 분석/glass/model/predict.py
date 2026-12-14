@@ -38,7 +38,7 @@ def run_history(history, bundles=None):
     for k, b in pts.items():
         out[f"pred_point{k}"] = b["model"].predict(X[b["features"]])
     out["n_out"] = ((h < ae["train_lo"][cols]) | (h > ae["train_hi"][cols])).sum(axis=1)
-    err = recon_error(ae["ae"], ((h - ae["mu"]) / ae["sd"]).to_numpy())
+    err = recon_error(ae["ae"], ((h - ae["mu"]) / ae["sd"]).clip(-10, 10).to_numpy())   # Q10′: final.py와 같은 z ±10 자르기(sd 하한은 저장값에 반영됨)
     out["recon_error"] = err
     out["ae_flag"] = run_flag(err > ae["threshold"], ae["run"])
     return out
