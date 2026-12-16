@@ -1,0 +1,16 @@
+{
+ "port": 9367,
+ "base": "file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html",
+ "out_dir": "C:\\Users\\PC2505\\Desktop\\agent\\data-analysis-4\\분석\\glass\\html\\cap",
+ "errors_out": "../check/result_v6_p7.json",
+ "jobs": [
+  {
+   "hash": "7&tab=a&t=5400",
+   "wait": 7000,
+   "w": 1024,
+   "h": 768,
+   "out": "v6_확인_7장_1024_t.png",
+   "js": "(function(){var p=document.querySelector(\".ch.in .panel7\");return JSON.stringify({sh:p.scrollHeight,ch:p.clientHeight,kids:[].map.call(p.children,function(c){var r=c.getBoundingClientRect();return [c.className||c.id||c.tagName,Math.round(r.top),Math.round(r.height)]}),pb:Math.round(p.getBoundingClientRect().bottom)})})()"
+  }
+ ]
+}

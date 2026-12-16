@@ -1,0 +1,45 @@
+{
+ "errors": [],
+ "results": [
+  {
+   "job": "v6_rm_3장_a.png",
+   "js": "{\"rm\":true,\"mv\":\"true\",\"txt\":\"움직임 끄기\"}"
+  },
+  {
+   "job": "v6_rm_3장_b.png",
+   "js": "{\"rm\":true,\"mv\":\"true\",\"txt\":\"움직임 끄기\"}"
+  },
+  {
+   "job": "v6_rm_4장_a.png",
+   "js": "{\"rm\":true,\"mv\":\"true\",\"txt\":\"움직임 끄기\"}"
+  },
+  {
+   "job": "v6_rm_4장_b.png",
+   "js": "{\"rm\":true,\"mv\":\"true\",\"txt\":\"움직임 끄기\"}"
+  },
+  {
+   "job": "v6_rm_2장_a.png",
+   "js": "{\"rm\":true,\"mv\":\"true\",\"txt\":\"움직임 끄기\"}"
+  },
+  {
+   "job": "v6_rm_2장_b.png",
+   "js": "{\"rm\":true,\"mv\":\"true\",\"txt\":\"움직임 끄기\"}"
+  },
+  {
+   "job": "v6_rm_3장_끔_a.png",
+   "js": "{\"rm\":true,\"mv\":\"false\",\"txt\":\"움직임 켜기\"}"
+  },
+  {
+   "job": "v6_rm_3장_끔_b.png",
+   "js": "{\"rm\":true,\"mv\":\"false\",\"txt\":\"움직임 켜기\"}"
+  },
+  {
+   "job": "v6_rm_4장_끔_a.png",
+   "js": "{\"rm\":true,\"mv\":\"false\",\"txt\":\"움직임 켜기\"}"
+  },
+  {
+   "job": "v6_rm_4장_끔_b.png",
+   "js": "{\"rm\":true,\"mv\":\"false\",\"txt\":\"움직임 켜기\"}"
+  }
+ ]
+}

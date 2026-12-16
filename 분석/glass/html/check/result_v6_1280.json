@@ -1,0 +1,1614 @@
+{
+ "errors": [
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&explode=1"
+  },
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&explode=1"
+  },
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&explode=1"
+  },
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&explode=1"
+  },
+  {
+   "job": "v6_01_인트로_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "v6_01_인트로_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "v6_01_인트로_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "v6_01_인트로_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "v6_01_인트로_비행03.5초_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=3.5"
+  },
+  {
+   "job": "v6_01_인트로_비행03.5초_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=3.5"
+  },
+  {
+   "job": "v6_01_인트로_비행03.5초_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=3.5"
+  },
+  {
+   "job": "v6_01_인트로_비행03.5초_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=3.5"
+  },
+  {
+   "job": "v6_01_인트로_비행06.5초_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=6.5"
+  },
+  {
+   "job": "v6_01_인트로_비행06.5초_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=6.5"
+  },
+  {
+   "job": "v6_01_인트로_비행06.5초_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=6.5"
+  },
+  {
+   "job": "v6_01_인트로_비행06.5초_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1&it=6.5"
+  },
+  {
+   "job": "2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2"
+  },
+  {
+   "job": "2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2"
+  },
+  {
+   "job": "2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2"
+  },
+  {
+   "job": "2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2"
+  },
+  {
+   "job": "v6_02_현장_구역1_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=1"
+  },
+  {
+   "job": "v6_02_현장_구역1_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=1"
+  },
+  {
+   "job": "v6_02_현장_구역1_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=1"
+  },
+  {
+   "job": "v6_02_현장_구역1_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=1"
+  },
+  {
+   "job": "v6_02_현장_구역2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2"
+  },
+  {
+   "job": "v6_02_현장_구역2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2"
+  },
+  {
+   "job": "v6_02_현장_구역2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2"
+  },
+  {
+   "job": "v6_02_현장_구역2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2"
+  },
+  {
+   "job": "v6_02_현장_구역3_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=3"
+  },
+  {
+   "job": "v6_02_현장_구역3_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=3"
+  },
+  {
+   "job": "v6_02_현장_구역3_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=3"
+  },
+  {
+   "job": "v6_02_현장_구역3_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=3"
+  },
+  {
+   "job": "v6_02_현장_구역4_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=4"
+  },
+  {
+   "job": "v6_02_현장_구역4_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=4"
+  },
+  {
+   "job": "v6_02_현장_구역4_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=4"
+  },
+  {
+   "job": "v6_02_현장_구역4_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=4"
+  },
+  {
+   "job": "v6_02_현장_구역5_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=5"
+  },
+  {
+   "job": "v6_02_현장_구역5_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=5"
+  },
+  {
+   "job": "v6_02_현장_구역5_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=5"
+  },
+  {
+   "job": "v6_02_현장_구역5_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=5"
+  },
+  {
+   "job": "v6_02_현장_구역6_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6"
+  },
+  {
+   "job": "v6_02_현장_구역6_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6"
+  },
+  {
+   "job": "v6_02_현장_구역6_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6"
+  },
+  {
+   "job": "v6_02_현장_구역6_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6"
+  },
+  {
+   "job": "v6_02_현장_구역7_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=7"
+  },
+  {
+   "job": "v6_02_현장_구역7_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=7"
+  },
+  {
+   "job": "v6_02_현장_구역7_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=7"
+  },
+  {
+   "job": "v6_02_현장_구역7_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=7"
+  },
+  {
+   "job": "v6_02_운영_주의_구역2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2&ops=1&ot=30"
+  },
+  {
+   "job": "v6_02_운영_주의_구역2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2&ops=1&ot=30"
+  },
+  {
+   "job": "v6_02_운영_주의_구역2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2&ops=1&ot=30"
+  },
+  {
+   "job": "v6_02_운영_주의_구역2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2&ops=1&ot=30"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역6_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역6_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역6_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역6_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역7_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=7&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역7_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=7&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역7_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=7&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역7_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=7&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역1_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=1&ops=2&ot=30"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역1_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=1&ops=2&ot=30"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역1_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=1&ops=2&ot=30"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역1_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=1&ops=2&ot=30"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역5_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=5&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역5_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=5&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역5_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=5&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역5_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=5&ops=2&ot=40"
+  },
+  {
+   "job": "v6_02_작업자1_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=1"
+  },
+  {
+   "job": "v6_02_작업자1_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=1"
+  },
+  {
+   "job": "v6_02_작업자1_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=1"
+  },
+  {
+   "job": "v6_02_작업자1_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=1"
+  },
+  {
+   "job": "v6_02_작업자2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=2"
+  },
+  {
+   "job": "v6_02_작업자2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=2"
+  },
+  {
+   "job": "v6_02_작업자2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=2"
+  },
+  {
+   "job": "v6_02_작업자2_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=2"
+  },
+  {
+   "job": "v6_02_작업자3_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=3"
+  },
+  {
+   "job": "v6_02_작업자3_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=3"
+  },
+  {
+   "job": "v6_02_작업자3_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=3"
+  },
+  {
+   "job": "v6_02_작업자3_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=3"
+  },
+  {
+   "job": "v6_02_작업자4_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=4"
+  },
+  {
+   "job": "v6_02_작업자4_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=4"
+  },
+  {
+   "job": "v6_02_작업자4_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=4"
+  },
+  {
+   "job": "v6_02_작업자4_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=4"
+  },
+  {
+   "job": "v6_02_작업자5_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=5"
+  },
+  {
+   "job": "v6_02_작업자5_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=5"
+  },
+  {
+   "job": "v6_02_작업자5_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=5"
+  },
+  {
+   "job": "v6_02_작업자5_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=5"
+  },
+  {
+   "job": "v6_02_작업자6_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=6"
+  },
+  {
+   "job": "v6_02_작업자6_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=6"
+  },
+  {
+   "job": "v6_02_작업자6_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=6"
+  },
+  {
+   "job": "v6_02_작업자6_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&crew=6"
+  },
+  {
+   "job": "v6_02_작업자6_출동중_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2&ops=2&ot=12&crew=6"
+  },
+  {
+   "job": "v6_02_작업자6_출동중_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2&ops=2&ot=12&crew=6"
+  },
+  {
+   "job": "v6_02_작업자6_출동중_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2&ops=2&ot=12&crew=6"
+  },
+  {
+   "job": "v6_02_작업자6_출동중_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2&ops=2&ot=12&crew=6"
+  },
+  {
+   "job": "v6_02_현장_구역6_자세히_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&open=1"
+  },
+  {
+   "job": "v6_02_현장_구역6_자세히_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&open=1"
+  },
+  {
+   "job": "v6_02_현장_구역6_자세히_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&open=1"
+  },
+  {
+   "job": "v6_02_현장_구역6_자세히_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&open=1"
+  },
+  {
+   "job": "v6_02_판정따르기_0정상_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=4680&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_0정상_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=4680&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_0정상_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=4680&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_0정상_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=4680&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_1주의_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=4740&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_1주의_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=4740&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_1주의_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=4740&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_1주의_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=4740&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_2경고_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=5280&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_2경고_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=5280&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_2경고_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=5280&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_2경고_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=5280&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_3위험_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=5400&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_3위험_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=5400&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_3위험_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=5400&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_3위험_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=5400&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_값없음_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=8400&link=1"
+  },
+  {
+   "job": "v6_02_판정따르기_값없음_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=8400&link=1"
+  },
+  {
+   "job": "v6_02_판정따르기_값없음_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=8400&link=1"
+  },
+  {
+   "job": "v6_02_판정따르기_값없음_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=6&t=8400&link=1"
+  },
+  {
+   "job": "v6_02_판정따르기_시험구간_구역3보기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=3&t=12600&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_시험구간_구역3보기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=3&t=12600&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_시험구간_구역3보기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=3&t=12600&link=1&ot=40"
+  },
+  {
+   "job": "v6_02_판정따르기_시험구간_구역3보기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=3&t=12600&link=1&ot=40"
+  },
+  {
+   "job": "v6_03_설비_00전체_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3"
+  },
+  {
+   "job": "v6_03_설비_00전체_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3"
+  },
+  {
+   "job": "v6_03_설비_00전체_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3"
+  },
+  {
+   "job": "v6_03_설비_00전체_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3"
+  },
+  {
+   "job": "v6_03_설비_01원료투입_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=1"
+  },
+  {
+   "job": "v6_03_설비_01원료투입_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=1"
+  },
+  {
+   "job": "v6_03_설비_01원료투입_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=1"
+  },
+  {
+   "job": "v6_03_설비_01원료투입_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=1"
+  },
+  {
+   "job": "v6_03_설비_02용해로_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=2"
+  },
+  {
+   "job": "v6_03_설비_02용해로_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=2"
+  },
+  {
+   "job": "v6_03_설비_02용해로_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=2"
+  },
+  {
+   "job": "v6_03_설비_02용해로_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=2"
+  },
+  {
+   "job": "v6_03_설비_03청징조_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=3"
+  },
+  {
+   "job": "v6_03_설비_03청징조_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=3"
+  },
+  {
+   "job": "v6_03_설비_03청징조_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=3"
+  },
+  {
+   "job": "v6_03_설비_03청징조_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=3"
+  },
+  {
+   "job": "v6_03_설비_04교반조_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=4"
+  },
+  {
+   "job": "v6_03_설비_04교반조_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=4"
+  },
+  {
+   "job": "v6_03_설비_04교반조_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=4"
+  },
+  {
+   "job": "v6_03_설비_04교반조_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=4"
+  },
+  {
+   "job": "v6_03_설비_05성형부_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "v6_03_설비_05성형부_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "v6_03_설비_05성형부_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "v6_03_설비_05성형부_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "v6_03_설비_06측정_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=6"
+  },
+  {
+   "job": "v6_03_설비_06측정_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=6"
+  },
+  {
+   "job": "v6_03_설비_06측정_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=6"
+  },
+  {
+   "job": "v6_03_설비_06측정_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=6"
+  },
+  {
+   "job": "v6_03_설비_분해_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&explode=1"
+  },
+  {
+   "job": "v6_03_설비_분해_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&explode=1"
+  },
+  {
+   "job": "v6_03_설비_분해_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&explode=1"
+  },
+  {
+   "job": "v6_03_설비_분해_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&explode=1"
+  },
+  {
+   "job": "v6_03_설비_02용해로_자세히_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=2&open=1"
+  },
+  {
+   "job": "v6_03_설비_02용해로_자세히_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=2&open=1"
+  },
+  {
+   "job": "v6_03_설비_02용해로_자세히_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=2&open=1"
+  },
+  {
+   "job": "v6_03_설비_02용해로_자세히_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=2&open=1"
+  },
+  {
+   "job": "v6_04_흐름_수집_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "v6_04_흐름_수집_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "v6_04_흐름_수집_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "v6_04_흐름_수집_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "v6_04_흐름_04입력고르기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&flow=4"
+  },
+  {
+   "job": "v6_04_흐름_04입력고르기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&flow=4"
+  },
+  {
+   "job": "v6_04_흐름_04입력고르기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&flow=4"
+  },
+  {
+   "job": "v6_04_흐름_04입력고르기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&flow=4"
+  },
+  {
+   "job": "v6_04_흐름_08과거평균_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&flow=8"
+  },
+  {
+   "job": "v6_04_흐름_08과거평균_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&flow=8"
+  },
+  {
+   "job": "v6_04_흐름_08과거평균_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&flow=8"
+  },
+  {
+   "job": "v6_04_흐름_08과거평균_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&flow=8"
+  },
+  {
+   "job": "v6_04_흐름_설비_투입기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=feed"
+  },
+  {
+   "job": "v6_04_흐름_설비_투입기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=feed"
+  },
+  {
+   "job": "v6_04_흐름_설비_투입기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=feed"
+  },
+  {
+   "job": "v6_04_흐름_설비_투입기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=feed"
+  },
+  {
+   "job": "v6_04_흐름_설비_용해로_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=melt"
+  },
+  {
+   "job": "v6_04_흐름_설비_용해로_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=melt"
+  },
+  {
+   "job": "v6_04_흐름_설비_용해로_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=melt"
+  },
+  {
+   "job": "v6_04_흐름_설비_용해로_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=melt"
+  },
+  {
+   "job": "v6_04_흐름_설비_스캐너바_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=meas"
+  },
+  {
+   "job": "v6_04_흐름_설비_스캐너바_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=meas"
+  },
+  {
+   "job": "v6_04_흐름_설비_스캐너바_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=meas"
+  },
+  {
+   "job": "v6_04_흐름_설비_스캐너바_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=meas"
+  },
+  {
+   "job": "v6_04_흐름_설비_수집함_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=hub"
+  },
+  {
+   "job": "v6_04_흐름_설비_수집함_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=hub"
+  },
+  {
+   "job": "v6_04_흐름_설비_수집함_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=hub"
+  },
+  {
+   "job": "v6_04_흐름_설비_수집함_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4&eq=hub"
+  },
+  {
+   "job": "v6_05_학습_01입력_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5"
+  },
+  {
+   "job": "v6_05_학습_01입력_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5"
+  },
+  {
+   "job": "v6_05_학습_01입력_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5"
+  },
+  {
+   "job": "v6_05_학습_01입력_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5"
+  },
+  {
+   "job": "v6_05_학습_02나누기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=2"
+  },
+  {
+   "job": "v6_05_학습_02나누기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=2"
+  },
+  {
+   "job": "v6_05_학습_02나누기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=2"
+  },
+  {
+   "job": "v6_05_학습_02나누기_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=2"
+  },
+  {
+   "job": "v6_05_학습_03나란히_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=3"
+  },
+  {
+   "job": "v6_05_학습_03나란히_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=3"
+  },
+  {
+   "job": "v6_05_학습_03나란히_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=3"
+  },
+  {
+   "job": "v6_05_학습_03나란히_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=3"
+  },
+  {
+   "job": "v6_05_학습_04예측_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=4"
+  },
+  {
+   "job": "v6_05_학습_04예측_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=4"
+  },
+  {
+   "job": "v6_05_학습_04예측_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=4"
+  },
+  {
+   "job": "v6_05_학습_04예측_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=4"
+  },
+  {
+   "job": "v6_05_학습_05평가_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=5"
+  },
+  {
+   "job": "v6_05_학습_05평가_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=5"
+  },
+  {
+   "job": "v6_05_학습_05평가_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=5"
+  },
+  {
+   "job": "v6_05_학습_05평가_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=5"
+  },
+  {
+   "job": "v6_05_학습_06활용_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=6"
+  },
+  {
+   "job": "v6_05_학습_06활용_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=6"
+  },
+  {
+   "job": "v6_05_학습_06활용_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=6"
+  },
+  {
+   "job": "v6_05_학습_06활용_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#5&card=6"
+  },
+  {
+   "job": "v6_06_예측_지점0_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "v6_06_예측_지점0_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "v6_06_예측_지점0_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "v6_06_예측_지점0_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "v6_06_예측_지점9_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6&pt=9"
+  },
+  {
+   "job": "v6_06_예측_지점9_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6&pt=9"
+  },
+  {
+   "job": "v6_06_예측_지점9_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6&pt=9"
+  },
+  {
+   "job": "v6_06_예측_지점9_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6&pt=9"
+  },
+  {
+   "job": "v6_06_예측_학습범위와비교_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6&v=1"
+  },
+  {
+   "job": "v6_06_예측_학습범위와비교_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6&v=1"
+  },
+  {
+   "job": "v6_06_예측_학습범위와비교_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6&v=1"
+  },
+  {
+   "job": "v6_06_예측_학습범위와비교_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6&v=1"
+  },
+  {
+   "job": "v6_06_예측_서랍_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6&st=4&more=1"
+  },
+  {
+   "job": "v6_06_예측_서랍_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6&st=4&more=1"
+  },
+  {
+   "job": "v6_06_예측_서랍_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6&st=4&more=1"
+  },
+  {
+   "job": "v6_06_예측_서랍_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6&st=4&more=1"
+  },
+  {
+   "job": "v6_07_해보기_그래프탭_기본_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7"
+  },
+  {
+   "job": "v6_07_해보기_그래프탭_기본_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7"
+  },
+  {
+   "job": "v6_07_해보기_그래프탭_기본_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7"
+  },
+  {
+   "job": "v6_07_해보기_그래프탭_기본_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7"
+  },
+  {
+   "job": "v6_07_해보기_그래프탭_범위밖_배너_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=12600"
+  },
+  {
+   "job": "v6_07_해보기_그래프탭_범위밖_배너_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=12600"
+  },
+  {
+   "job": "v6_07_해보기_그래프탭_범위밖_배너_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=12600"
+  },
+  {
+   "job": "v6_07_해보기_그래프탭_범위밖_배너_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=12600"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_0정상_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4680"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_0정상_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4680"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_0정상_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4680"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_0정상_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4680"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_1주의_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4740"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_1주의_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4740"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_1주의_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4740"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_1주의_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=4740"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_2경고_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5280"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_2경고_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5280"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_2경고_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5280"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_2경고_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5280"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_3위험_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_3위험_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_3위험_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_3위험_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_값없음_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=8400"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_값없음_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=8400"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_값없음_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=8400"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_값없음_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=8400"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_지점고름_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400&sp=10"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_지점고름_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400&sp=10"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_지점고름_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400&sp=10"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_지점고름_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400&sp=10"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_이력서랍_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_이력서랍_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_이력서랍_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_이력서랍_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&t=5400&hist=1"
+  }
+ ],
+ "results": [
+  {
+   "job": "v6_01_인트로_1280.png",
+   "js": "{\"ch\":\"ch1\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:01 인트로 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"60초 뒤를 예측했지만직전 값이 더 정확했다\",610,132,610],\"s3\":{\"mode\":\"intro\",\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":338,\"triangles\":83556},\"labels\":[],\"box\":null,\"ms\":10.9},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.intro-src:14\":1},\"textMin\":14,\"small\":[]}"
+  },
+  {
+   "job": "v6_01_인트로_비행03.5초_1280.png",
+   "js": "{\"ch\":\"ch1\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:01 인트로 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"60초 뒤를 예측했지만직전 값이 더 정확했다\",610,132,610],\"s3\":{\"mode\":\"intro\",\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":338,\"triangles\":83556},\"labels\":[],\"box\":null,\"ms\":10.7},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.intro-src:14\":1},\"textMin\":14,\"small\":[]}"
+  },
+  {
+   "job": "v6_01_인트로_비행06.5초_1280.png",
+   "js": "{\"ch\":\"ch1\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:01 인트로 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"60초 뒤를 예측했지만직전 값이 더 정확했다\",610,132,610],\"s3\":{\"mode\":\"intro\",\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":338,\"triangles\":83556},\"labels\":[],\"box\":null,\"ms\":11.4},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.intro-src:14\":1},\"textMin\":14,\"small\":[]}"
+  },
+  {
+   "job": "2",
+   "js": "전체 보기 누름"
+  },
+  {
+   "job": "v6_02_현장_전체_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"서쪽에서 들어와 탑에서 판이 되고 남쪽으로 나간다\",62,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":215,\"th\":0.55,\"ph\":1},\"draw\":{\"calls\":342,\"triangles\":84313},\"labels\":[\"① 원료 투입\",\"② 용해로\",\"③ 청징조\",\"④ 교반조\",\"⑤ 성형부\",\"⑥ 성형 직후 측정\",\"⑦ 서냉·절단\"],\"box\":null,\"ms\":11.5},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":5,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":5,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.6,-83,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",1.57,12,38,-23],[\"meas\",\"walk\",1.77,17,29,-24],[\"post\",\"walk\",0.33,46,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"전체 · 부지 배치\",\"h3\":\"서쪽에서 들어와 탑에서 판이 되고 남쪽으로 나간다\",\"rows\":[\"배치서쪽 원료 → 고온동 위층 → 성형 탑 → 남쪽 후공정동.\",\"경계고열은 고온동 위층⁠·탑 위쪽, 청정은 후공정동 안.\",\"자료입력은 투입⁠·온도 36개, 정답은 측정 15곳.\",\"배치서쪽 원료 → 고온동 위층 → 성형 탑 → 남쪽 후공정동.\",\"경계고열은 고온동 위층⁠·탑 위쪽, 청정은 후공정동 안.\",\"자료입력은 투입⁠·온도 36개, 정답은 측정 15곳.\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 이동 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_현장_구역1_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"부지 서쪽 끝, 원료가 들어온다\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":70,\"th\":0.75,\"ph\":1.05},\"draw\":{\"calls\":229,\"triangles\":78497},\"labels\":[\"① 원료 투입\"],\"box\":null,\"ms\":7.7},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":0,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":0,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.42,-79,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.69,17,38,-24],[\"meas\",\"walk\",0.55,12,29,-24],[\"post\",\"walk\",0.06,41,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"구역 ① · 원료 구역\",\"h3\":\"부지 서쪽 끝, 원료가 들어온다\",\"rows\":[\"위치사일로(저장 통) 3기와 배합동, 지상 1층.\",\"경계가루가 날려 덮개 컨베이어로만 잇는다.\",\"동선원료는 승강기로 맨 위층에 오른다(예시).\",\"위치사일로(저장 통) 3기와 배합동, 지상 1층.\",\"경계가루가 날려 덮개 컨베이어로만 잇는다.\",\"동선원료는 승강기로 맨 위층에 오른다(예시).\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 이동 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_현장_구역2_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"고온동 맨 위층, 고열 구역의 시작\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":55,\"th\":0.45,\"ph\":1.1},\"draw\":{\"calls\":238,\"triangles\":78515},\"labels\":[\"② 용해로\"],\"box\":null,\"ms\":8.6},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":1,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":1,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.45,-80,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.85,16,38,-24],[\"meas\",\"walk\",0.69,13,29,-24],[\"post\",\"walk\",0.12,42,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"구역 ② · 고열 구역\",\"h3\":\"고온동 맨 위층, 고열 구역의 시작\",\"rows\":[\"위치고온동 맨 위층 서쪽, 층의 절반.\",\"경계노란 난간 안이 고열 구역, 감시는 난간 밖.\",\"동선녹은 유리는 동쪽 청징조로 흐른다.\",\"위치고온동 맨 위층 서쪽, 층의 절반.\",\"경계노란 난간 안이 고열 구역, 감시는 난간 밖.\",\"동선녹은 유리는 동쪽 청징조로 흐른다.\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 이동 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_현장_구역3_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"용해로와 교반조 사이, 누운 관\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":40,\"th\":0.4,\"ph\":1.15},\"draw\":{\"calls\":256,\"triangles\":78761},\"labels\":[\"③ 청징조\"],\"box\":null,\"ms\":8.7},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":2,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":2,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.43,-79,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.75,16,38,-24],[\"meas\",\"walk\",0.59,12,29,-24],[\"post\",\"walk\",0.08,41,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"구역 ③ · 고열 구역\",\"h3\":\"용해로와 교반조 사이, 누운 관\",\"rows\":[\"위치고온동 맨 위층 가운데.\",\"경계고열 구역 안. 전기로 데우는 관이라 난간 밖에서 살핀다(설명용).\",\"동선유리는 서에서 동으로 관 속을 지난다.\",\"위치고온동 맨 위층 가운데.\",\"경계고열 구역 안. 전기로 데우는 관이라 난간 밖에서 살핀다(설명용).\",\"동선유리는 서에서 동으로 관 속을 지난다.\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 이동 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_현장_구역4_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"고온동 동쪽 끝, 탑으로 넘긴다\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":35,\"th\":0.35,\"ph\":1.15},\"draw\":{\"calls\":254,\"triangles\":78645},\"labels\":[\"④ 교반조\"],\"box\":null,\"ms\":10.3},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":3,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":3,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.42,-79,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.67,17,38,-24],[\"meas\",\"walk\",0.53,12,29,-24],[\"post\",\"walk\",0.06,41,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"구역 ④ · 고열 구역\",\"h3\":\"고온동 동쪽 끝, 탑으로 넘긴다\",\"rows\":[\"위치고온동 맨 위층 동쪽 끝, 탑과 맞닿는다.\",\"경계고열 구역의 끝. 이송관이 벽을 지난다.\",\"동선유리는 같은 높이로 탑 꼭대기에 넘어간다.\",\"위치고온동 맨 위층 동쪽 끝, 탑과 맞닿는다.\",\"경계고열 구역의 끝. 이송관이 벽을 지난다.\",\"동선유리는 같은 높이로 탑 꼭대기에 넘어간다.\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 이동 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_현장_구역5_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"성형 탑 위쪽, 판이 생기는 층\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":45,\"th\":0.3,\"ph\":1.25},\"draw\":{\"calls\":295,\"triangles\":82929},\"labels\":[\"⑤ 성형부\"],\"box\":null,\"ms\":9.3},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":4,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":4,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.44,-79,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.8,16,38,-24],[\"meas\",\"walk\",0.64,13,29,-24],[\"post\",\"walk\",0.1,42,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"구역 ⑤ · 고열 구역\",\"h3\":\"성형 탑 위쪽, 판이 생기는 층\",\"rows\":[\"위치성형 탑 위쪽. 남쪽 발판에서 덮개 바깥을 점검한다.\",\"경계덮개 둘레가 고열 구역, 안은 직접 못 본다.\",\"동선판은 여기서부터 아래로만 내려간다.\",\"위치성형 탑 위쪽. 남쪽 발판에서 덮개 바깥을 점검한다.\",\"경계덮개 둘레가 고열 구역, 안은 직접 못 본다.\",\"동선판은 여기서부터 아래로만 내려간다.\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 이동 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_현장_구역6_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"성형부 바로 아래층, 정답이 나오는 자리\",62,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":35,\"th\":0.2,\"ph\":1.35},\"draw\":{\"calls\":293,\"triangles\":82925},\"labels\":[\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":9.7},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":5,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":5,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.43,-79,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.75,16,38,-24],[\"meas\",\"walk\",0.59,12,29,-24],[\"post\",\"walk\",0.08,41,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"구역 ⑥ · 계측 구역\",\"h3\":\"성형부 바로 아래층, 정답이 나오는 자리\",\"rows\":[\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\",\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 이동 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_현장_구역7_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"탑 아래에서 식히고, 자르고, 닦아 보낸다\",62,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":95,\"th\":0.45,\"ph\":1.2},\"draw\":{\"calls\":325,\"triangles\":83761},\"labels\":[\"⑦ 서냉·절단\",\"서냉로 · 분석 밖\",\"절단 · 분석 밖\",\"청정 구역 · 분석 밖\"],\"box\":null,\"ms\":10.8},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":6,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":6,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.42,-79,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.68,17,38,-24],[\"meas\",\"walk\",0.54,12,29,-24],[\"post\",\"walk\",0.06,41,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"구역 ⑦ · 서냉·후공정 · 분석 밖\",\"h3\":\"탑 아래에서 식히고, 자르고, 닦아 보낸다\",\"rows\":[\"서냉탑 안 아래쪽 서냉로에서 판을 천천히 식힌다.\",\"절단탑 맨 아래에서 금을 긋고 로봇이 떼어 낸다.\",\"청정판은 컨베이어로 면취⁠·세정⁠·검사⁠·포장을 지나 출하된다.\",\"서냉탑 안 아래쪽 서냉로에서 판을 천천히 식힌다.\",\"절단탑 맨 아래에서 금을 긋고 로봇이 떼어 낸다.\",\"청정판은 컨베이어로 면취⁠·세정⁠·검사⁠·포장을 지나 출하된다.\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 이동 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_운영_주의_구역2_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"고온동 맨 위층, 고열 구역의 시작\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":62,\"th\":0.45,\"ph\":1.1},\"draw\":{\"calls\":250,\"triangles\":78983},\"labels\":[\"② 용해로\"],\"box\":null,\"ms\":9.3},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":1,\"zone\":1,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기·감시창 확인 중\",\"이동 중\",\"측정값 재확인\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":1,\"zone\":1,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.67,-85,0,-19],[\"hot\",\"hold\",1,-39,45,-25],[\"form\",\"walk\",1.83,11,38,-22],[\"meas\",\"hold\",2,17,29,-23],[\"post\",\"walk\",0.68,52,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"주의예시 시나리오 · 실제 판정 아님② 용해로 · 온도 1 칸이 평소 범위를 벗어난 상황(가정)\",\"eye\":\"구역 ② · 고열 구역\",\"h3\":\"고온동 맨 위층, 고열 구역의 시작\",\"rows\":[\"위치고온동 맨 위층 서쪽, 층의 절반.\",\"경계노란 난간 안이 고열 구역, 감시는 난간 밖.\",\"동선녹은 유리는 동쪽 청징조로 흐른다.\",\"위치고온동 맨 위층 서쪽, 층의 절반.\",\"경계노란 난간 안이 고열 구역, 감시는 난간 밖.\",\"동선녹은 유리는 동쪽 청징조로 흐른다.\"],\"seg\":\"정상 가동 주의[고름] 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기·감시창 확인 중\",\"성형 담당: 이동 중\",\"계측 담당: 측정값 재확인\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역2_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"고온동 맨 위층, 고열 구역의 시작\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":62,\"th\":0.45,\"ph\":1.1},\"draw\":{\"calls\":256,\"triangles\":82207},\"labels\":[\"② 용해로\"],\"box\":null,\"ms\":9.5},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":2,\"zone\":1,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기·감시창 확인 중\",\"당김 롤 계기 확인\",\"측정값 재확인\",\"이동 중\",\"② 용해로 현장 점검 중\"],\"d3\":{\"mode\":2,\"zone\":1,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.05,-69,0,-19],[\"hot\",\"hold\",1,-39,45,-25],[\"form\",\"task\",7,13,29,-24],[\"meas\",\"hold\",2,17,29,-23],[\"post\",\"walk\",0.4,47,0,5],[\"crew\",\"hold\",7,-43,44,-24],[\"crew\",\"hold\",7,-41,45,-24]]}},\"strip\":\"이상 대응예시 시나리오 · 실제 판정 아님② 용해로 · 온도 1 칸이 평소 범위를 벗어난 상황(가정)\",\"eye\":\"구역 ② · 고열 구역\",\"h3\":\"고온동 맨 위층, 고열 구역의 시작\",\"rows\":[\"위치고온동 맨 위층 서쪽, 층의 절반.\",\"경계노란 난간 안이 고열 구역, 감시는 난간 밖.\",\"동선녹은 유리는 동쪽 청징조로 흐른다.\",\"위치고온동 맨 위층 서쪽, 층의 절반.\",\"경계노란 난간 안이 고열 구역, 감시는 난간 밖.\",\"동선녹은 유리는 동쪽 청징조로 흐른다.\"],\"seg\":\"정상 가동 주의 이상 대응[고름]\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기·감시창 확인 중\",\"성형 담당: 당김 롤 계기 확인\",\"계측 담당: 측정값 재확인\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): ② 용해로 현장 점검 중\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역6_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"성형부 바로 아래층, 정답이 나오는 자리\",62,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":62,\"th\":0.2,\"ph\":1.1},\"draw\":{\"calls\":318,\"triangles\":86569},\"labels\":[\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":12.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":2,\"zone\":5,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"측정값 재확인 중\",\"이동 중\",\"⑥ 성형 직후 측정 현장 점검 중\"],\"d3\":{\"mode\":2,\"zone\":5,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.07,-70,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",6.97,13,29,-24],[\"meas\",\"hold\",1,15,29,-24],[\"post\",\"walk\",0.43,47,0,5],[\"crew\",\"hold\",18,11,28,-23],[\"crew\",\"hold\",18,13,29,-23]]}},\"strip\":\"이상 대응예시 시나리오 · 실제 판정 아님⑥ 성형 직후 측정 · 측정값이 허용 범위를 벗어난 상황(가정)\",\"eye\":\"구역 ⑥ · 계측 구역\",\"h3\":\"성형부 바로 아래층, 정답이 나오는 자리\",\"rows\":[\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\",\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\"],\"seg\":\"정상 가동 주의 이상 대응[고름]\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 당김 롤 계기 확인\",\"계측 담당: 측정값 재확인 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): ⑥ 성형 직후 측정 현장 점검 중\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역7_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"탑 아래에서 식히고, 자르고, 닦아 보낸다\",62,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":62,\"th\":0.45,\"ph\":1.1},\"draw\":{\"calls\":266,\"triangles\":82269},\"labels\":[\"⑦ 서냉·절단\",\"절단 · 분석 밖\",\"청정 구역 · 분석 밖\"],\"box\":null,\"ms\":14.6},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":2,\"zone\":6,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"당김 롤 계기 확인\",\"측정값 재확인\",\"세정 조작반 확인 중\",\"청정 구역 출입문 앞 대기(방진복 없음)\"],\"d3\":{\"mode\":2,\"zone\":6,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.01,-68,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"task\",7,13,29,-24],[\"meas\",\"hold\",2,17,29,-23],[\"post\",\"hold\",0,40,0,5],[\"crew\",\"hold\",6,31,0,6],[\"crew\",\"hold\",6,31,0,8]]}},\"strip\":\"이상 대응예시 시나리오 · 실제 판정 아님⑦ 서냉⁠·절단 · 세정 앞에서 판이 밀린 상황(가정, 분석 밖)\",\"eye\":\"구역 ⑦ · 서냉·후공정 · 분석 밖\",\"h3\":\"탑 아래에서 식히고, 자르고, 닦아 보낸다\",\"rows\":[\"서냉탑 안 아래쪽 서냉로에서 판을 천천히 식힌다.\",\"절단탑 맨 아래에서 금을 긋고 로봇이 떼어 낸다.\",\"청정판은 컨베이어로 면취⁠·세정⁠·검사⁠·포장을 지나 출하된다.\",\"서냉탑 안 아래쪽 서냉로에서 판을 천천히 식힌다.\",\"절단탑 맨 아래에서 금을 긋고 로봇이 떼어 낸다.\",\"청정판은 컨베이어로 면취⁠·세정⁠·검사⁠·포장을 지나 출하된다.\"],\"seg\":\"정상 가동 주의 이상 대응[고름]\",\"link\":\"false\",\"crew\":[\"원료 담당: 투입 조작반 점검\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 당김 롤 계기 확인\",\"계측 담당: 측정값 재확인\",\"후공정 담당: 세정 조작반 확인 중\",\"보전 출동조(2명): 청정 구역 출입문 앞 대기(방진복 없음)\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역1_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"부지 서쪽 끝, 원료가 들어온다\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":62,\"th\":0.75,\"ph\":1.1},\"draw\":{\"calls\":241,\"triangles\":81967},\"labels\":[\"① 원료 투입\"],\"box\":null,\"ms\":9.6},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":2,\"zone\":0,\"crew\":-1,\"now\":[\"투입 조작반 점검 중\",\"온도 2 계기 확인\",\"이동 중\",\"측정값 재확인\",\"이동 중\",\"① 원료 투입 현장 점검 중\"],\"d3\":{\"mode\":2,\"zone\":0,\"follow\":-1,\"crew\":[[\"raw\",\"hold\",0,-68,0,-19],[\"hot\",\"task\",2,-19,45,-25],[\"form\",\"walk\",1.23,14,38,-23],[\"meas\",\"hold\",2,17,29,-23],[\"post\",\"walk\",0.86,55,0,5],[\"crew\",\"hold\",4,-72,-1,-18],[\"crew\",\"hold\",4,-70,0,-18]]}},\"strip\":\"이상 대응예시 시나리오 · 실제 판정 아님① 원료 투입 · 투입 공정 값이 평소 범위를 벗어난 상황(가정)\",\"eye\":\"구역 ① · 원료 구역\",\"h3\":\"부지 서쪽 끝, 원료가 들어온다\",\"rows\":[\"위치사일로(저장 통) 3기와 배합동, 지상 1층.\",\"경계가루가 날려 덮개 컨베이어로만 잇는다.\",\"동선원료는 승강기로 맨 위층에 오른다(예시).\",\"위치사일로(저장 통) 3기와 배합동, 지상 1층.\",\"경계가루가 날려 덮개 컨베이어로만 잇는다.\",\"동선원료는 승강기로 맨 위층에 오른다(예시).\"],\"seg\":\"정상 가동 주의 이상 대응[고름]\",\"link\":\"false\",\"crew\":[\"원료 담당: 투입 조작반 점검 중\",\"고온 순회 담당: 온도 2 계기 확인\",\"성형 담당: 이동 중\",\"계측 담당: 측정값 재확인\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): ① 원료 투입 현장 점검 중\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_운영_이상대응_구역5_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"성형 탑 위쪽, 판이 생기는 층\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":62,\"th\":0.3,\"ph\":1.1},\"draw\":{\"calls\":322,\"triangles\":86961},\"labels\":[\"⑤ 성형부\"],\"box\":null,\"ms\":10.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":2,\"zone\":4,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"성형부 덮개·계기 확인 중\",\"측정값 재확인\",\"이동 중\",\"⑤ 성형부 현장 점검 중\"],\"d3\":{\"mode\":2,\"zone\":4,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.03,-69,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"hold\",1,15,38,-24],[\"meas\",\"hold\",2,17,29,-23],[\"post\",\"walk\",0.36,46,0,5],[\"crew\",\"hold\",22,11,37,-23],[\"crew\",\"hold\",22,13,38,-23]]}},\"strip\":\"이상 대응예시 시나리오 · 실제 판정 아님⑤ 성형부 · 당김 롤 계기가 평소와 다른 상황(가정, 기록 칸 없음)\",\"eye\":\"구역 ⑤ · 고열 구역\",\"h3\":\"성형 탑 위쪽, 판이 생기는 층\",\"rows\":[\"위치성형 탑 위쪽. 남쪽 발판에서 덮개 바깥을 점검한다.\",\"경계덮개 둘레가 고열 구역, 안은 직접 못 본다.\",\"동선판은 여기서부터 아래로만 내려간다.\",\"위치성형 탑 위쪽. 남쪽 발판에서 덮개 바깥을 점검한다.\",\"경계덮개 둘레가 고열 구역, 안은 직접 못 본다.\",\"동선판은 여기서부터 아래로만 내려간다.\"],\"seg\":\"정상 가동 주의 이상 대응[고름]\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 성형부 덮개·계기 확인 중\",\"계측 담당: 측정값 재확인\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): ⑤ 성형부 현장 점검 중\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_작업자1_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"원료 담당\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":34,\"th\":0.2,\"ph\":1.12},\"draw\":{\"calls\":225,\"triangles\":77269},\"labels\":[\"원료 담당\"],\"box\":null,\"ms\":10.4},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":5,\"crew\":0,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":5,\"follow\":0,\"crew\":[[\"raw\",\"walk\",0.39,-78,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.57,17,38,-24],[\"meas\",\"walk\",0.44,11,29,-24],[\"post\",\"walk\",0.02,40,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"작업자 · 설명용 예시\",\"h3\":\"원료 담당\",\"rows\":[\"지금이동 중\",\"동선배합동 조작반 ↔ 사일로 3기 앞\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중[고름]\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 이동 중\",\"후공정 담당: 세정 조작반 확인\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_작업자2_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"고온 순회 담당\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":34,\"th\":0.2,\"ph\":1.12},\"draw\":{\"calls\":230,\"triangles\":77279},\"labels\":[\"고온 순회 담당\"],\"box\":null,\"ms\":9.4},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":5,\"crew\":1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"세정 조작반 확인\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":5,\"follow\":1,\"crew\":[[\"raw\",\"walk\",0.32,-76,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.25,19,38,-24],[\"meas\",\"walk\",0.16,10,29,-24],[\"post\",\"task\",0,40,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"작업자 · 설명용 예시\",\"h3\":\"고온 순회 담당\",\"rows\":[\"지금액면 계기⁠·감시창 확인\",\"동선용해로 감시창 → 청징조 계기 → 교반조 구동부\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인[고름]\",\"성형 담당: 이동 중\",\"계측 담당: 스캐너 바 점검\",\"후공정 담당: 세정 조작반 확인\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_작업자3_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"성형 담당\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":34,\"th\":0.2,\"ph\":1.12},\"draw\":{\"calls\":296,\"triangles\":81909},\"labels\":[\"⑥ 성형 직후 측정\",\"성형 담당\"],\"box\":null,\"ms\":12.2},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":5,\"crew\":2,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":5,\"follow\":2,\"crew\":[[\"raw\",\"walk\",0.42,-79,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.67,17,38,-24],[\"meas\",\"walk\",0.53,12,29,-24],[\"post\",\"walk\",0.06,41,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"작업자 · 설명용 예시\",\"h3\":\"성형 담당\",\"rows\":[\"지금이동 중\",\"동선성형부 발판 ↔ 계단 ↔ 측정 층 발판\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중[고름]\",\"계측 담당: 이동 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_작업자4_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"계측 담당\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":34,\"th\":0.2,\"ph\":1.12},\"draw\":{\"calls\":296,\"triangles\":81909},\"labels\":[\"⑥ 성형 직후 측정\",\"계측 담당\"],\"box\":null,\"ms\":10.3},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":5,\"crew\":3,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":5,\"follow\":3,\"crew\":[[\"raw\",\"walk\",0.42,-79,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.7,17,38,-24],[\"meas\",\"walk\",0.55,12,29,-24],[\"post\",\"walk\",0.07,41,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"작업자 · 설명용 예시\",\"h3\":\"계측 담당\",\"rows\":[\"지금이동 중\",\"동선스캐너 바 앞 ↔ 계측 조작반\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 이동 중[고름]\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_작업자5_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"후공정 담당\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":34,\"th\":0.2,\"ph\":1.12},\"draw\":{\"calls\":246,\"triangles\":77289},\"labels\":[\"후공정 담당\"],\"box\":null,\"ms\":9.2},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":3,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":5,\"crew\":4,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":5,\"follow\":4,\"crew\":[[\"raw\",\"walk\",0.43,-79,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.75,16,38,-24],[\"meas\",\"walk\",0.59,12,29,-24],[\"post\",\"walk\",0.08,41,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"작업자 · 설명용 예시\",\"h3\":\"후공정 담당\",\"rows\":[\"지금이동 중\",\"동선세정 조작반 → 검사대 → 포장\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 이동 중\",\"후공정 담당: 이동 중[고름]\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_작업자6_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"보전 출동조(2명)\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":34,\"th\":0.2,\"ph\":1.12},\"draw\":{\"calls\":241,\"triangles\":77969},\"labels\":[\"보전 출동조(2명)\"],\"box\":null,\"ms\":9.7},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":5,\"crew\":5,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":5,\"follow\":5,\"crew\":[[\"raw\",\"walk\",0.43,-79,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.75,16,38,-24],[\"meas\",\"walk\",0.59,12,29,-24],[\"post\",\"walk\",0.08,41,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"작업자 · 설명용 예시\",\"h3\":\"보전 출동조(2명)\",\"rows\":[\"지금상황판 대기\",\"동선제어동 앞 → 안전 통로 → 이상 구역\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 이동 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기[고름]\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_작업자6_출동중_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"보전 출동조(2명)\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":98.3,\"th\":0.45,\"ph\":1.12},\"draw\":{\"calls\":334,\"triangles\":86445},\"labels\":[\"② 용해로\",\"보전 출동조(2명)\"],\"box\":null,\"ms\":11},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":2,\"zone\":1,\"crew\":5,\"now\":[\"원료 재고량(레벨) 확인\",\"액면 계기·감시창 확인 중\",\"당김 롤 계기 확인\",\"측정값 재확인\",\"이동 중\",\"승강기 이동 중\"],\"d3\":{\"mode\":2,\"zone\":1,\"follow\":5,\"crew\":[[\"raw\",\"task\",2,-93,0,-33],[\"hot\",\"hold\",1,-39,45,-25],[\"form\",\"task\",7,13,29,-24],[\"meas\",\"hold\",2,17,29,-23],[\"post\",\"walk\",1.52,65,0,4],[\"crew\",\"lift\",4.67,-4,30,-17],[\"crew\",\"lift\",4.67,-3,30,-17]]}},\"strip\":\"이상 대응예시 시나리오 · 실제 판정 아님② 용해로 · 온도 1 칸이 평소 범위를 벗어난 상황(가정)\",\"eye\":\"작업자 · 설명용 예시\",\"h3\":\"보전 출동조(2명)\",\"rows\":[\"지금승강기 이동 중\",\"동선제어동 앞 → 안전 통로 → 이상 구역\"],\"seg\":\"정상 가동 주의 이상 대응[고름]\",\"link\":\"false\",\"crew\":[\"원료 담당: 원료 재고량(레벨) 확인\",\"고온 순회 담당: 액면 계기·감시창 확인 중\",\"성형 담당: 당김 롤 계기 확인\",\"계측 담당: 측정값 재확인\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 승강기 이동 중[고름]\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_현장_구역6_자세히_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"성형부 바로 아래층, 정답이 나오는 자리\",62,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":35,\"th\":0.2,\"ph\":1.35},\"draw\":{\"calls\":293,\"triangles\":82925},\"labels\":[\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":9.9},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":5,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":5,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.42,-79,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.7,17,38,-24],[\"meas\",\"walk\",0.55,12,29,-24],[\"post\",\"walk\",0.07,41,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"구역 ⑥ · 계측 구역\",\"h3\":\"성형부 바로 아래층, 정답이 나오는 자리\",\"rows\":[\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\",\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 이동 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_판정따르기_0정상_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"성형부 바로 아래층, 정답이 나오는 자리\",62,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":35,\"th\":0.2,\"ph\":1.35},\"draw\":{\"calls\":293,\"triangles\":82925},\"labels\":[\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":9.9},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":3,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":true,\"mode\":0,\"zone\":5,\"ln\":0,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"당김 롤 계기 확인\",\"스캐너 바 점검\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":5,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.05,-69,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"task\",7,13,29,-24],[\"meas\",\"task\",0,9,28,-24],[\"post\",\"walk\",0.39,47,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"라인 정상◀78분▶사후 판정(60초 뒤 실측) 재생79:00 뒤 60~69초 실측 · 나쁜 지점 10대응 예시: 정상 가동i예측(지점 0) 13.040 mm · 판정에 안 씀\",\"eye\":\"구역 ⑥ · 계측 구역\",\"h3\":\"성형부 바로 아래층, 정답이 나오는 자리\",\"rows\":[\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\",\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"true\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 당김 롤 계기 확인\",\"계측 담당: 스캐너 바 점검\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_판정따르기_1주의_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"성형부 바로 아래층, 정답이 나오는 자리\",62,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":62,\"th\":0.2,\"ph\":1.1},\"draw\":{\"calls\":307,\"triangles\":83001},\"labels\":[\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":11},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":3,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":true,\"mode\":1,\"zone\":5,\"ln\":1,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"당김 롤 계기 확인\",\"측정값 재확인 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":1,\"zone\":5,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.05,-69,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"task\",7,13,29,-24],[\"meas\",\"hold\",1,15,29,-24],[\"post\",\"walk\",0.39,47,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"라인 주의◀79분▶사후 판정(60초 뒤 실측) 재생80:00 뒤 60~69초 실측 · 나쁜 지점 10대응 예시: 주의i예측(지점 0) 13.040 mm · 판정에 안 씀\",\"eye\":\"구역 ⑥ · 계측 구역\",\"h3\":\"성형부 바로 아래층, 정답이 나오는 자리\",\"rows\":[\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\",\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\"],\"seg\":\"정상 가동 주의[고름] 이상 대응\",\"link\":\"true\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 당김 롤 계기 확인\",\"계측 담당: 측정값 재확인 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_판정따르기_2경고_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"성형부 바로 아래층, 정답이 나오는 자리\",62,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":62,\"th\":0.2,\"ph\":1.1},\"draw\":{\"calls\":307,\"triangles\":83001},\"labels\":[\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":8.2},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":3,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":true,\"mode\":1,\"zone\":5,\"ln\":2,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"당김 롤 계기 확인\",\"측정값 재확인 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":1,\"zone\":5,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.05,-69,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"task\",7,13,29,-24],[\"meas\",\"hold\",1,15,29,-24],[\"post\",\"walk\",0.39,47,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"라인 경고◀88분▶사후 판정(60초 뒤 실측) 재생89:00 뒤 60~69초 실측 · 나쁜 지점 10대응 예시: 주의i예측(지점 0) 13.040 mm · 판정에 안 씀\",\"eye\":\"구역 ⑥ · 계측 구역\",\"h3\":\"성형부 바로 아래층, 정답이 나오는 자리\",\"rows\":[\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\",\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\"],\"seg\":\"정상 가동 주의[고름] 이상 대응\",\"link\":\"true\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 당김 롤 계기 확인\",\"계측 담당: 측정값 재확인 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_판정따르기_3위험_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"성형부 바로 아래층, 정답이 나오는 자리\",62,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":62,\"th\":0.2,\"ph\":1.1},\"draw\":{\"calls\":318,\"triangles\":86569},\"labels\":[\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":10.8},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":3,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":true,\"mode\":2,\"zone\":5,\"ln\":3,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"측정값 재확인 중\",\"이동 중\",\"⑥ 성형 직후 측정 현장 점검 중\"],\"d3\":{\"mode\":2,\"zone\":5,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.08,-70,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",6.93,13,29,-24],[\"meas\",\"hold\",1,15,29,-24],[\"post\",\"walk\",0.44,47,0,5],[\"crew\",\"hold\",18,11,28,-23],[\"crew\",\"hold\",18,13,29,-23]]}},\"strip\":\"라인 위험◀90분▶사후 판정(60초 뒤 실측) 재생91:00 뒤 60~69초 실측 · 나쁜 지점 13대응 예시: 이상 대응i예측(지점 0) 13.040 mm · 판정에 안 씀\",\"eye\":\"구역 ⑥ · 계측 구역\",\"h3\":\"성형부 바로 아래층, 정답이 나오는 자리\",\"rows\":[\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\",\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\"],\"seg\":\"정상 가동 주의 이상 대응[고름]\",\"link\":\"true\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 당김 롤 계기 확인\",\"계측 담당: 측정값 재확인 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): ⑥ 성형 직후 측정 현장 점검 중\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_판정따르기_값없음_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"성형부 바로 아래층, 정답이 나오는 자리\",62,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":35,\"th\":0.2,\"ph\":1.35},\"draw\":{\"calls\":293,\"triangles\":82925},\"labels\":[\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":10.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":3,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":true,\"mode\":-1,\"zone\":5,\"ln\":null,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"이동 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":-1,\"zone\":5,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.43,-79,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.75,16,38,-24],[\"meas\",\"walk\",0.59,12,29,-24],[\"post\",\"walk\",0.08,41,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"값 없음◀140분▶사후 판정(60초 뒤 실측) 재생141:00 뒤 60~69초 실측값이 없다.대응 예시 없음(순회 유지)i예측(지점 0) 13.090 mm · 판정에 안 씀\",\"eye\":\"구역 ⑥ · 계측 구역\",\"h3\":\"성형부 바로 아래층, 정답이 나오는 자리\",\"rows\":[\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\",\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\"],\"seg\":\"정상 가동 주의 이상 대응\",\"link\":\"true\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 이동 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_02_판정따르기_시험구간_구역3보기_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"용해로와 교반조 사이, 누운 관\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":62,\"th\":0.4,\"ph\":1.1},\"draw\":{\"calls\":329,\"triangles\":86985},\"labels\":[],\"box\":null,\"ms\":11.3},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":3,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":true,\"mode\":2,\"zone\":5,\"ln\":3,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"당김 롤 계기 확인\",\"측정값 재확인 중\",\"이동 중\",\"⑥ 성형 직후 측정 현장 점검 중\"],\"d3\":{\"mode\":2,\"zone\":5,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.05,-69,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"task\",7,13,29,-24],[\"meas\",\"hold\",1,15,29,-24],[\"post\",\"walk\",0.39,47,0,5],[\"crew\",\"hold\",18,11,28,-23],[\"crew\",\"hold\",18,13,29,-23]]}},\"strip\":\"라인 위험◀210분▶사후 판정(60초 뒤 실측) 재생211:00 뒤 60~69초 실측 · 나쁜 지점 13대응 예시: 이상 대응i예측(지점 0) 13.010 mm · 판정에 안 씀\",\"eye\":\"구역 ③ · 고열 구역\",\"h3\":\"용해로와 교반조 사이, 누운 관\",\"rows\":[\"위치고온동 맨 위층 가운데.\",\"경계고열 구역 안. 전기로 데우는 관이라 난간 밖에서 살핀다(설명용).\",\"동선유리는 서에서 동으로 관 속을 지난다.\",\"위치고온동 맨 위층 가운데.\",\"경계고열 구역 안. 전기로 데우는 관이라 난간 밖에서 살핀다(설명용).\",\"동선유리는 서에서 동으로 관 속을 지난다.\"],\"seg\":\"정상 가동 주의 이상 대응[고름]\",\"link\":\"true\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 당김 롤 계기 확인\",\"계측 담당: 측정값 재확인 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): ⑥ 성형 직후 측정 현장 점검 중\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_03_설비_00전체_1280.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 설비 원리 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1280,64,1280],\"h3\":[\"원료가 네 번 바뀌어 판으로\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":61,\"th\":0.22,\"ph\":1.36},\"draw\":{\"calls\":171,\"triangles\":36482},\"labels\":[\"투입 1⁠·2⁠·3\",\"분석 범위 밖\",\"01 원료 투입\",\"05 성형부\",\"06 직후 측정\"],\"box\":[416,157,610,274],\"ms\":6.8},\"lblHero\":[[\"06 직후 측정\",99,32]],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help3:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":4,\"small\":[],\"op3\":[]}"
+  },
+  {
+   "job": "v6_03_설비_01원료투입_1280.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 설비 원리 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1280,64,1280],\"h3\":[\"세 갈래 원료가 한 입구로\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":34.9,\"th\":0.45,\"ph\":1.2},\"draw\":{\"calls\":115,\"triangles\":33528},\"labels\":[\"투입 1⁠·2⁠·3\"],\"box\":[220,91,487,336],\"ms\":4.5},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":3,\"small\":[],\"op3\":[\"운전자 확인투입량⁠·모터 회전수 칸(단위 미상)\",\"이상 징후 (예시)투입이 고르지 않으면 용해로 액면이 흔들린다.\"]}"
+  },
+  {
+   "job": "v6_03_설비_02용해로_1280.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 설비 원리 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1280,64,1280],\"h3\":[\"가루가 녹아 유리가 된다\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":32,\"th\":0.4,\"ph\":1.15},\"draw\":{\"calls\":117,\"triangles\":33626},\"labels\":[],\"box\":[158,55,549,338],\"ms\":4.4},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"small\":[],\"op3\":[\"운전자 확인온도 1 칸(39번, 단위 미상)과 액면 계기\",\"이상 징후 (예시)덜 녹은 가루 더미가 넓어지면 가열⁠·투입 균형을 본다.\"]}"
+  },
+  {
+   "job": "v6_03_설비_03청징조_1280.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 설비 원리 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1280,64,1280],\"h3\":[\"백금 관에서 기포가 빠진다\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":19.8,\"th\":0.3,\"ph\":1.25},\"draw\":{\"calls\":129,\"triangles\":33796},\"labels\":[],\"box\":[106,55,601,338],\"ms\":5},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"small\":[],\"op3\":[\"운전자 확인온도 2 칸(40번, 단위 미상)\",\"이상 징후 (예시)기포가 덜 빠지면 판에 기포 흠이 남는다.\"]}"
+  },
+  {
+   "job": "v6_03_설비_04교반조_1280.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 설비 원리 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1280,64,1280],\"h3\":[\"날개가 돌며 고르게 섞는다\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":25.1,\"th\":0.35,\"ph\":1.3},\"draw\":{\"calls\":130,\"triangles\":32496},\"labels\":[],\"box\":[208,55,499,338],\"ms\":5.3},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"small\":[],\"op3\":[\"운전자 확인온도 3 칸(41번, 단위 미상)과 구동부\",\"이상 징후 (예시)덜 섞이면 판에 줄무늬가 남는다.\"]}"
+  },
+  {
+   "job": "v6_03_설비_05성형부_1280.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 설비 원리 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1280,64,1280],\"h3\":[\"넘친 두 줄기가 한 장으로\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":25.3,\"th\":0.35,\"ph\":1.2},\"draw\":{\"calls\":172,\"triangles\":37864},\"labels\":[\"성형 직후 측정 지점 15곳(원래 데이터: 1단 출력 15개, mm)\"],\"box\":[138,53,569,344],\"ms\":6.3},\"lblHero\":[[\"성형 직후 측정 지점 15곳(\",243,3]],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"small\":[],\"op3\":[\"운전자 확인기록 칸 없음. 덮개 안이라 계기로 살핀다(설명용 예시).\",\"이상 징후 (예시)넘침이 좌우로 다르면 폭 방향 값이 달라진다.\"]}"
+  },
+  {
+   "job": "v6_03_설비_06측정_1280.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 설비 원리 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1280,64,1280],\"h3\":[\"바 하나가 15곳을 읽는다\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":16.6,\"th\":0.12,\"ph\":1.4},\"draw\":{\"calls\":172,\"triangles\":37876},\"labels\":[\"성형 직후 측정 지점 15곳(원래 데이터: 1단 출력 15개, mm)\",\"분석 범위 밖\"],\"box\":[38,91,669,302],\"ms\":7.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":3,\"small\":[],\"op3\":[\"운전자 확인15곳 측정값⁠·목표값(mm)\",\"이상 징후 (예시)허용 범위를 벗어나면 7장 규칙이 위험으로 판정한다.\"]}"
+  },
+  {
+   "job": "v6_03_설비_분해_1280.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 설비 원리 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1280,64,1280],\"h3\":[\"원료가 네 번 바뀌어 판으로\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":83.1,\"th\":0.22,\"ph\":1.36},\"draw\":{\"calls\":158,\"triangles\":35630},\"labels\":[\"투입 1⁠·2⁠·3\",\"분석 범위 밖\",\"02 용해로\",\"03 청징조\",\"05 성형부\",\"06 직후 측정\"],\"box\":[455,152,599,238],\"ms\":6.6},\"lblHero\":[[\"06 직후 측정\",67,32]],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help3:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":4,\"small\":[],\"op3\":[]}"
+  },
+  {
+   "job": "v6_03_설비_02용해로_자세히_1280.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 설비 원리 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1280,64,1280],\"h3\":[\"가루가 녹아 유리가 된다\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":32,\"th\":0.4,\"ph\":1.15},\"draw\":{\"calls\":117,\"triangles\":33626},\"labels\":[],\"box\":[158,55,549,338],\"ms\":3.7},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"small\":[],\"op3\":[\"운전자 확인온도 1 칸(39번, 단위 미상)과 액면 계기\",\"이상 징후 (예시)덜 녹은 가루 더미가 넓어지면 가열⁠·투입 균형을 본다.\"]}"
+  },
+  {
+   "job": "v6_04_흐름_수집_1280.png",
+   "js": "{\"ch\":\"ch4\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:04 데이터 흐름 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"기록 36칸마다 지난 60초⁠·300초 평균을 더해 1\",1280,64,1280],\"h3\":[\"1단 출력 15곳(42~71번) · mm\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"flow\",\"cam\":{\"dist\":53.4,\"th\":0.25,\"ph\":1.22},\"draw\":{\"calls\":217,\"triangles\":66590},\"labels\":[\"현장 수집함(설명용 예시)\",\"기록 서버 — 1초에 한 줄, 115칸\",\"72~115번 · 이번 분석 밖\"],\"box\":[78,97,629,340],\"ms\":7.3},\"lblHero\":[[\"기록 서버 — 1초에 한 줄,\",145,27],[\"72~115번 · 이번 분석 \",105,27]],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help4:14\":1,\"th:14\":1,\"th.r:14\":1,\"td:14\":1,\"td.r:14\":1,\"p.note:14\":1,\"p.src:14\":1},\"textMin\":14,\"small\":[]}"
+  },
+  {
+   "job": "v6_04_흐름_04입력고르기_1280.png",
+   "js": "{\"ch\":\"ch4\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:04 데이터 흐름 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"기록 36칸마다 지난 60초⁠·300초 평균을 더해 1\",1280,64,1280],\"h3\":[\"값이 하나뿐인 3칸을 뺀다\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"flow\",\"cam\":{\"dist\":12.9,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":141,\"triangles\":61498},\"labels\":[\"전 41열\",\"후 38열\"],\"box\":[116,133,600,226],\"ms\":4.9},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help4:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"small\":[]}"
+  },
+  {
+   "job": "v6_04_흐름_08과거평균_1280.png",
+   "js": "{\"ch\":\"ch4\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:04 데이터 흐름 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"기록 36칸마다 지난 60초⁠·300초 평균을 더해 1\",1280,64,1280],\"h3\":[\"과거 평균을 더해 108개\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"flow\",\"cam\":{\"dist\":14,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":140,\"triangles\":61230},\"labels\":[\"전 36열\",\"후 108열\",\"→ 5장 학습으로 108개\",\"예측(6장)\"],\"box\":[67,96,498,259],\"ms\":4.3},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help4:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"small\":[]}"
+  },
+  {
+   "job": "v6_04_흐름_설비_투입기_1280.png",
+   "js": "{\"ch\":\"ch4\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:04 데이터 흐름 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"기록 36칸마다 지난 60초⁠·300초 평균을 더해 1\",1280,64,1280],\"h3\":[\"공정 값 24칸, 설명용 짝짓기\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"flow\",\"cam\":{\"dist\":23.4,\"th\":0.35,\"ph\":1.2},\"draw\":{\"calls\":150,\"triangles\":61750},\"labels\":[],\"box\":[237,101,470,314],\"ms\":4.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help4:14\":1,\"p.src:14\":1},\"textMin\":14,\"small\":[]}"
+  },
+  {
+   "job": "v6_04_흐름_설비_용해로_1280.png",
+   "js": "{\"ch\":\"ch4\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:04 데이터 흐름 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"기록 36칸마다 지난 60초⁠·300초 평균을 더해 1\",1280,64,1280],\"h3\":[\"기록은 온도 1칸, 단위 없음\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"flow\",\"cam\":{\"dist\":24.6,\"th\":0.35,\"ph\":1.2},\"draw\":{\"calls\":175,\"triangles\":62370},\"labels\":[],\"box\":[205,101,502,314],\"ms\":7.3},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help4:14\":1,\"p.src:14\":1},\"textMin\":14,\"small\":[]}"
+  },
+  {
+   "job": "v6_04_흐름_설비_스캐너바_1280.png",
+   "js": "{\"ch\":\"ch4\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:04 데이터 흐름 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"기록 36칸마다 지난 60초⁠·300초 평균을 더해 1\",1280,64,1280],\"h3\":[\"정답 값을 이 자리에 짝지었다\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"flow\",\"cam\":{\"dist\":13,\"th\":0.35,\"ph\":1.2},\"draw\":{\"calls\":199,\"triangles\":65822},\"labels\":[],\"box\":[131,101,576,314],\"ms\":6},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help4:14\":1,\"p.src:14\":1},\"textMin\":14,\"small\":[]}"
+  },
+  {
+   "job": "v6_04_흐름_설비_수집함_1280.png",
+   "js": "{\"ch\":\"ch4\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:04 데이터 흐름 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"기록 36칸마다 지난 60초⁠·300초 평균을 더해 1\",1280,64,1280],\"h3\":[\"기록 14,088행이 쌓인 곳\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"flow\",\"cam\":{\"dist\":14.2,\"th\":0.35,\"ph\":1.2},\"draw\":{\"calls\":173,\"triangles\":63430},\"labels\":[],\"box\":[223,101,484,314],\"ms\":6.9},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help4:14\":1,\"p.src:14\":1},\"textMin\":14,\"small\":[]}"
+  },
+  {
+   "job": "v6_05_학습_01입력_1280.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1280,64,1280],\"h3\":[\"지점마다 108개 값을 받는다\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":11.6,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":6,\"triangles\":58350},\"labels\":[\"입력 108개 = 36 × 3\"],\"box\":[22,102,685,367],\"ms\":1.2},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help5:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"lblBar\":[],\"bars\":[[-2978,-37,-2682,33],[-2958,-35,-2729,-10]],\"rowGap5\":4,\"small\":[]}"
+  },
+  {
+   "job": "v6_05_학습_02나누기_1280.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1280,64,1280],\"h3\":[\"세 구간은 겹치지 않는다\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":23.1,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":37,\"triangles\":58798},\"labels\":[\"학습(fit) 141분\",\"확인(val) 41분\",\"시험(test, 잠금)\",\"경계 6분\"],\"box\":[54,130,653,293],\"ms\":2.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help5:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"lblBar\":[],\"bars\":[[-7090,-387,-5348,-127],[-6765,-358,-5456,-233]],\"rowGap5\":828,\"small\":[]}"
+  },
+  {
+   "job": "v6_05_학습_03나란히_1280.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1280,64,1280],\"h3\":[\"정답을 쓰나, 안 쓰나\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":31.9,\"th\":0.3,\"ph\":1.32},\"draw\":{\"calls\":52,\"triangles\":66018},\"labels\":[\"지도학습: 정답을 보고 배운다\",\"정답 = 60초 뒤 측정값\",\"비지도학습: 정답 없이 입력의 모양을 배운다\",\"정답 안 씀\"],\"box\":[247,53,660,368],\"ms\":1.9},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"lblBar\":[[\"지도학습: 정답을 보고\",196,32],[\"정답 = 60초 뒤 측\",151,32],[\"비지도학습: 정답 없이\",196,52],[\"정답 안 씀\",83,32]],\"bars\":[[-93049,-7232,3105642,247199],[-6398689,-741632,-19360,-1976]],\"rowGap5\":44,\"small\":[]}"
+  },
+  {
+   "job": "v6_05_학습_04예측_1280.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1280,64,1280],\"h3\":[\"60초 뒤 값을 지점마다 낸다\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":17.6,\"th\":0.22,\"ph\":1.05},\"draw\":{\"calls\":55,\"triangles\":68154},\"labels\":[\"HGB 예측\",\"실제\",\"직전 값 유지\",\"측정값 (mm)\",\"시간\"],\"box\":[48,61,533,334],\"ms\":2},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help5:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"lblBar\":[],\"bars\":[[3462,504,6915,931],[3983,686,6292,1063]],\"rowGap5\":28,\"small\":[]}"
+  },
+  {
+   "job": "v6_05_학습_05평가_1280.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1280,64,1280],\"h3\":[\"오차는 mm, 기준은 직전 값\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":14.5,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":12,\"triangles\":58398},\"labels\":[\"HGB 0.090mm\",\"직전 값 유지 0.026mm\",\"평균 오차 (mm)\"],\"box\":[184,113,523,360],\"ms\":1.3},\"lblHero\":[[\"HGB 0.090mm\",120,15],[\"직전 값 유지 0.026mm\",160,32]],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":4,\"lblBar\":[],\"bars\":[[225,139,340,322],[377,249,475,339]],\"rowGap5\":5,\"small\":[]}"
+  },
+  {
+   "job": "v6_05_학습_06활용_1280.png",
+   "js": "{\"ch\":\"ch5\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:05 AI 학습 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"앞 141분으로 배우고, 뒤 47분으로 시험했다\",1280,64,1280],\"h3\":[\"결과는 6장, 조작은 7장\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"learn\",\"cam\":{\"dist\":13.1,\"th\":0.22,\"ph\":1.32},\"draw\":{\"calls\":74,\"triangles\":59142},\"labels\":[\"6장 예측 결과\",\"7장 직접 해보기\"],\"box\":[111,105,596,368],\"ms\":1.9},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.tag:14\":1,\"p.hint#help5:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"lblBar\":[],\"bars\":[[-972,97,-779,196],[-892,161,-738,201]],\"rowGap5\":2,\"small\":[]}"
+  },
+  {
+   "job": "v6_06_예측_지점0_1280.png",
+   "js": "{\"ch\":\"ch6\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:06 예측 결과 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"AI 모델은 8곳 모두 직전 값보다 오차가 컸다\",757,64,757],\"cell\":[206,219,790,365],\"s3\":{\"mode\":\"pred\",\"cam\":{\"dist\":5.5,\"th\":0,\"ph\":1.3},\"draw\":{\"calls\":77,\"triangles\":12462},\"labels\":[],\"box\":[13,27,569,93],\"ms\":2.9},\"lblHero\":[],\"plot6\":188,\"pw6\":356,\"pred6\":[449,28],\"whyBar\":0,\"tb6\":[0,0,0,0,0,0,0,0,0,0],\"roll\":0,\"sub16\":{\"p.note#excl6:14\":1,\"p.hint#help6:14\":1,\"p.tag#tag6:14\":1,\"p.hint#help6b:14\":1,\"p.note#ttl6:14\":1,\"p.note#cond6:14\":1,\"p.note#drop6:14\":1,\"p.note:14\":1,\"p.src:14\":1},\"textMin\":14,\"small\":[]}"
+  },
+  {
+   "job": "v6_06_예측_지점9_1280.png",
+   "js": "{\"ch\":\"ch6\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:06 예측 결과 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"AI 모델은 8곳 모두 직전 값보다 오차가 컸다\",757,64,757],\"cell\":[206,219,790,365],\"s3\":{\"mode\":\"pred\",\"cam\":{\"dist\":5.5,\"th\":0,\"ph\":1.3},\"draw\":{\"calls\":77,\"triangles\":12462},\"labels\":[],\"box\":[13,27,569,93],\"ms\":3.7},\"lblHero\":[],\"plot6\":232,\"pw6\":356,\"pred6\":[449,28],\"whyBar\":0,\"tb6\":[0,0,0,0,0,0,0,0,0,0],\"roll\":0,\"sub16\":{\"p.note#excl6:14\":1,\"p.hint#help6:14\":1,\"p.tag#tag6:14\":1,\"p.hint#help6b:14\":1,\"p.note#ttl6:14\":1,\"p.note#cond6:14\":1,\"p.src:14\":1},\"textMin\":14,\"small\":[]}"
+  },
+  {
+   "job": "v6_06_예측_학습범위와비교_1280.png",
+   "js": "{\"ch\":\"ch6\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:06 예측 결과 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"AI 모델은 8곳 모두 직전 값보다 오차가 컸다\",757,64,757],\"cell\":[206,219,790,365],\"s3\":{\"mode\":\"pred\",\"cam\":{\"dist\":5.5,\"th\":0,\"ph\":1.3},\"draw\":{\"calls\":77,\"triangles\":12462},\"labels\":[],\"box\":[13,27,569,93],\"ms\":2.8},\"lblHero\":[],\"plot6\":188,\"pw6\":356,\"pred6\":[449,28],\"whyBar\":110,\"tb6\":[0,0,0,0,0,0,0,0,0,0],\"roll\":0,\"sub16\":{\"p.note#excl6:14\":1,\"p.hint#help6:14\":1,\"p.tag#tag6:14\":1,\"p.hint#help6b:14\":1,\"p.note#ttl6:14\":1,\"p.note#cond6:14\":1,\"p.note#drop6:14\":1,\"p.note:14\":1,\"p.src:14\":1},\"textMin\":14,\"small\":[]}"
+  },
+  {
+   "job": "v6_06_예측_서랍_1280.png",
+   "js": "{\"ch\":\"ch6\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:06 예측 결과 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"AI 모델은 8곳 모두 직전 값보다 오차가 컸다\",757,64,757],\"cell\":[206,219,790,365],\"s3\":{\"mode\":\"pred\",\"cam\":{\"dist\":5.5,\"th\":0,\"ph\":1.3},\"draw\":{\"calls\":1,\"triangles\":12},\"labels\":[],\"box\":[-2648,-1214,-356,-593]},\"lblHero\":[],\"plot6\":188,\"pw6\":356,\"pred6\":[1363,86],\"whyBar\":0,\"tb6\":[35,36,36,36,36,36,36,36,36,36],\"roll\":0,\"sub16\":{\"p.note#excl6:14\":1,\"p.hint#help6:14\":1,\"p.tag#tag6:14\":1,\"p.hint#help6b:14\":1,\"p.note#ttl6:14\":1,\"p.note#cond6:14\":1,\"p.note#drop6:14\":1,\"p.note:14\":1,\"p.src:14\":1,\"p.src#src6d:14\":1},\"textMin\":14,\"small\":[]}"
+  },
+  {
+   "job": "v6_07_해보기_그래프탭_기본_1280.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",1162,64,1162],\"s3\":{\"mode\":null,\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":1,\"triangles\":12},\"labels\":[],\"box\":null},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"p.note#r1x:14\":1,\"p.note#r3x:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.note#gAx:14\":1,\"p.note#gAn:14\":1,\"p.note#gBn:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"small\":[]}"
+  },
+  {
+   "job": "v6_07_해보기_그래프탭_범위밖_배너_1280.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"onColor\":1,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",1162,64,1162],\"s3\":{\"mode\":null,\"cam\":{\"dist\":300,\"th\":0.5,\"ph\":0.95},\"draw\":{\"calls\":1,\"triangles\":12},\"labels\":[],\"box\":null},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"p.note#r1x:14\":1,\"p.note#r3x:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.note#gAx:14\":1,\"p.note#gAn:14\":1,\"p.note#gBn:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"small\":[]}"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_0정상_1280.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"onColor\":1,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",1162,64,1162],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.5,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":37,\"triangles\":5532},\"labels\":[],\"box\":[74,30,456,109],\"ms\":1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"p.note#r1x:14\":1,\"p.note#r3x:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"small\":[\"opsBtn7 93x19\",\"histBtn 68x19\"]}"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_1주의_1280.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"onColor\":1,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",1162,64,1162],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.5,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":38,\"triangles\":5534},\"labels\":[],\"box\":[74,30,456,109],\"ms\":1.2},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"p.note#r1x:14\":1,\"p.note#r3x:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"small\":[\"opsBtn7 93x19\",\"histBtn 68x19\"]}"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_2경고_1280.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"onColor\":1,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",1162,64,1162],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.5,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":38,\"triangles\":5534},\"labels\":[],\"box\":[74,30,456,109],\"ms\":1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"p.note#r1x:14\":1,\"p.note#r3x:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"small\":[\"opsBtn7 93x19\",\"histBtn 68x19\"]}"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_3위험_1280.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"onColor\":2,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",1162,64,1162],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.5,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":41,\"triangles\":5540},\"labels\":[],\"box\":[74,30,456,109],\"ms\":1.3},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"p.note#r1x:14\":1,\"p.note#r3x:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"small\":[\"opsBtn7 93x19\",\"histBtn 68x19\"]}"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_값없음_1280.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",1162,64,1162],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.5,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":37,\"triangles\":5424},\"labels\":[],\"box\":[74,30,456,109],\"ms\":1.3},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"p.note#r1x:14\":1,\"p.note#r3x:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"small\":[\"opsBtn7 93x19\",\"histBtn 68x19\"]}"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_지점고름_1280.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"onColor\":2,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",1162,64,1162],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.5,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":41,\"triangles\":5540},\"labels\":[],\"box\":[74,30,456,109],\"ms\":1.3},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"p.note#r1x:14\":1,\"p.note#r3x:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"small\":[\"opsBtn7 93x19\",\"histBtn 68x19\"]}"
+  },
+  {
+   "job": "v6_07_해보기_경보탭_이력서랍_1280.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"onColor\":2,\"minFont\":14,\"minFontEl\":\"#autoBtn:자동 재생\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",1162,64,1162],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.5,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":1,\"triangles\":12},\"labels\":[],\"box\":[-1351,-732,null,null]},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"p.note#r1x:14\":1,\"p.note#r3x:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.note#hcap:14\":1,\"th.r:14\":2,\"th:14\":2,\"td.r:14\":40,\"td:14\":40,\"p.note#hnote:14\":1,\"p.note#hlim:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"small\":[\"opsBtn7 93x19\",\"histBtn 68x19\"]}"
+  }
+ ]
+}

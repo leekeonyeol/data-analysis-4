@@ -11,7 +11,7 @@
   // 묶음별 맞춤 상자 [x0,y0,z0,x1,y1,z1], 카메라 각도, 분해 때 밀리는 양 [dx, dy]
   var BOX = { all: [-35, -14, -4.5, 24, 14.5, 4.5], feed: [-35, 3, -4.5, -21, 14.5, 4.5], melt: [-29, 2, -4.5, -9, 13.5, 4.5], fine: [-16, 4, -2.5, 0, 12, 2.5], stir: [-7, 3, -2.5, 5, 14.5, 2.5], form: [4.5, -7.6, -1.6, 23.5, 3.6, 1.6], meas: [5.5, -11, -1.5, 22.5, -5.5, 2.5], cool: [5.5, -14, -2, 22.5, -9.5, 2.5] };
   var CAM = { all: { th: .22, ph: 1.36 }, feed: { th: .45, ph: 1.2 }, melt: { th: .4, ph: 1.15 }, fine: { th: .3, ph: 1.25 }, stir: { th: .35, ph: 1.3 }, form: { th: .35, ph: 1.2 }, meas: { th: .12, ph: 1.4 }, cool: { th: .2, ph: 1.35 } };
-  var EX = { feed: [-7, 0], melt: [-4.5, 0], fine: [-2, 0], stir: [0, 0], form: [5, 0], meas: [5, -2.2], cool: [5, -4.4] };
+  var EX = { feed: [-11, 2.5], melt: [-7, 0], fine: [-3, 2], stir: [0, 4], form: [7, 1], meas: [7, -3.2], cool: [7, -7.4] };   // 분해: 설비 사이를 넓게 벌리고 위아래로도 엇갈린다
   S.PLANT_BOX = BOX;
 
   function mkFlowTex() {  // 아래로 흐르는 줄무늬(면 위 유리 흐름). offset.y를 움직인다
@@ -27,11 +27,13 @@
     _e.set(0, 0, turned ? Math.PI / 2 : 0); _q.setFromEuler(_e); _s.set(s, s, s); im.setMatrixAt(j, _m.compose(_p.set(x, y, z), _q, _s));
   }
   // 리본(루트 → 스캐너 바까지 유리 색 → 식은 회색). 가장자리 띠는 1.5배 두껍게
+  var GL = new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: .13, side: T.DoubleSide, depthWrite: false });
   function ribbon(kk, y0, y1, op) {
     var g = new T.PlaneGeometry(RX1 - RX0, y0 - y1, 1, 10), col = [], ca = new T.Color(MELT), cb = new T.Color(0xcccccc), cc = new T.Color(), py = (y0 + y1) / 2;
     for (var n = 0; n < g.attributes.position.count; n++) { cc.copy(ca).lerp(cb, K.k01((ROOT - (py + g.attributes.position.getY(n))) / 6.2)); col.push(cc.r, cc.g, cc.b); }
     g.setAttribute("color", new T.Float32BufferAttribute(col, 3));
     var mt = new T.MeshBasicMaterial({ vertexColors: true, transparent: true, opacity: op, side: T.DoubleSide, depthWrite: false }); kk.mesh(g, mt, (RX0 + RX1) / 2, py, 0);
+    [[.27, .16], [.66, .07]].forEach(function (a) { kk.mesh(new T.PlaneGeometry((RX1 - RX0) * a[1], y0 - y1), GL, RX0 + (RX1 - RX0) * a[0], py, .03); });   // 판 유리 느낌: 세로로 비친 빛 두 줄
     [RX0, RX1].forEach(function (x) { var e = kk.mesh(new T.BoxGeometry(.3, y0 - y1, .09), mt, x, py, 0); e.geometry.setAttribute("color", new T.Float32BufferAttribute(new Array(24 * 3).fill(0).map(function (v, q) { var yy = py + e.geometry.attributes.position.getY(Math.floor(q / 3)); cc.copy(ca).lerp(cb, K.k01((ROOT - yy) / 6.2)); return [cc.r, cc.g, cc.b][q % 3]; }), 3)); });
   }
 
@@ -188,7 +190,7 @@
     ribbon(k, -7.2, -10, .5);
     k.edge(k.box(BX1 - BX0 + .4, 1.05, .2, B.struct, (BX0 + BX1) / 2, MY + .68, .9, true)); k.edge(k.box(BX1 - BX0 + .4, 1.05, .2, B.struct, (BX0 + BX1) / 2, MY - .68, .9, true));
     P.scanBar(k, PT.map(function (p, n) { return P.ptX(n); }));
-    A.scan = [k.keep(k.box(.5, .6, .3, B.white, BX0, MY, 2.05)), k.keep(k.box(.12, .22, .04, B.white, BX0, MY, .08))];
+    A.scan = [k.keep(k.box(.5, .6, .3, B.white, BX0, MY, 2.05)), k.keep(k.box(.09, 1.5, .04, B.white, BX0, MY, .08))];   // 머리 + 판 위 스캔선(움직임만 보인다. 값은 6·7장)
     A.dots = [];
     PT.forEach(function (p, n) {
       var x = P.ptX(n), mt = p.representative ? B.red : p.eligible ? B.p1 : B.grey6, d = k.keep(k.mesh(new T.SphereGeometry(.17, 12, 10), mt, x, MY + .42, 1.8));
@@ -225,6 +227,12 @@
     // 작업대(용해~교반이 올라앉은 층) + 다리, 바닥 방향 화살표 띠
     baseK.box(42, .3, 10, B.struct, -15.5, PY - .15, 0).receiveShadow = S.SHADOW;
     for (i = 0; i < 8; i++) baseK.box(.4, PY - FY, .4, B.struct, -36 + (i % 4) * 13.6, (PY + FY) / 2, i < 4 ? -4.6 : 4.6);
+    // v6: 작업대 뒤 난간·배관 받침대(가스·냉각수·공기 3줄)·바닥 안전선·현장 조작반(겉모습만, 설명용 예시)
+    baseK.rail(-36.4, -4.9, 5.4, -4.9, PY); baseK.box(13.4, .03, .14, B.yellow, -19, PY + .02, 4.75);
+    for (i = 0; i < 5; i++) { baseK.box(.25, 11.2, .25, B.struct, -34 + i * 9.6, PY + 5.6, -5.5); baseK.box(.2, .2, 1.5, B.struct, -34 + i * 9.6, PY + 10.5, -4.9); }
+    [[B.yellow, -4.4], [B.pipeB, -4.9], [B.pipeA, -5.3]].forEach(function (a) { baseK.cylx(.14, 40.4, a[0], -14.8, PY + 10.75, a[1], 10); });
+    [-22.5, -19.1, -15.7].forEach(function (x) { baseK.cyl(.05, .05, 3.1, B.yellow, x, PY + 9.2, -4.4, 6); });   // 버너로 내려가는 가스 가지관
+    baseK.box(.9, 1.1, .5, B.cab, 2.9, PY + .55, 3.9, true); baseK.box(.8, .5, .06, B.headW, 2.9, PY + 1.45, 3.9).rotation.x = -.35;
     K.bake(bg);
     S.arrows = baseK.inst(new T.ConeGeometry(.7, 1.6, 3), new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: .5, toneMapped: false }), 14);
     // 누를 자리(설비 → 노드 선택). 설비 상자보다 사방 10% 크게
@@ -252,16 +260,16 @@
     K.lab("plant", fl(C.lbl3.feed), V(-31, 13.9, 0), function () { return sel === "all" || sel === "feed"; }, null, "", function (w, h, px, py, hw, hh) { return [16 + hw, 50 + hh]; });
     K.lab("plant", fl(C.lbl3.meas), V(BX0 + .6, MY, 1.9), function () { return sel === "meas" || sel === "form"; }, null, "", function (w, h, px, py, hw, hh) { return [16 + hw, h - 12]; });   // 칸 왼쪽 아래 빈 바닥 → 스캐너 바
     K.lab("plant", fl(C.lbl3.cool), V(BX1 + .3, -11.3, 1.5), function () { return sel === "all" || sel === "meas"; }, null, "dash", function (w, h, px, py, hw, hh) { return [w - 20 - hw, Math.min(h - 12, py + 40 + hh)]; });   // 서냉 구간 오른쪽 바깥
-    C.nodes3.slice(2, 6).forEach(function (n) { var b = BOX[n.key]; K.lab("plant", n.id + " " + n.name, V((b[0] + b[3]) / 2, n.key === "form" ? 4.6 : b[4] + .3, 0), function () { return sel === "all"; }, function () { S.onPick && S.onPick("plant", n.key); }); });
+    C.nodes3.slice(1, 7).forEach(function (n) { var b = BOX[n.key];   /* 01~06 이름표(전체 보기) */ K.lab("plant", n.id + " " + n.name, V((b[0] + b[3]) / 2, n.key === "form" ? 4.6 : b[4] + .3, 0), function () { return sel === "all"; }, function () { S.onPick && S.onPick("plant", n.key); }); });
 
-    K.reg("plant", { scene: scene, upd: upd, lim: [8, 200], pick: function () { return pickP; }, fit: function (d) { cam(d); }, enter: function () { home(1); S.setNode(sel, 0); }, dbg: function () { return K.boxPx(shift(BOX[sel === "all" ? "form" : sel], sel === "all" ? "form" : sel)).map(Math.round); } });
+    K.reg("plant", { scene: scene, upd: upd, lim: [8, 200], pick: function () { return pickP; }, fit: function (d) { cam(d); }, enter: function () { home(1); sensG.visible = !explodeTo; S.setNode(sel, 0); }, dbg: function () { return K.boxPx(shift(BOX[sel === "all" ? "form" : sel], sel === "all" ? "form" : sel)).map(Math.round); } });
     K.reg("pred", { scene: scene, upd: upd, lim: [4, 120], fit: function (d) { cam6(d); }, enter: function () { home(1); KEYS.forEach(function (q) { G[q].g.visible = q === "form" || q === "meas"; K.edgeOp(G[q].g, .12); K.fade(G[q].g, 1); }); baseK.g.visible = false; A3.x6.visible = false; ring6.visible = true; P6.spin = true; S.predPoint(P6.pt); cam6(0); },
       leave: function () { KEYS.forEach(function (q) { G[q].g.visible = true; }); baseK.g.visible = true; A3.x6.visible = true; ring6.visible = false; }, dbg: function () { return K.boxPx(BOX6).map(Math.round); } });
   }
   var BOX6 = [7.2, -9.1, 1.4, 20.8, -7.4, 2.2];   // 6장 주인공 = 측정 바(측정점 15개·고리·×)
   function home(sc) { if (plant.parent !== scene) scene.add(plant); plant.scale.setScalar(sc); plant.position.set(0, 0, 0); sensG.visible = false; }
-  function shift(b, k) { var e = EX[k], q = explodeTo; return e ? [b[0] + e[0] * q, b[1] + e[1] * q, b[2], b[3] + e[0] * q, b[4] + e[1] * q, b[5]] : (q ? [b[0] - 7, b[1] - 4.4, b[2], b[3] + 5, b[4], b[5]] : b); }
-  function cam(dur) { if (K.mode() !== "plant") return; var c = K.frame(shift(BOX[sel], sel), CAM[sel], sel === "all" ? [16, 50, 16, 56] : sel === "form" ? [24, 50, 24, 44] : sel === "feed" ? [60, 100, 60, 56] : [60, 60, 60, 56]); K.flyTo(c.tgt, c, dur); }
+  function shift(b, k) { var e = EX[k], q = explodeTo; return e ? [b[0] + e[0] * q, b[1] + e[1] * q, b[2], b[3] + e[0] * q, b[4] + e[1] * q, b[5]] : (q ? [b[0] - 11, b[1] - 7.4, b[2], b[3] + 7, b[4] + 4, b[5]] : b); }
+  function cam(dur) { if (K.mode() !== "plant") return; var c = K.frame(shift(BOX[sel], sel), CAM[sel], sel === "all" ? [6, 46, 6, 40] : sel === "form" ? [16, 48, 16, 40] : sel === "feed" ? [40, 90, 40, 48] : [36, 54, 36, 46]); K.flyTo(c.tgt, c, dur); }
   function cam6(dur) { if (K.mode() !== "pred") return; var c = K.frame(BOX6, { th: 0, ph: 1.3 }, [12, 20, 12, 44]); if (P6.spin && K.orb.rul) c.th = K.orb.th; K.orb.rul = true; K.flyTo(c.tgt, c, dur); }
   function upd(dt, now, tt) {
     if (playing && !K.reduce) ft += dt;
@@ -279,7 +287,7 @@
   // 고른 설비만 또렷하게(.14로 흐림). 테두리 선은 평소 .12, 고른 설비·분해 때 .45
   function look() { KEYS.forEach(function (k) { K.edgeOp(G[k].g, explodeTo || sel === k ? .45 : .12); K.fade(G[k].g, sel === "all" || sel === k ? 1 : .14); }); if (sel === "all") K.fade(G.cool.g, 1); }
   S.setNode = function (key, dur) { sel = key; look(); cam(dur == null ? 1000 : dur); };
-  S.explode = function (on) { explodeTo = on ? 1 : 0; look(); cam(1000); };
+  S.explode = function (on) { explodeTo = on ? 1 : 0; if (K.mode() === "plant") sensG.visible = !on; look(); cam(1000); };   // 센서 자리 표시는 분해 때 숨긴다(설비와 같이 밀리지 않는다)
   S.flowPlay = function (on) { playing = on; };
   S.plantPt = function () { var b = shift(BOX[sel === "all" ? "form" : sel], sel === "all" ? "form" : sel), q = K.boxPx(b); return [(q[0] + q[2]) / 2, (q[1] + q[3]) / 2]; };
   S.predPoint = function (pt) { P6.pt = pt; var d = A3.dots[pt]; if (d) { ring6.position.copy(d.position); } };

@@ -48,7 +48,7 @@ b, .num { font-variant-numeric: tabular-nums; }
 .stage { position: absolute; inset: 0; }
 .stage canvas { display: block; touch-action: none; }
 .stage .msg3d { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(420px, 90%); text-align: center; font-size: 16px; line-height: 26px; color: #fff; background: #000; border: 1px solid var(--t4); border-radius: 22px; padding: 16px 20px; }
-#ch1 .stage .msg3d, #ch2 .stage .msg3d { left: 30%; top: 82%; }
+#ch1 .stage .msg3d { left: 30%; top: 82%; }
 .fit { position: absolute; inset: 0; pointer-events: none; }
 .fit > *, .fit .cell { pointer-events: auto; }
 .lbl-layer { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
@@ -63,7 +63,8 @@ button.lbl:hover { background: #fff; color: #000; }
 .info.fx, .tabs.fx { filter: blur(22px); transition-duration: .8s; transition-delay: .3s; }
 .ch.in .fx { opacity: 1; filter: none; letter-spacing: inherit; }
 .ch.in h1.fx, .ch.in h2.fx { letter-spacing: -0.04em; }
-@media (prefers-reduced-motion: reduce) { #wrap { transition: none; } .fx { filter: none; letter-spacing: inherit; transition: none; } }
+.still #wrap { transition: none; } .still .fx { filter: none; letter-spacing: inherit; transition: none; }   /* 움직임 끄기 단추(body.still). OS 설정이 아니라 사용자가 고른다 */
+.mv-btn { margin-right: 8px; border-width: 1px; color: var(--t2); } .mv-btn[aria-pressed="false"] { color: #fff; border-color: #fff; }
 
 /* 버튼: 알약(2px 테두리) + 올리면 마우스 자리에서 흰 원이 퍼져 채움 */
 .btn { position: relative; overflow: hidden; height: 44px; padding: 0 22px; min-width: 96px; border: 2px solid var(--t4); border-radius: 22px; font-size: var(--lab); font-weight: 700; white-space: nowrap; background: #000; transition: color .5s ease-in .1s, border-color var(--tr); isolation: isolate; }
@@ -95,7 +96,6 @@ h2 { font-size: calc(4 * var(--rem)); line-height: 1.45; font-weight: 700; lette
 .shade { position: absolute; inset: 0; background: linear-gradient(180deg, #000 calc(var(--hd) + 40px), rgba(0,0,0,0) calc(var(--hd) + 80px)), linear-gradient(90deg, #000 0, #000 45%, rgba(0,0,0,0) 65%); pointer-events: none; }
 /* 1·2장: 헤더 아래 40px은 #000이라 장 번호(#pager) 검정 상자가 따로 보이지 않는다 */
 /* 2장: 3D 위쪽(헤더 아래 200px)에 검정 그늘 — 밝은 설비(녹은 유리) 위에서도 눈길 글자·제목이 읽히게. 이름표는 그늘 위층 */
-#ch2 .stage { isolation: isolate; } #ch2 .stage::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(180deg, #000 calc(var(--hd) + 40px), rgba(0,0,0,.85) calc(var(--hd) + 60px), rgba(0,0,0,0) calc(var(--hd) + 200px)); }   /* 헤더 아래 40px(눈길 글자·장 번호 줄)은 #000: 빨강 눈길 글자는 검정 위에서만 4.5:1이 된다(측정 check/up2_summary_contrast.txt) */ #ch2 .lbl-layer { z-index: 2; }
 .intro-txt { position: absolute; left: var(--L); top: calc(var(--hd) + 40px); width: min(610px, 50vw); }
 h1 { font-size: calc(4.8 * var(--rem)); line-height: 1.25; font-weight: 700; letter-spacing: -0.04em; margin: 8px 0 28px; white-space: nowrap; }
 .facts { list-style: none; }
@@ -150,7 +150,6 @@ th { font-weight: 700; color: var(--t3); } td { color: #fff; font-weight: 500; }
 td.sub, th.sub { color: var(--t2); font-weight: 400; }
 
 /* 02 현장: 카드(구역 번호 → 제목 → 115칸 띠 → 본문 → 자세히 → 출처) */
-.card2 { top: auto; bottom: calc(var(--bb) + 58px); max-height: calc(100vh - var(--tabs) - 52px - 16px - var(--bb) - 58px); }
 .card2 .eye2 { font-size: var(--lab); font-weight: 700; color: var(--red); }
 .band { display: flex; height: 8px; gap: 1px; margin: 8px 0 4px; } .band i { flex: 1; background: var(--ln); } .band i.on { background: #fff; }
 .band i.outz { background: repeating-linear-gradient(135deg, rgba(255,255,255,.5) 0 1px, transparent 1px 3px); }
@@ -257,7 +256,6 @@ input[type=range]::-moz-range-track { height: 4px; border-radius: 2px; backgroun
 .panel7 #gA { flex: 1.25; }
 .nw { white-space: nowrap; }
 .sub1 { font-size: var(--body); line-height: 1.5; font-weight: 500; color: #fff; margin: -14px 0 18px; word-break: keep-all; }
-.lead2 { position: absolute; left: var(--L); top: calc(var(--tabs) + 62px); background: #000; padding: 6px 10px; font-size: var(--body); line-height: 1.5; color: var(--t2); }
 #ttl6 { color: rgba(255,255,255,.6); } .p6 > .chip { position: absolute; right: 20px; top: 20px; } .p6 .v6 { margin-top: 0; }   /* 지점 칩은 탭 줄 오른쪽 끝(출처 줄 자리 확보) */ .key6 { line-height: 1.25; }
 /* 3차(09 김고와): 5장 05 지표 카드 둘째 줄 자리, 6장 둘째 탭 막대 자리 */
 .mc { margin-top: 3px; padding-top: 3px; } .mc p { line-height: 1.3; } .mc ~ details { margin-top: 4px; } .info:has(.mc) { padding-top: 12px; padding-bottom: 12px; } .info:has(.mc) h3 { margin-top: 2px; } .info:has(.mc) .src { padding-top: 2px; }   /* 합격선 줄(두 줄) 자리 */
@@ -323,4 +321,63 @@ input[type=range]::-moz-range-track { height: 4px; border-radius: 2px; backgroun
   #ch7 .fit { display: flex; flex-direction: column; } #ch7 .fit > * { flex: none; }
   .ban7 { position: sticky; z-index: 3; order: -1; left: auto; top: 0; height: 40px; max-width: none; } .beep7 { position: static; transform: none; background: none; color: #000; margin-left: auto; }
   .pg7, .pa7 { display: block; } .panel7 { padding-bottom: 14px; } .a3d { height: 130px; } .hw7 { position: static; margin-top: 10px; border: 1px solid var(--t4); border-radius: 12px; }
+}
+
+/* ===== v6·v7: 현장 운영(2장)·운전자 시점(3장)·화면 톤 정리 ===== */
+/* 색 뜻을 한곳에: --heat = 용해·성형 열기(3D 녹은 유리 색과 같은 값), --a0~--a3 = 정상·주의·경고·위험. 상태는 늘 모양(아이콘) + 글자 + 색 세 가지로 같이 적는다 */
+:root { --heat: #F37321; --pn: rgba(255,255,255,.06); --c2t: 236px; --c2b: 112px; --c2w: 340px; --c2r: 74px; --c2g: 16px; }
+@media (max-width: 1100px), (max-height: 780px) { :root { --c2t: 220px; --c2w: 316px; --c2r: 64px; --c2g: 14px; } }
+.info, .panel7, .cell, .b3d, .dw6 { box-shadow: inset 0 1px 0 var(--pn); }   /* 판 위쪽 가는 빛 한 줄 */
+.dw6 { box-shadow: inset 0 1px 0 var(--pn), 0 0 0 14px #000; }
+.kic { vertical-align: -2px; margin-right: 3px; } .kic path { fill: var(--heat); }
+/* 2장 = 3D 칸(왼쪽) + 카드(오른쪽) + 조작 도크(아래 두 줄). 3D 위에는 단추·카드·안내를 얹지 않는다. 1280: 3D x30~850·y236~688, 카드 866~1206, 도크 696~788 */
+.cell2 { top: var(--c2t); bottom: var(--c2b); right: calc(var(--c2r) + var(--c2w) + var(--c2g)); display: flex; flex-direction: column; background: #000; }
+.cell2 .stage { position: relative; inset: auto; flex: 1; min-height: 0; overflow: hidden; }
+.cap2 { flex: none; padding: 4px 12px 5px; border-top: 1px solid var(--ln); font-size: 14px; line-height: 20px; font-weight: 500; color: var(--t2); } .cap2 span + span::before { content: " · "; }
+.card2 { top: var(--c2t); bottom: var(--c2b); right: var(--c2r); width: var(--c2w); padding: 12px 18px 10px; }
+.card2 .eye2 { line-height: 21px; } .card2 h3 { font-size: 22px; line-height: 1.4; margin-top: 1px; } .card2 .core { margin-top: 2px; }
+.ops-st { margin: 0 -6px 6px; padding: 5px 8px 6px 10px; border-left: 4px solid var(--a0); border-radius: 4px 10px 10px 4px; background: rgba(255,255,255,.07); }
+.ops-st.m1 { border-left-color: var(--a1); } .ops-st.m2 { border-left-color: var(--a3); } .ops-st.mn { border-left-color: var(--t4); }   /* 값 없음 = 회색(정상 초록과 다르다) */
+.ops-st .l1 { display: flex; align-items: center; gap: 7px; font-size: var(--body); line-height: 26px; } .ops-st .l1 b { font-weight: 700; white-space: nowrap; } .ops-st .ic7 { vertical-align: 0; flex: none; }
+.ops-st .osrc { display: inline-block; margin: 2px 0 3px; padding: 0 8px; border: 1px dashed var(--t4); border-radius: 10px; font-size: 14px; line-height: 20px; font-weight: 500; color: var(--t2); white-space: nowrap; }
+.ops-st .osrc.real { border-style: solid; border-color: #fff; color: #fff; font-weight: 700; }   /* 점선 = 예시 시나리오, 실선 = 사후 판정 재생 */
+.ops-st .l2 { font-size: 14px; line-height: 21px; font-weight: 500; color: var(--t2); } .ops-st .l3 { color: var(--t3); }
+.stp { display: inline-flex; gap: 4px; flex: none; margin-left: auto; } .stp button { min-width: 30px; height: 28px; padding: 0 7px; border: 1px solid var(--t4); border-radius: 14px; font-size: 14px; font-weight: 700; color: #fff; background: #000; } .stp button:hover { background: #fff; color: #000; }
+.xl { flex: none; height: 28px; padding: 0 10px; border: 1px solid var(--t4); border-radius: 14px; font-size: 14px; font-weight: 700; color: #fff; background: #000; white-space: nowrap; transition: background var(--tr), color var(--tr); } .xl:hover { background: #fff; color: #000; }
+.info > .xl { position: absolute; right: 22px; top: 12px; }
+.z2 { margin-top: 5px; border-top: 1px solid var(--ln); } .z2 > div { display: flex; gap: 8px; padding: 3px 0; border-bottom: 1px solid var(--ln); }
+.z2 dt { flex: 0 0 40px; font-size: var(--lab); line-height: 22px; font-weight: 700; color: var(--t3); } .z2 dd { flex: 1; font-size: var(--body); line-height: 22px; font-weight: 500; color: #fff; }
+.card2 details { margin-top: 4px; } .card2 details .z2 { display: none; } .card2.lk > .z2:not(.wk) { display: none; } .card2.lk details .z2 { display: block; }   /* 카드가 넘칠 때만(상태 줄이 긴 사후 판정 재생 등) 위치·경계·동선을 '자세히' 안으로 옮긴다 */
+.foot2 { margin-top: auto; padding-top: 4px; display: flex; align-items: center; justify-content: space-between; gap: 8px; } .foot2 .src, .card2 .foot2 .src { margin: 0; padding: 0; }
+.dock2 { position: absolute; left: var(--L); right: var(--c2r); bottom: 12px; height: 92px; display: flex; flex-direction: column; gap: 4px; pointer-events: auto; }
+.drow { display: flex; align-items: center; gap: 8px; height: 44px; }
+.dcap { flex: none; font-size: 14px; line-height: 20px; font-weight: 700; color: var(--t2); white-space: nowrap; } .dc2 { margin-left: auto; }
+#ch2 .tabs { position: static; flex: 1; min-width: 0; gap: 6px; } #ch2 .tabs button { height: 44px; padding: 0 2px; } #ch2 .tabs button.outz { display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.15; } #ch2 .tabs .chip { margin: 1px 0 0; line-height: 15px; }
+.dock2 .zoom { display: flex; gap: 6px; flex: none; } .dock2 .zoom .btn { height: 44px; min-width: 0; padding: 0 14px; }
+/* 상태 단추 = 각진 조작 단추(묶음 테두리), 작업자 단추 = 둥근 알약. 둘 다 누름 높이 44px */
+.seg { display: flex; gap: 0; border: 1px solid var(--t4); border-radius: 10px; overflow: hidden; } .dock2 .btn.sm { height: 44px; min-width: 0; padding: 0 12px; display: inline-flex; align-items: center; gap: 5px; } .dock2 .btn .ic7 { vertical-align: 0; flex: none; }
+.seg .btn.sm { height: 42px; border: 0; border-radius: 0; } .seg .btn.sm + .btn.sm { border-left: 1px solid var(--t4); } .seg .btn.auto { color: var(--t2); }
+.seg .btn[aria-pressed="true"] { background: rgba(255,255,255,.2); box-shadow: inset 0 0 0 2px #fff; } .seg .btn[aria-pressed="true"]:hover { background: #000; color: #fff; }   /* 흰 테두리 선택(빨강은 이상 대응 색과 헷갈린다) */
+#opsLink { border-radius: 10px; } #opsLink[aria-pressed="true"] { border-color: #fff; box-shadow: inset 0 0 0 2px #fff; background: rgba(255,255,255,.14); }
+.crew2 { display: flex; gap: 6px; }
+.crew2 button { height: 44px; padding: 0 12px 0 9px; border: 1px solid var(--t4); border-radius: 22px; display: inline-flex; align-items: center; gap: 5px; font-size: var(--lab); font-weight: 700; white-space: nowrap; background: #000; transition: background var(--tr), color var(--tr); }
+.crew2 button:hover { background: #fff; color: #000; } .crew2 button[aria-pressed="true"] { border: 2px solid var(--red); padding: 0 11px 0 8px; } .crew2 .ci { display: flex; } .crew2 .ic7 { vertical-align: 0; }
+/* 3장 패널: 번호·이름 옆에 맡은 일(EQ.job), 운전자 시점 두 줄 */
+.chl { display: flex; align-items: center; gap: 8px; padding-right: 104px; } .chl .jb { font-size: 14px; line-height: 20px; font-weight: 500; color: var(--t2); }
+.op3 { border-bottom: 1px solid var(--ln); padding: 4px 0; } .op3 > div { display: flex; gap: 10px; padding: 2px 0; }
+.info:has(.op3) { padding-top: 10px; padding-bottom: 8px; } .info:has(.op3) .io { margin-top: 6px; } .info:has(.op3) .io > div { padding-top: 6px; padding-bottom: 6px; } .info:has(.op3) details { margin-top: 4px; } .info:has(.op3) .src { padding-top: 4px; }
+.op3 b { flex: 0 0 62px; font-size: 14px; line-height: 20px; font-weight: 700; color: var(--heat); } .op3 p { flex: 1; font-size: var(--cellf); line-height: 1.4; font-weight: 500; color: #fff; }
+/* 7장: 60초 뒤 예측값이 묻히지 않게 흰 굵은 글자로, 이력 줄 오른쪽에 현장 대응 단추 */
+#rPred { color: #fff; font-weight: 700; } .hb7 { display: flex; gap: 16px; flex: none; }
+@media (max-width: 1100px), (max-height: 780px) {
+  .card2 { padding: 10px 14px 8px; } .dock2 .btn.sm { padding: 0 7px; } .crew2 { gap: 4px; } .crew2 button { padding: 0 8px 0 6px; } .crew2 button[aria-pressed="true"] { padding: 0 7px 0 5px; } .hb7 { gap: 12px; }
+  .info > .xl { right: 18px; top: 10px; } .drow { gap: 6px; } #ch2 .tabs { gap: 4px; } .dock2 .zoom .btn { padding: 0 10px; } #ch2 .tabs .chip { padding: 0 4px; }
+}
+@media (max-width: 820px) {   /* 세로로 긴 화면: 누를 자리를 44px 가까이로 키운다. 2장도 6·7장처럼 위에서 아래로 쌓고 장 안에서 스크롤(제목 → 3D → 도크 → 카드) */
+  input[type=range] { height: 44px; } .chips7 button { height: 36px; } .tl7 button, .snd7 { height: 44px; } .tabs7 { height: 44px; } #pts6 button { height: 40px; } .hist7 button { line-height: 28px; }
+  #ch2 .fit { overflow-y: auto; pointer-events: auto; padding: calc(var(--hd) + 8px) 12px 80px; display: flex; flex-direction: column; }
+  #ch2 .top-c, #ch2 .top-c h2, .cell2, .card2, .dock2 { position: static; width: auto; } #ch2 .top-c h2 { white-space: normal; font-size: 26px; }
+  .cell2 { flex: none; height: 56vh; margin-top: 8px; } .dock2 { order: 2; height: auto; margin-top: 10px; } .drow { height: auto; flex-wrap: wrap; } .dc2 { margin-left: 0; flex-basis: 100%; }
+  #ch2 .tabs { flex-basis: 100%; overflow-x: auto; } #ch2 .tabs button { flex: 0 0 auto; padding: 0 12px; } .crew2 { flex-wrap: wrap; }
+  .card2 { order: 3; flex: none; margin-top: 10px; overflow: visible; }
 }

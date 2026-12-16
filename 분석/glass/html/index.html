@@ -11,6 +11,7 @@
 <header id="hd">
   <a class="logo" href="#1"><span class="lg-l"></span><span class="lg-s"></span></a>
   <nav class="gnb" aria-label="장 메뉴"></nav>
+  <button type="button" id="mvBtn" class="auto-btn mv-btn" aria-pressed="true" aria-label="움직임(애니메이션)"></button>
   <button type="button" id="autoBtn" class="auto-btn" aria-pressed="false">자동 재생</button>
 </header>
 <nav class="quick" aria-label="장 이동"></nav>
@@ -37,18 +38,28 @@
   </div>
 </section>
 
-<section class="ch" id="ch2">
-  <div class="stage" data-mode="site"></div>
-  <div class="fit">
+<section class="ch c3d" id="ch2">
+  <div class="fit" data-scroll>
     <div class="top-c"><p class="eye fx"></p><h2 class="fx"></h2></div>
-    <div class="tabs fx" role="tablist" id="zoneTabs" aria-label="구역"></div>
-    <p class="lead2 fx" id="lead2"></p>
+    <div class="cell cell2"><div class="stage" data-mode="site"></div><p class="cap2" id="cap2"></p></div>
     <div class="info card2 fx" id="zoneInfo" aria-live="polite"></div>
-    <div class="row-b zoom">
-      <button type="button" class="circ" data-zoom="-1" aria-label="확대">+</button>
-      <button type="button" class="circ" data-zoom="1" aria-label="축소">−</button>
-      <button type="button" class="btn" id="ovBtn">전체 보기</button>
-      <span class="hint" id="help2"></span>
+    <div class="ops2 dock2" id="ops2">
+      <div class="drow">
+        <span class="dcap" id="zoneCap"></span>
+        <div class="tabs fx" role="tablist" id="zoneTabs" aria-labelledby="zoneCap"></div>
+        <span class="zoom">
+          <button type="button" class="btn" id="ovBtn">전체 보기</button>
+          <button type="button" class="circ" data-zoom="-1" aria-label="확대">+</button>
+          <button type="button" class="circ" data-zoom="1" aria-label="축소">−</button>
+        </span>
+      </div>
+      <div class="drow">
+        <span class="dcap" id="opsCap"></span>
+        <div class="seg" id="opsSeg" role="group" aria-labelledby="opsCap"></div>
+        <button type="button" class="btn sm" id="opsLink" aria-pressed="false"></button>
+        <span class="dcap dc2" id="crewCap"></span>
+        <div class="crew2" id="crew" role="group" aria-labelledby="crewCap"></div>
+      </div>
     </div>
   </div>
 </section>
@@ -163,7 +174,7 @@
         <div class="nums7" id="nums7" aria-hidden="true"></div>
         <div class="chips7" id="chips7"></div>
         <p class="d28" id="d28"></p>
-        <div class="hist7"><span id="hist1"></span><button type="button" id="histBtn" aria-expanded="false"></button></div>
+        <div class="hist7"><span id="hist1"></span><span class="hb7"><button type="button" id="opsBtn7"></button><button type="button" id="histBtn" aria-expanded="false"></button></span></div>
       </div>
       <div class="hw7" id="hw7" hidden>
         <button type="button" class="btn sm" id="hw7x">닫기</button>
@@ -185,6 +196,7 @@
 <script src="scene_plant.js"></script>
 <script src="scene_data.js"></script>
 <script src="scene_alarm.js"></script>
+<script src="scene_ops.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

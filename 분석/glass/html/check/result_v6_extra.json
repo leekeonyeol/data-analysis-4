@@ -1,0 +1,384 @@
+{
+ "errors": [
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2"
+  },
+  {
+   "job": "2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2"
+  },
+  {
+   "job": "2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2"
+  },
+  {
+   "job": "2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2"
+  },
+  {
+   "job": "2&ops=2&zone=2&ot=40",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&ops=2&zone=2&ot=40"
+  },
+  {
+   "job": "2&ops=2&zone=2&ot=40",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&ops=2&zone=2&ot=40"
+  },
+  {
+   "job": "2&ops=2&zone=2&ot=40",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&ops=2&zone=2&ot=40"
+  },
+  {
+   "job": "2&ops=2&zone=2&ot=40",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&ops=2&zone=2&ot=40"
+  },
+  {
+   "job": "3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3"
+  },
+  {
+   "job": "3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3"
+  },
+  {
+   "job": "3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3"
+  },
+  {
+   "job": "3",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3"
+  },
+  {
+   "job": "3&mod=5",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "3&mod=5",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "3&mod=5",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "3&mod=5",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#3&mod=5"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "4",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#4"
+  },
+  {
+   "job": "6",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "6",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "6",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "6",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#6"
+  },
+  {
+   "job": "7&tab=a&t=5400",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "7&tab=a&t=5400",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "7&tab=a&t=5400",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "7&tab=a&t=5400",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "7&tab=a&t=5280",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5280"
+  },
+  {
+   "job": "7&tab=a&t=5280",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5280"
+  },
+  {
+   "job": "7&tab=a&t=5280",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5280"
+  },
+  {
+   "job": "7&tab=a&t=5280",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5280"
+  },
+  {
+   "job": "2&zone=2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2"
+  },
+  {
+   "job": "2&zone=2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2"
+  },
+  {
+   "job": "2&zone=2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2"
+  },
+  {
+   "job": "2&zone=2",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&zone=2"
+  },
+  {
+   "job": "v6_확인_창크기변경_전_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&ops=1&zone=6"
+  },
+  {
+   "job": "v6_확인_창크기변경_전_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&ops=1&zone=6"
+  },
+  {
+   "job": "v6_확인_창크기변경_전_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&ops=1&zone=6"
+  },
+  {
+   "job": "v6_확인_창크기변경_전_1280.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&ops=1&zone=6"
+  },
+  {
+   "job": "v6_확인_2장_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&ops=2&zone=6&ot=40"
+  },
+  {
+   "job": "v6_확인_2장_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&ops=2&zone=6&ot=40"
+  },
+  {
+   "job": "v6_확인_2장_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&ops=2&zone=6&ot=40"
+  },
+  {
+   "job": "v6_확인_2장_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#2&ops=2&zone=6&ot=40"
+  },
+  {
+   "job": "v6_확인_7장_경보탭_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "v6_확인_7장_경보탭_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "v6_확인_7장_경보탭_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "v6_확인_7장_경보탭_세로_768.png",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#7&tab=a&t=5400"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  },
+  {
+   "job": "1",
+   "kind": "log.warning",
+   "text": "Tracking Prevention blocked access to storage for https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js. file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html#1"
+  }
+ ],
+ "results": [
+  {
+   "job": "1",
+   "js": "{\"fps5s\":60.1,\"mode\":\"intro\",\"draw\":{\"calls\":338,\"triangles\":83556},\"ms\":3.8}"
+  },
+  {
+   "job": "2",
+   "js": "{\"fps5s\":60.1,\"mode\":\"site\",\"draw\":{\"calls\":295,\"triangles\":82929},\"ms\":3.8}"
+  },
+  {
+   "job": "2&ops=2&zone=2&ot=40",
+   "js": "{\"fps5s\":59.9,\"mode\":\"site\",\"draw\":{\"calls\":261,\"triangles\":82551},\"ms\":3.2}"
+  },
+  {
+   "job": "3",
+   "js": "{\"fps5s\":59.7,\"mode\":\"plant\",\"draw\":{\"calls\":171,\"triangles\":36482},\"ms\":6}"
+  },
+  {
+   "job": "3&mod=5",
+   "js": "{\"fps5s\":53.1,\"mode\":\"plant\",\"draw\":{\"calls\":172,\"triangles\":37864},\"ms\":3.3}"
+  },
+  {
+   "job": "4",
+   "js": "{\"fps5s\":60,\"mode\":\"flow\",\"draw\":{\"calls\":217,\"triangles\":66578},\"ms\":6.6}"
+  },
+  {
+   "job": "6",
+   "js": "{\"fps5s\":60,\"mode\":\"pred\",\"draw\":{\"calls\":77,\"triangles\":12462},\"ms\":4}"
+  },
+  {
+   "job": "7&tab=a&t=5400",
+   "js": "{\"fps5s\":59.8,\"mode\":\"alarm\",\"draw\":{\"calls\":41,\"triangles\":5540},\"ms\":1}"
+  },
+  {
+   "job": "7&tab=a&t=5280",
+   "js": "현장 대응 누름"
+  },
+  {
+   "job": "v6_확인_7장에서_현장대응_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#mvBtn:움직임 끄기\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"성형부 바로 아래층, 정답이 나오는 자리\",62,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":35,\"th\":0.2,\"ph\":1.35},\"draw\":{\"calls\":294,\"triangles\":82965},\"labels\":[\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":5.4},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":3,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":true,\"mode\":1,\"zone\":5,\"ln\":2,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"측정값 재확인 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":1,\"zone\":5,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.61,-84,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",1.63,12,38,-23],[\"meas\",\"hold\",1,15,29,-24],[\"post\",\"walk\",0.35,46,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"라인 경고◀88분▶사후 판정(60초 뒤 실측) 재생89:00 뒤 60~69초 실측 · 나쁜 지점 10대응 예시: 주의i예측(지점 0) 13.040 mm · 판정에 안 씀\",\"eye\":\"구역 ⑥ · 계측 구역\",\"h3\":\"성형부 바로 아래층, 정답이 나오는 자리\",\"rows\":[\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\",\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\"],\"seg\":\"정상 가동 주의[고름] 이상 대응\",\"link\":\"true\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 측정값 재확인 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "js": "두 칸 넘김"
+  },
+  {
+   "job": "v6_확인_2장_판정따르기_시각넘김_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#mvBtn:움직임 끄기\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"성형부 바로 아래층, 정답이 나오는 자리\",62,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":62,\"th\":0.2,\"ph\":1.1},\"draw\":{\"calls\":313,\"triangles\":86225},\"labels\":[\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":8.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":3,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":true,\"mode\":2,\"zone\":5,\"ln\":3,\"crew\":-1,\"now\":[\"이동 중\",\"이동 중\",\"이동 중\",\"측정값 재확인 중\",\"검사대 확인\",\"출동 중\"],\"d3\":{\"mode\":2,\"zone\":5,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",1.58,-93,0,-27],[\"hot\",\"walk\",1.69,-25,45,-25],[\"form\",\"walk\",6.84,12,29,-23],[\"meas\",\"hold\",1,15,29,-24],[\"post\",\"task\",1,57,0,5],[\"crew\",\"run\",1.7,-42,0,14],[\"crew\",\"run\",1.85,-42,0,10]]}},\"strip\":\"라인 위험◀90분▶사후 판정(60초 뒤 실측) 재생91:00 뒤 60~69초 실측 · 나쁜 지점 13대응 예시: 이상 대응i예측(지점 0) 13.040 mm · 판정에 안 씀\",\"eye\":\"구역 ⑥ · 계측 구역\",\"h3\":\"성형부 바로 아래층, 정답이 나오는 자리\",\"rows\":[\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\",\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\"],\"seg\":\"정상 가동 주의 이상 대응[고름]\",\"link\":\"true\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 이동 중\",\"성형 담당: 이동 중\",\"계측 담당: 측정값 재확인 중\",\"후공정 담당: 검사대 확인\",\"보전 출동조(2명): 출동 중\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "2&zone=2",
+   "js": "설비 원리 누름"
+  },
+  {
+   "job": "v6_확인_2장에서_3장으로_1280.png",
+   "js": "{\"ch\":\"ch3\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#mvBtn:움직임 끄기\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:03 설비 원리 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"녹은 유리는 홈통을 넘쳐 한 장의 판이 된다\",1280,64,1280],\"h3\":[\"가루가 녹아 유리가 된다\",40,39.6],\"cell\":[30,329,739,716],\"s3\":{\"mode\":\"plant\",\"cam\":{\"dist\":32,\"th\":0.4,\"ph\":1.15},\"draw\":{\"calls\":117,\"triangles\":33626},\"labels\":[],\"box\":[158,55,549,338],\"ms\":4.3},\"lblHero\":[],\"roll\":-10.45,\"sub16\":{\"p.tag:14\":1,\"p.src:14\":1},\"textMin\":14,\"coreLines\":2,\"small\":[],\"op3\":[\"운전자 확인온도 1 칸(39번, 단위 미상)과 액면 계기\",\"이상 징후 (예시)덜 녹은 가루 더미가 넓어지면 가열⁠·투입 균형을 본다.\"]}"
+  },
+  {
+   "js": "현장 위치 누름"
+  },
+  {
+   "job": "v6_확인_3장에서_2장으로_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#mvBtn:움직임 끄기\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"고온동 맨 위층, 고열 구역의 시작\",31,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":55,\"th\":0.45,\"ph\":1.1},\"draw\":{\"calls\":238,\"triangles\":78515},\"labels\":[\"② 용해로\"],\"box\":null,\"ms\":6.9},\"lblHero\":[],\"roll\":-12.02,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":0,\"zone\":1,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"계단 이동 중\",\"측정값 재확인\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":0,\"zone\":1,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.76,-87,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"stair\",2.6,8,36,-22],[\"meas\",\"task\",2,17,29,-23],[\"post\",\"walk\",0.57,50,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"정상 가동예시 시나리오 · 실제 판정 아님전 구역 순회 중이다.\",\"eye\":\"구역 ② · 고열 구역\",\"h3\":\"고온동 맨 위층, 고열 구역의 시작\",\"rows\":[\"위치고온동 맨 위층 서쪽, 층의 절반.\",\"경계노란 난간 안이 고열 구역, 감시는 난간 밖.\",\"동선녹은 유리는 동쪽 청징조로 흐른다.\",\"위치고온동 맨 위층 서쪽, 층의 절반.\",\"경계노란 난간 안이 고열 구역, 감시는 난간 밖.\",\"동선녹은 유리는 동쪽 청징조로 흐른다.\"],\"seg\":\"정상 가동[고름] 주의 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 계단 이동 중\",\"계측 담당: 측정값 재확인\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_확인_창크기변경_전_1280.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1280x800\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#mvBtn:움직임 끄기\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1280,64,1280],\"h3\":[\"성형부 바로 아래층, 정답이 나오는 자리\",62,30.8],\"cell\":[30,236,850,688],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":62,\"th\":0.55,\"ph\":1.1},\"draw\":{\"calls\":323,\"triangles\":83761},\"labels\":[\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":3.5},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":1,\"zone\":5,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"측정값 재확인 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":1,\"zone\":5,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.48,-80,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",0.99,15,38,-24],[\"meas\",\"hold\",1,15,29,-24],[\"post\",\"walk\",0.16,43,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"주의예시 시나리오 · 실제 판정 아님⑥ 성형 직후 측정 · 측정값이 허용 범위를 벗어난 상황(가정)\",\"eye\":\"구역 ⑥ · 계측 구역\",\"h3\":\"성형부 바로 아래층, 정답이 나오는 자리\",\"rows\":[\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\",\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\"],\"seg\":\"정상 가동 주의[고름] 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 측정값 재확인 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[866,236,1206,688]}}"
+  },
+  {
+   "job": "v6_확인_창크기변경_2장_1280→1024.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"1024x768\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"#mvBtn:움직임 끄기\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",1024,51,1024],\"h3\":[\"성형부 바로 아래층, 정답이 나오는 자리\",62,30.8],\"cell\":[30,220,630,656],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":62,\"th\":0.55,\"ph\":1.1},\"draw\":{\"calls\":318,\"triangles\":83417},\"labels\":[\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":8},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.eye2:14\":1,\"dt:14\":3,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":1,\"zone\":5,\"crew\":-1,\"now\":[\"이동 중\",\"이동 중\",\"계단 이동 중\",\"측정값 재확인 중\",\"이동 중\",\"상황판 대기\"],\"d3\":{\"mode\":1,\"zone\":5,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.8,-89,0,-19],[\"hot\",\"walk\",1.05,-38,45,-25],[\"form\",\"stair\",2.95,7,36,-22],[\"meas\",\"hold\",1,15,29,-24],[\"post\",\"walk\",0.64,51,0,5],[\"crew\",\"wait\",0,-62,0,30],[\"crew\",\"wait\",0,-58,0,30]]}},\"strip\":\"주의예시 시나리오 · 실제 판정 아님⑥ 성형 직후 측정 · 측정값이 허용 범위를 벗어난 상황(가정)\",\"eye\":\"구역 ⑥ · 계측 구역\",\"h3\":\"성형부 바로 아래층, 정답이 나오는 자리\",\"rows\":[\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\",\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\"],\"seg\":\"정상 가동 주의[고름] 이상 대응\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 이동 중\",\"성형 담당: 계단 이동 중\",\"계측 담당: 측정값 재확인 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): 상황판 대기\"],\"card\":[644,220,960,656]}}"
+  },
+  {
+   "job": "v6_확인_2장_세로_768.png",
+   "js": "{\"ch\":\"ch2\",\"size\":\"768x1024\",\"overlap\":0,\"pairs\":[],\"minFont\":14,\"minFontEl\":\"a:인트로\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:02 현장 배치 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"입력은 투입⁠·온도 구역에서, 정답은 성형 바로 아래에\",729,38,729],\"h3\":[\"성형부 바로 아래층, 정답이 나오는 자리\",31,30.8],\"cell\":[12,158,741,732],\"s3\":{\"mode\":\"site\",\"cam\":{\"dist\":62,\"th\":0.55,\"ph\":1.1},\"draw\":{\"calls\":318,\"triangles\":86569},\"labels\":[\"⑥ 성형 직후 측정\"],\"box\":null,\"ms\":8.1},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.cap2#cap2:14\":1,\"p.osrc:14\":1,\"p.l2:14\":1,\"p.eye2:14\":1,\"dt:14\":3,\"p.bn:14\":1},\"textMin\":14,\"small\":[],\"ops\":{\"app\":{\"link\":false,\"mode\":2,\"zone\":5,\"crew\":-1,\"now\":[\"이동 중\",\"액면 계기⁠·감시창 확인\",\"이동 중\",\"측정값 재확인 중\",\"이동 중\",\"⑥ 성형 직후 측정 현장 점검 중\"],\"d3\":{\"mode\":2,\"zone\":5,\"follow\":-1,\"crew\":[[\"raw\",\"walk\",0.11,-71,0,-19],[\"hot\",\"task\",1,-39,45,-25],[\"form\",\"walk\",6.72,12,29,-23],[\"meas\",\"hold\",1,15,29,-24],[\"post\",\"walk\",0.48,48,0,5],[\"crew\",\"hold\",18,11,28,-23],[\"crew\",\"hold\",18,13,29,-23]]}},\"strip\":\"이상 대응예시 시나리오 · 실제 판정 아님⑥ 성형 직후 측정 · 측정값이 허용 범위를 벗어난 상황(가정)\",\"eye\":\"구역 ⑥ · 계측 구역\",\"h3\":\"성형부 바로 아래층, 정답이 나오는 자리\",\"rows\":[\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\",\"위치성형 탑 가운데 높이, 바가 판 폭을 가로지른다.\",\"경계측정 틈 앞 발판이 계측 구역이다.\",\"동선판은 측정을 지나 서냉로로 내려간다.\"],\"seg\":\"정상 가동 주의 이상 대응[고름]\",\"link\":\"false\",\"crew\":[\"원료 담당: 이동 중\",\"고온 순회 담당: 액면 계기⁠·감시창 확인\",\"성형 담당: 이동 중\",\"계측 담당: 측정값 재확인 중\",\"후공정 담당: 이동 중\",\"보전 출동조(2명): ⑥ 성형 직후 측정 현장 점검 중\"],\"card\":[12,996,741,1314]}}"
+  },
+  {
+   "job": "v6_확인_7장_경보탭_세로_768.png",
+   "js": "{\"ch\":\"ch7\",\"size\":\"768x1024\",\"overlap\":0,\"pairs\":[],\"onColor\":2,\"minFont\":14,\"minFontEl\":\"a:인트로\",\"clip\":[],\"clipN\":0,\"minContrast\":4.8,\"minContrastEl\":\"p.eye:07 직접 해보기 rgb(237, 28, 42)\",\"overflow\":[],\"title\":[\"학습 끝을 10~214분 중 어디로 옮겨도 20분 안에\",713,38,713],\"s3\":{\"mode\":\"alarm\",\"cam\":{\"dist\":7.2,\"th\":0,\"ph\":1.396},\"draw\":{\"calls\":41,\"triangles\":5540},\"labels\":[],\"box\":[119,30,566,122],\"ms\":0.7},\"lblHero\":[],\"roll\":0,\"sub16\":{\"p.hint#help7:14\":1,\"dt#r1n:14\":1,\"p.note#r1x:14\":1,\"dt#r2n:14\":1,\"dt#r3n:14\":1,\"p.note#r3x:14\":1,\"dt:14\":1,\"p.note#rTail:14\":1,\"p.note#r4x:14\":1,\"p.note#rng7:14\":1,\"p.lsd7#lsd7:14\":1,\"p.basis7#basis7:14\":1,\"p.sel7#sel7:14\":1,\"p.src#src7:14\":1},\"textMin\":14,\"small\":[]}"
+  }
+ ]
+}

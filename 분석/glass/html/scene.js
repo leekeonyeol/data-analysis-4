@@ -5,7 +5,8 @@
   if (!S.ok) return;
   var T = THREE, RED = 0xed1c2a, HOT = 0xfbb584, MELT = 0xF37321;
   var renderer, camera, host = null, layer, mode = null, clock = new T.Clock();
-  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // 움직임은 기본으로 켠다(OS의 "애니메이션 효과 끔"은 따르지 않는다: 이 보고서는 움직임이 내용이다). 끄고 켜기는 머리줄 "움직임 끄기" 단추(app.js setMotion → S.motion), 선택은 localStorage glassMotion에 남는다
+  var reduce = false; try { reduce = localStorage.getItem("glassMotion") === "0"; } catch (e) {}
   var MODES = {}, K = S._ = { T: T, RED: RED, HOT: HOT, MELT: MELT, reduce: reduce };
   S.SHADOW = true;  // 그림자 맵(지침 1-3). 느리면 false로
   S.PR12 = 1.5;     // 1·2장 pixelRatio 상한
@@ -154,7 +155,7 @@
   var orb = K.orb = { tgt: new T.Vector3(), dist: 300, th: .5, ph: .95 }, fly = null, lim = { min: 40, max: 520 };
   function sph(off) { var d = Math.hypot(off[0], off[1], off[2]); return { dist: d, th: Math.atan2(off[0], off[2]), ph: Math.acos(off[1] / d) }; }
   function flyTo(tgt, s, dur) {
-    if (reduce || dur === 0) { orb.tgt.set(tgt[0], tgt[1], tgt[2]); orb.dist = s.dist; orb.th = s.th; orb.ph = s.ph; fly = null; return; }
+    if (K.reduce || dur === 0) { orb.tgt.set(tgt[0], tgt[1], tgt[2]); orb.dist = s.dist; orb.th = s.th; orb.ph = s.ph; fly = null; return; }
     var th = s.th; while (th - orb.th > Math.PI) th -= 2 * Math.PI; while (orb.th - th > Math.PI) th += 2 * Math.PI;
     fly = { t0: performance.now(), dur: dur || 1000, a: { tgt: orb.tgt.clone(), dist: orb.dist, th: orb.th, ph: orb.ph }, b: { tgt: new T.Vector3(tgt[0], tgt[1], tgt[2]), dist: s.dist, th: th, ph: s.ph } };
   }
@@ -193,7 +194,7 @@
     }
     return { tgt: [tgt.x, tgt.y, tgt.z], dist: dist, th: c.th, ph: c.ph };
   }
-  K.frame = frame; K.reduce = reduce;
+  K.frame = frame; K.reduce = reduce; S.motion = function (on) { K.reduce = !on; };
 
   // ---------- 3D 이름표(DOM). 바탕 #000, 한 번에 4개 이하(등록한 순서대로 앞의 4개만) ----------
   var dyn = [];
@@ -210,11 +211,11 @@
   function place(el, wp) {
     _p.copy(wp).project(camera); var w = host.clientWidth, h = host.clientHeight;
     if (_p.z > 1) { el.style.display = "none"; return false; }
-    el.style.display = ""; var hw = el.offsetWidth / 2, hh = el.offsetHeight, full = mode === "site" || mode === "intro";
-    if (full && (Math.abs(_p.x) > 1 || Math.abs(_p.y) > 1)) { el.style.display = "none"; return false; }   // 화면 전체 3D: 화면 밖 구역 이름표는 숨긴다
+    el.style.display = ""; var hw = el.offsetWidth / 2, hh = el.offsetHeight, full = mode === "intro";   // 화면 전체 3D는 인트로뿐(2장은 v7부터 3D 칸)
+    if ((full || mode === "site") && (Math.abs(_p.x) > 1 || Math.abs(_p.y) > 1)) { el.style.display = "none"; return false; }   // 화면 전체 3D: 화면 밖 구역 이름표는 숨긴다
     var x = Math.max(hw + 8, Math.min(w - hw - 8, (_p.x + 1) / 2 * w)), y = (1 - _p.y) / 2 * h - 10, y0 = y;
     for (var k = 0, n = 0; k < placed.length && n < 30; k++) { var q = placed[k]; if (Math.abs(q[0] - x) < q[2] + hw + 8 && y - hh < q[1] + 8 && y > q[1] - q[3] - 8) { y = q[1] - q[3] - 9; k = -1; n++; } }
-    var top = full ? blockTop : (S.topPad || 44);  // 3D 칸: 왼쪽 위 예시 이름표 자리 아래
+    var top = full ? blockTop : mode === "site" ? 4 : (S.topPad || 44);  // 3D 칸: 왼쪽 위 예시 이름표 자리 아래
     if (y - hh < top) { y = y0; for (k = 0, n = 0; k < placed.length && n < 30; k++) { q = placed[k]; if (Math.abs(q[0] - x) < q[2] + hw + 8 && y - hh < q[1] + 8 && y > q[1] - q[3] - 8) { y = q[1] + hh + 9; k = -1; n++; } } }
     if (y - hh < top || y > h - 4 || blocks.some(function (r) { return x + hw > r[0] - 8 && x - hw < r[2] + 8 && y > r[1] - 8 && y - hh < r[3] + 8; })) { el.style.display = "none"; return false; }
     placed.push([x, y, hw, hh]); el.style.left = x + "px"; el.style.top = y + "px"; return true;
@@ -227,10 +228,10 @@
     var cx = Math.max(x - hw, Math.min(x + hw, px)), cy = Math.max(y - hh, Math.min(y, py)), dx = px - cx, dy = py - cy, len = Math.hypot(dx, dy), ld = o.lead.style;   // 지시선: 이름표 가장자리 → 대상
     ld.display = len > 6 ? "" : "none"; ld.left = cx + "px"; ld.top = cy + "px"; ld.width = len + "px"; ld.transform = "rotate(" + Math.atan2(dy, dx) + "rad)";
   }
-  var blocks = [], blockTop = 0, BLOCK = ".intro-txt, .eye, h2, .tabs, .lead2, .info, .zoom, .intro-src";
+  var blocks = [], blockTop = 0, BLOCK = ".intro-txt, .eye, h2, .intro-src";
   function updLabels() {
     placed = []; blocks = []; blockTop = 0;
-    if (mode === "site" || mode === "intro") {  // 화면 전체가 3D인 장: 글·조작부 상자를 피한다
+    if (mode === "intro") {  // 화면 전체가 3D인 장: 글·조작부 상자를 피한다
       var hr = host.getBoundingClientRect(); host.parentNode.querySelectorAll(BLOCK).forEach(function (e) { var r = e.getBoundingClientRect(); if (r.width) blocks.push([r.left - hr.left, r.top - hr.top, r.right - hr.left, r.bottom - hr.top]); });
       ["#pager", ".quick"].forEach(function (q) { var e = document.querySelector(q), r = e.getBoundingClientRect(); blocks.push([r.left, r.top, r.right, r.bottom]); });
       blockTop = document.getElementById("hd").offsetHeight;
@@ -238,7 +239,7 @@
     var n = 0, on = [];
     dyn.forEach(function (o) { var s = o.m === mode && o.show(); if (!s) { o.el.style.display = "none"; if (o.lead) o.lead.style.display = "none"; } else on.push(o); });
     on.forEach(function (o) { if (o.fix) { placeFix(o, typeof o.pos === "function" ? o.pos() : o.pos); if (!o.ax) n++; } });   // 고정 자리 먼저(다른 이름표가 피한다). 축 이름(ax)은 4개 제한에서 뺀다
-    on.forEach(function (o) { if (o.fix) return; if (n >= (mode === "site" ? 7 : 4)) { o.el.style.display = "none"; return; } if (place(o.el, typeof o.pos === "function" ? o.pos() : o.pos)) n++; });
+    on.forEach(function (o) { if (o.fix) return; if (n >= (mode === "site" ? 8 : mode === "plant" ? 9 : 4)) { o.el.style.display = "none"; return; } if (place(o.el, typeof o.pos === "function" ? o.pos() : o.pos)) n++; });
   }
 
   // ---------- 조작 ----------
@@ -404,6 +405,8 @@
     for (i = 0; i < 6; i++) { var pm = new T.Mesh(new T.SphereGeometry(.7, 10, 8), new T.MeshBasicMaterial({ color: RED, toneMapped: false })); pm.visible = false; site.add(pm); pulses.push({ m: pm, t: -1, from: V(0, 0, 0) }); }
     // 구역을 고르면 그 구역 이름표 하나만, 빨간 고리 가운데에 띄운다(인트로와 같은 방식). 전체 보기에서는 구역마다 제자리
     Z.forEach(function (z, i) { var p = i > 0 && i < 4 ? V(z.pos[0], 36, -14) : V(z.pos[0], z.pos[1] + (i === 4 ? 6 : i === 5 ? -4 : 8), z.pos[2]);   /* 전체 보기: 고온동 설비는 맨 위층이라 이름표가 탭 줄에 가린다 → 남쪽 벽 가운데 높이에 둔다 */ K.lab("site", "①②③④⑤⑥⑦"[i] + " " + z.tab, function () { return S.zone === i ? ring.position : p; }, function () { return S.zone == null || S.zone === i; }, function () { S.onPick && S.onPick("site", i); }, "zl"); });
+    // v6: 현장 운영 장면(scene_ops.js)이 같은 부지에 작업자·경계·조작반을 더한다. 누를 자리는 작업자(pickW)가 구역 상자보다 먼저다
+    K.siteX = { scene: site, HY: HY, ZV: ZV, ring: ring, cut: gs, pickW: [], hooks: [], fade: setFadeZ, fadeAll: function (k) { ["batch", "hot", "hotF", "tUp", "tUpF", "tLow", "tLowF", "post"].forEach(function (n) { fade(SK[n].g, k); }); } };
     Z.forEach(function (z, i) { K.lab("intro", "①②③④⑤⑥⑦"[i] + " " + z.tab, V(z.pos[0], z.pos[1] + 6, z.pos[2]), function () { return S.introZone === i; }, null, "zl"); });
   }
   function setFadeZ(i, k) { var on = i >= 0 ? ZV[i].fade : []; ["batch", "hot", "hotF", "tUp", "tUpF", "tLow", "tLowF", "post"].forEach(function (n) { fade(SK[n].g, on.indexOf(n) >= 0 ? (k || .14) : 1); }); }
@@ -422,7 +425,7 @@
     S.introZone = te < 2.6 ? 0 : te < 4.3 ? 1 : te < 5 ? 2 : te < 5.8 ? 3 : te < 7 ? 4 : te < 7.4 ? 5 : te < 9.5 ? 6 : -1;
   }
   function updSite(dt, now, tt) {
-    if (!reduce) sft += dt; S.partsUpd(siteA, sft);
+    if (!K.reduce) sft += dt; S.partsUpd(siteA, sft);
     movers.forEach(function (o) { o.m.position.x = -6.8 + ((tt / 9 + o.o) % 1) * 13.6; });
     for (var i = 0; i < 8; i++) { var u = (tt / 40 + i / 8) % 1, d = u * 92; if (d < 27) { _e.set(0, 0, 0); _p.set(15, 1.25, -29 + d); } else { _e.set(0, Math.PI / 2, 0); _p.set(15 + d - 27, 1.25, -2); } _q.setFromEuler(_e); _s.set(1, 1, 1); sheetIM.setMatrixAt(i, _m.compose(_p, _q, _s)); }
     sheetIM.instanceMatrix.needsUpdate = true;
@@ -435,9 +438,10 @@
     var to = V(0, 0, 0).fromArray(Z[5].pos);
     pulses.forEach(function (p) { if (p.t < 0) { p.m.visible = false; return; } p.t += dt / 1.3; var k = Math.min(1, p.t); p.m.position.copy(p.from).lerp(to, k); p.m.position.y += Math.sin(k * Math.PI) * 16; p.m.visible = mode === "site"; if (k >= 1) p.t = -1; });
     if (ring.visible) ring.material.opacity = .55 + .35 * Math.sin(tt * 4);
+    K.siteX.hooks.forEach(function (f) { f(dt, tt); });
   }
-  S.OV = { tgt: [0, 10, -10], dist: 260, th: .55, ph: 1.0 };
-  S.overview = function (dur) { S.zone = null; setFadeZ(-1); ring.visible = false; flyTo(S.OV.tgt, S.OV, dur); };
+  S.OV = { tgt: [-5, 14, -8], dist: 215, th: .55, ph: 1.0 };
+  S.overview = function (dur) { S.zone = null; setFadeZ(-1); if (S.ovFade) K.siteX.fadeAll(S.ovFade); ring.visible = false; flyTo(S.OV.tgt, S.OV, dur); };
   S.focusZone = function (i, dur) { S.zone = i; setFadeZ(i); var z = Z[i], v = ZV[i]; ring.visible = true; ring.position.set(v.ring[0], v.ring[1], v.ring[2]); ring.scale.setScalar(v.ring[3]); flyTo(z.pos, { dist: v.v[0], th: v.v[1], ph: v.v[2] }, dur == null ? 1000 : dur); };
 
   // ---------- 장면 등록·공개 함수 ----------
@@ -452,7 +456,7 @@
     var env = K.env(); B.pt.envMap = env; B.ptGlass.envMap = env;
     buildSite(); introPath();
     K.reg("intro", { scene: site, upd: updSite, cam: introCam, enter: function () { introT0 = performance.now(); S.introZone = -1; ring.visible = false; setFadeZ(-1); }, leave: function () { setFadeZ(-1); } });
-    K.reg("site", { scene: site, upd: updSite, lim: [25, 520], pick: function () { return pickS; }, enter: function () { setFadeZ(S.zone == null ? -1 : S.zone); if (S.zone == null) S.overview(0); } });
+    K.reg("site", { scene: site, upd: updSite, lim: [25, 520], pick: function () { return K.siteX.pickW; }, pick2: function () { return pickS; }, enter: function () { setFadeZ(S.zone == null ? -1 : S.zone); if (S.zone == null) S.overview(0); } });
     (S.builders || []).forEach(function (b) { b(renderer); });
     Object.keys(MODES).forEach(function (k) { renderer.compile(MODES[k].scene, camera); });   // 셰이더를 미리 만들어 장에 처음 들어갈 때 멈칫하지 않게
     bindInput(renderer.domElement); window.addEventListener("resize", S.resize); renderer.setAnimationLoop(loop);
@@ -468,7 +472,7 @@
   S.resize = function (noFit) {
     if (!host) return; var w = host.clientWidth, h = host.clientHeight; if (!w || !h) return; renderer.setSize(w, h); camera.aspect = w / h;
     // 글 자리를 비움: 인트로는 물체를 오른쪽으로, 2장은 왼쪽·아래로(값은 1280×800 캡처로 맞춤)
-    if (mode === "intro") camera.setViewOffset(w, h, -w * .17, 0, w, h); else if (mode === "site") camera.setViewOffset(w, h, w * .14, -h * .12, w, h); else camera.clearViewOffset();
+    if (mode === "intro") camera.setViewOffset(w, h, -w * .17, 0, w, h); else camera.clearViewOffset();   // 2장은 3D 칸이라 가운데 그대로 본다
     camera.updateProjectionMatrix();
     if (noFit !== true && MODES[mode] && MODES[mode].fit) MODES[mode].fit(0);
   };
@@ -485,7 +489,7 @@
     var md = MODES[mode]; if (!md || !host || S.hold) return;
     var dt = Math.min(.05, clock.getDelta()), now = performance.now(), t0 = now;
     md.upd(dt, now, now / 1000);
-    if (md.cam && !reduce) md.cam(now); else applyOrb();
+    if (md.cam && !K.reduce) md.cam(now); else applyOrb();
     renderer.render(md.scene, camera); updLabels();
     fN++; acc += performance.now() - t0; if (++cnt === 30) { S.frameMs = +(acc / 30).toFixed(1); acc = cnt = 0; }
   }

@@ -6,7 +6,6 @@
   var NS = "http://www.w3.org/2000/svg";
   function sv(tag, a, p) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }
   function txt(p, x, y, s, a) { var t = sv("text", Object.assign({ x: x, y: y }, a || {}), p); t.textContent = s; return t; }
-  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var W = window, C = W.C, M = W.G_META, SP = W.G_SPLIT, P6 = W.G_PRED6, T7 = W.G_TRY7, N = 7, cur = 1, lock = false, S3 = W.Scene3D;
   var secs = $$(".ch"), wrap = $("#wrap"), pager = $("#pager");
 
@@ -60,7 +59,7 @@
     $(".eye", secs[i]).textContent = String(i + 1).padStart(2, "0") + " " + n;
     if (i) set($("h2", secs[i]), C.h2[i + 1]);
   });
-  set("#ch1 h1", C.h1.join("<br>")); $("#ch1 .facts").innerHTML = C.facts.map(function (f) { return "<li>" + fill(f) + "</li>"; }).join(""); $(".intro-src").innerHTML = "<span>" + fill(C.src1) + "</span>"; set("#ch1 .sub1", C.sub1); set("#lead2", C.lead2.join("<br>"));
+  set("#ch1 h1", C.h1.join("<br>")); $("#ch1 .facts").innerHTML = C.facts.map(function (f) { return "<li>" + fill(f) + "</li>"; }).join(""); $(".intro-src").innerHTML = "<span>" + fill(C.src1) + "</span>"; set("#ch1 .sub1", C.sub1);
   [3, 4, 5].forEach(function (n) { $("#ch" + n + " .tag").textContent = C.tag[n]; set("#help" + n, C["help" + n]); }); $("#tag6").textContent = C.tag[6];
   $$("[data-go]").forEach(function (b) { b.addEventListener("click", function () { go(+b.dataset.go); }); });
 
@@ -124,7 +123,7 @@
   window.addEventListener("hashchange", function () { var h = parseHash(); if (h.n !== cur) go(h.n); });
 
   // ---------- 자동 재생: 장마다 투어 뒤 다음 장. 숫자가 든 화면은 다 뜬 뒤 2초 넘게 둔다(단계 간격 3.5초, 2장은 글이 바로 떠서 2.5초) ----------
-  var DUR = [10, 28, 24.5, 31.5, 21, 18, 23], playing = false, timers = [], chStart = 0, raf = 0, t7timer = 0;
+  var DUR = [10, 44.5, 24.5, 31.5, 21, 18, 23], playing = false, timers = [], chStart = 0, raf = 0, t7timer = 0;
   var autoBtn = $("#autoBtn"), introAuto = $("#introAuto");
   function setBtn() { [autoBtn, introAuto].forEach(function (b) { b.textContent = playing ? "멈춤" : "자동 재생"; b.setAttribute("aria-pressed", playing); }); }
   function clearT() { timers.forEach(clearTimeout); timers.length = 0; }
@@ -141,7 +140,8 @@
     at(d, function () { if (!playing) return; if (n === N) { stop(); return; } go(n + 1); });
   }
   var acts = {
-    2: function () { selOv(); C.zones.forEach(function (z, i) { at((i + 1) * 3500, function () { selZone(i); }); }); },
+    // 2장: 전체 → 7구역(3.5초씩) → 28초부터 운영 예시(구역 ⑥ 주의 4초 → 이상 대응: 출동조를 밖에서 따라가 도착까지 12초, 이때만 움직임을 3.2배로) → 정상 가동으로 되돌린다
+    2: function () { setOps(0); selOv(); C.zones.forEach(function (z, i) { at((i + 1) * 3500, function () { selZone(i); }); }); at(28000, function () { selZone(5); setOps(1); }); at(32000, function () { if (has3D) S3.opsRate(3.2); setOps(2); selCrew(5); }); at(44000, function () { if (has3D) S3.opsRate(1); setOps(0); selCrew(-1); }); },
     3: function () { explode(false); C.nodes3.forEach(function (nd, i) { at(i * 3500, function () { selNode(i); }); }); },
     4: function () { for (var i = 0; i <= 8; i++) (function (j) { at(j * 3500, function () { selFlow(j); }); })(i); },
     5: function () { for (var i = 0; i < 6; i++) (function (j) { at(j * 3500, function () { selLearn(j); }); })(i); },
@@ -166,14 +166,14 @@
   document.addEventListener("pointermove", function (e) { var b = e.target.closest && e.target.closest(".btn"); if (b) { var r = b.getBoundingClientRect(); b.style.setProperty("--mx", (e.clientX - r.left) + "px"); b.style.setProperty("--my", (e.clientY - r.top) + "px"); } });
   $$("[data-zoom]").forEach(function (b) { b.addEventListener("click", function () { if (has3D) S3.zoom(+b.dataset.zoom); }); });
   if (has3D) S3.onPick = function (mode, key, sec) {   // sec = 뒤 순위(4장: 센서가 아니라 설비 상자를 눌렀다)
-    if (mode === "site") selZone(key); else if (mode === "plant") { var i = C.nodes3.findIndex(function (n) { return n.key === key; }); if (i > 0) selNode(i); }
+    if (mode === "site") { if (typeof key === "string") selCrew(+key.slice(1)); else selZone(key); } else if (mode === "plant") { var i = C.nodes3.findIndex(function (n) { return n.key === key; }); if (i > 0) selNode(i); }
     else if (mode === "flow") { if (key === "next") go(5); else if (key === "next6") go(6); else if (sec) selEquip(key); else selSensor(key); } else if (mode === "learn") go(key); else if (mode === "alarm") selAl(key);
   };
   if (has3D) S3.onHover = function (mode, key, sec) { if (mode === "flow") S3.flowHover(key, !sec, key && !sec ? senName(key).t : ""); };
 
   // ---------- 패널(3·4·5장 공통): 칩 → 제목 → 핵심 문장 → 3칸 → (다음 단계·전후) → 자세히 → 출처 ----------
   function panel(el, o) {
-    var h = '<span class="chip">' + o.chip + "</span><h3>" + fill(o.title) + "</h3>" + (o.core ? '<p class="core">' + fill(o.core) + "</p>" : "");
+    var h = (o.link || "") + '<p class="chl"><span class="chip">' + o.chip + "</span>" + (o.job ? '<span class="jb">' + fill(o.job) + "</span>" : "") + "</p><h3>" + fill(o.title) + "</h3>" + (o.core ? '<p class="core">' + fill(o.core) + "</p>" : "");
     if (o.io) h += '<div class="io">' + o.io.map(function (t, i) { return "<div><b>" + o.ioN[i] + "</b><p>" + fill(t) + "</p></div>"; }).join("") + "</div>";
     if (o.extra) h += o.extra;
     if (o.more && o.more.length) h += "<details><summary>자세히</summary>" + o.more.map(function (t) { return "<p>" + fill(t) + "</p>"; }).join("") + "</details>";
@@ -193,29 +193,36 @@
   var zTabs = $("#zoneTabs"), zInfo = $("#zoneInfo"), zoneI = -1;
   C.zones.forEach(function (z, i) {
     var b = document.createElement("button"); b.type = "button"; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", "false"); b.dataset.i = i;
-    b.innerHTML = "①②③④⑤⑥⑦"[i] + " " + z.tab + (z.out ? '<span class="chip">' + z.out + "</span>" : ""); if (z.out) b.classList.add("outz");
+    b.innerHTML = "①②③④⑤⑥⑦"[i] + " " + (z.eq && C.eq[z.eq].short || z.tab) + (z.out ? '<span class="chip">' + z.out + "</span>" : ""); if (z.out) b.classList.add("outz");
     b.addEventListener("click", function () { selZone(i); }); zTabs.appendChild(b);
   });
-  set("#help2", C.help2);
+  $("#cap2").innerHTML = "<span>" + C.help2 + "</span><span>" + C.cap2 + "</span>"; $("#zoneCap").textContent = C.dock2[0]; $("#crewCap").textContent = C.dock2[1];
   function bandHtml(ranges) {  // 115칸 띠: 이 구역 칸만 흰색, 범위 밖(서냉·절단)은 빗금
     var out = W.G_ZONES[6].col_ranges, h = "";
     for (var no = 1; no <= M.data_cols; no++) { var on = ranges.some(function (r) { return no >= r[0] && no <= r[1]; }), oz = out.some(function (r) { return no >= r[0] && no <= r[1]; }); h += '<i class="' + (on ? "on" : oz ? "outz" : "") + '"></i>'; }
     return '<div class="band" aria-hidden="true">' + h + "</div>";
   }
+  // v6: 카드 맨 위는 운전 상태 줄(#opsSt, opsSync가 채운다) → 구역 번호·종류(+ 3장으로 가기) → 제목 → 115칸 띠 → 위치·경계·동선 3줄 → 자세히 → 출처
+  var HEAT = '<svg class="kic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"/></svg>';   // 고열 구역 표시(불꽃 모양 + 글자)
+  function card2(eye, o, ranges, link, all) {
+    var rows = '<dl class="z2">' + o.rows.map(function (r) { return "<div><dt>" + r[0] + "</dt><dd>" + fill(r[1]) + "</dd></div>"; }).join("") + "</dl>";
+    // '자세히': 115칸 띠(이 구역 칸) → 덧붙임 → 낱말 풀이. 사후 판정 재생 중에는 상태 줄이 길어 위치·경계·동선도 여기로 들어간다(.lk)
+    zInfo.innerHTML = '<div class="ops-st" id="opsSt"></div><p class="eye2">' + eye + " · " + (/고열/.test(o.kind) ? HEAT : "") + o.kind + "</p><h3>" + fill(o.h3) + "</h3>" + rows +
+      "<details><summary>자세히</summary>" + rows + bandHtml(ranges) + '<p class="bn">' + fill(o.band) + "</p>" + (o.more ? "<p>" + fill(o.more) + "</p>" : "") + "<p>" + (all ? C.gloss2all + " " : "") + C.gloss2 + '</p></details><p class="foot2"><span class="src">' + C.zoneSrc + "</span>" + (link || "") + "</p>";
+    zInfo.classList.remove("open"); zInfo.scrollTop = 0;
+  }
   function selZone(i) {
-    zoneI = i; tabsSel(zTabs, i); var z = C.zones[i], g = W.G_ZONES[i];
-    zInfo.innerHTML = '<p class="eye2">구역 ' + "①②③④⑤⑥⑦"[i] + "</p><h3>" + fill(z.h3) + "</h3>" + bandHtml(g.col_ranges) + '<p class="bn">' + fill(z.band) + '</p><p class="core">' + fill(z.desc) + "</p>" +
-      (z.more ? "<details><summary>자세히</summary><p>" + fill(z.more) + "</p></details>" : "") + '<p class="src">' + C.zoneSrc + "</p>";
-    zInfo.classList.remove("open"); if (has3D && cur === 2) S3.focusZone(i);
+    zoneI = i; crewI = -1; tabsSel(zTabs, i); var z = C.zones[i];
+    card2("구역 " + "①②③④⑤⑥⑦"[i], z, W.G_ZONES[i].col_ranges, z.eq ? '<button type="button" class="xl" data-node="' + C.eq[z.eq].node + '">' + C.toNode + "</button>" : "");
+    if (has3D && cur === 2) { if (S3.opsFollow) S3.opsFollow(-1); S3.focusZone(i); } opsSync();
   }
   // 전체 보기: 카드도 개요로 바꾼다(문구 C.zoneAll). 자동 재생 2장 첫 장면도 이 카드다. 다시 들어오면 enter[2]가 구역 ⑤로 연다
   function selOv() {
-    zoneI = -1; tabsSel(zTabs, -1); var o = C.zoneAll, rg = W.G_ENV.col_ranges.concat.apply(W.G_ENV.col_ranges, W.G_ZONES.slice(0, 6).map(function (g) { return g.col_ranges; }));   // 띠: 범위 밖(서냉·절단)만 빗금
-    zInfo.innerHTML = '<p class="eye2">' + o.eye + "</p><h3>" + fill(o.h3) + "</h3>" + bandHtml(rg) + '<p class="bn">' + fill(o.band) + '</p><p class="core">' + fill(o.desc) + "</p><details><summary>자세히</summary><p>" + fill(o.more) + '</p></details><p class="src">' + C.zoneSrc + "</p>";
-    zInfo.classList.remove("open"); if (has3D) S3.overview(1000);
+    zoneI = -1; crewI = -1; tabsSel(zTabs, -1); var o = C.zoneAll, rg = W.G_ENV.col_ranges.concat.apply(W.G_ENV.col_ranges, W.G_ZONES.slice(0, 6).map(function (g) { return g.col_ranges; }));   // 띠: 범위 밖(서냉·절단)만 빗금
+    card2(o.eye, o, rg, "", true); if (has3D) { if (S3.opsFollow) S3.opsFollow(-1); S3.overview(1000); } opsSync();
   }
   $("#ovBtn").addEventListener("click", selOv);
-  enter[2] = function () { if (playing) return; if (zoneI < 0) selZone(4); else if (has3D) S3.focusZone(zoneI, 0); };
+  enter[2] = function () { if (playing) return; if (zoneI < 0 && crewI < 0) selZone(4); else if (has3D) { S3.focusZone(zoneI < 0 ? 5 : zoneI, 0); if (crewI >= 0) S3.opsFollow(crewI); else { var st = opsState(); if (st.mode) S3.opsLook(st.zone); } } };
 
   // ---------- 03 성형 설비 ----------
   var mTabs = $("#modTabs"), mInfo = $("#modInfo"), nodeI = 0;
@@ -228,11 +235,15 @@
   }
   pm(mTabs, C.nodes3.map(function (n) { return [n.id, n.name]; }), [null, { t: C.tail3[0], dash: true, tip: C.tail3tip }, { t: C.tail3[1] }], function (i) { selNode(i); }, function (k) { if (k === 1) { if (has3D) S3.setNode("cool"); } else go(4); });
   function selNode(i) {
-    nodeI = i; tabsSel(mTabs, i); var n = C.nodes3[i];
-    panel(mInfo, { chip: n.id + " " + n.name, title: n.title, core: n.core, io: n.io, ioN: IO, more: n.more, src: C.src3 });
+    nodeI = i; tabsSel(mTabs, i); var n = C.nodes3[i], e = C.eq[n.key];
+    // v6: 설비마다 운전자 시점 두 칸(보는 것 · 이상 징후 예시)과 2장 그 구역으로 가는 단추
+    panel(mInfo, { chip: n.id + " " + n.name, job: n.job, title: n.title, core: n.core, io: n.io, ioN: IO, more: n.more, src: C.src3,
+      extra: n.ops ? '<div class="op3">' + n.ops.map(function (t, q) { return "<div><b>" + C.op3[q] + "</b><p>" + fill(t) + "</p></div>"; }).join("") + "</div>" : "",
+      link: e ? '<button type="button" class="xl" data-zone="' + e.zone + '">' + C.toZone + "</button>" : "" });
     $("#help3").hidden = i !== 0;
     if (has3D && cur === 3) S3.setNode(n.key);
   }
+  mInfo.addEventListener("click", function (ev) { var b = ev.target.closest("[data-zone]"); if (b) { go(2); selZone(+b.dataset.zone); } });
   function explode(on) { if (has3D) S3.explode(on); $("#btnExplode").classList.toggle("on", on); $("#btnAssemble").classList.toggle("on", !on); }
   $("#btnExplode").textContent = C.btn3[0]; $("#btnAssemble").textContent = C.btn3[1]; $("#btnExplode").addEventListener("click", function () { explode(true); }); $("#btnAssemble").addEventListener("click", function () { explode(false); });
   var flowOn = true, bf = $("#btnFlow"); bf.textContent = C.btn3[2];
@@ -411,7 +422,7 @@
     if (hw) drawHist(); paint3d();
     // 경보음: 위험이 아니던 상태(값 없음 포함)에서 위험으로 새로 들어갈 때 1번. 자동 재생 중과 소리 꺼짐에서는 내지 않는다
     if (ln === 3 && lineP !== 3 && lineP !== undefined && snd && !playing) beep(tn);
-    lineP = ln;
+    lineP = ln; if (opsReady && opLink) opsSync();   // 2장이 7장 판정을 따르는 중이면 현장도 같이 바뀐다
   }
   function quietOff() { if (quiet7) { quiet7 = false; updAlarm(tI); } }
   function paint3d() { if (!has3D || tab7 !== "a" || cur !== 7) return; var r = AL.rows[tI]; S3.alarmSet(r[AC.per_point].map(function (q) { return q[2]; }), r[AC.line_state], r[AC.worst_point], selP); }
@@ -531,12 +542,73 @@
   setT(idxOf(T7.slider.default_t));
   enter[7] = function () { drawG(); paint3d(); };
 
+  // ---------- 02 현장 운영(v6): 운전 상태 3종 + 작업자 6역할. 작업자·대응은 설명용 예시이고, 상태는 ① 사용자가 고른 예시 시나리오 ② 7장 판정(G_ALARM7 라인 상태, 관리도 규칙) 둘 중 하나다 ----------
+  // ②에서도 여기서 다시 판정하지 않는다: 슬라이더 시각의 line_state를 읽어 정상 → 정상 가동, 주의·경고 → 주의, 위험 → 이상 대응, 값 없음 → 정상 가동으로 옮기기만 한다. 대상 구역은 측정 구역 ⑥으로 고정
+  var OP = C.ops, opMode = 0, opLink = false, crewI = -1, opsReady = false, opLook = "", ZNO = "①②③④⑤⑥⑦", oSeg = $("#opsSeg"), oLink = $("#opsLink"), crewBox = $("#crew"), MI = [0, 1, 3];   // MI = 운전 상태 → 아이콘 모양(정상·주의·위험과 같은 모양)
+  $("#opsCap").textContent = OP.cap; oSeg.innerHTML = OP.modes.map(function (t, i) { return '<button type="button" class="btn sm" data-m="' + i + '" aria-pressed="false">' + ico(MI[i], 18) + "<span>" + t + "</span></button>"; }).join("");
+  oLink.textContent = OP.link; oLink.dataset.tip = OP.linkTip;
+  crewBox.innerHTML = OP.crew.map(function (c, i) { return '<button type="button" data-w="' + i + '" aria-pressed="false"><span class="ci"></span><span>' + c.short + "</span></button>"; }).join("");
+  function opsState() {   // mode: 0 정상 가동 / 1 주의 / 2 이상 대응 / -1 값 없음(사후 판정 재생에서 실측이 없는 시각. 정상으로 치지 않는다)
+    if (opLink) { var r = AL.rows[tI], ln = r[AC.line_state]; return { link: true, ln: ln, mode: ln == null ? -1 : ln === 0 ? 0 : ln === 3 ? 2 : 1, zone: 5, wp: r[AC.worst_point], t: r[AC.t] }; }
+    return { link: false, mode: opMode, zone: zoneI >= 0 ? zoneI : 5 };
+  }
+  function opsStrip(st) {
+    var z = C.zones[st.zone];
+    if (!st.link) return '<p class="l1">' + ico(MI[st.mode], 22) + "<b>" + OP.modes[st.mode] + '</b></p><p class="osrc">' + OP.src[0] + '</p><p class="l2">' + nb(st.mode ? rep(OP.stat[st.mode], { z: ZNO[st.zone] + " " + z.tab, sign: z.sign }) : OP.stat[0]) + "</p>";
+    var no = st.mode < 0;
+    return '<p class="l1">' + ico(st.ln, 22) + "<b>" + (no ? OP.none : rep(OP.line, { st: stName(st.ln) })) + '</b><span class="stp"><button type="button" data-ot="-1" aria-label="' + OP.step[0] + '">◀</button><button type="button" data-go7="1" aria-label="' + OP.step[2] + '">' + (st.t / 60) + '분</button><button type="button" data-ot="1" aria-label="' + OP.step[1] + '">▶</button></span></p><p class="osrc real">' + OP.src[1] + '</p><p class="l2">' + nb(rep(mt(no ? OP.statN : OP.statL, st.t), { p: st.wp })) +
+      '</p><p class="l2"><span>' + gi(no ? OP.respN : rep(OP.resp, { mode: OP.modes[st.mode] }), fill(OP.map, false)) + '</span></p><p class="l2 l3">' + rep(OP.predL, { v: ROWS[tI][COL.pred_p0].toFixed(3) }) + "</p>";
+  }
+  function crewNow(i, st) {
+    var c = OP.crew[i], f = has3D && S3.opsInfo ? S3.opsInfo(i) : null, z = C.zones[st.zone]; var T = function (k) { return fill(c.tasks[k] || c.tasks[0]); }; if (!f) return T(0);
+    if (f.act === "hold") return f.eng && i === 5 ? (st.zone === 6 ? OP.acts.door : rep(OP.acts.fix, { z: ZNO[st.zone] + " " + z.tab })) : f.eng && f.own ? rep(OP.acts.hold, { check: z.check }) : T(f.task);
+    return f.act === "task" || f.act === "wait" ? T(f.task) : OP.acts[f.act];
+  }
+  function crewPaint(st) {   // 작업자 단추: 아이콘(순회 = 정상 모양, 점검·출동 = 그 운전 상태 모양) + 지금 하는 일(aria-label)
+    $$("button", crewBox).forEach(function (b, i) { var f = has3D && S3.opsInfo ? S3.opsInfo(i) : null, k = f && f.eng && st.mode > 0 ? MI[st.mode] : 0, lab = OP.crew[i].name + ": " + crewNow(i, st); if (b.dataset.k !== String(k)) { b.dataset.k = k; b.firstChild.innerHTML = ico(k, 18); } if (b.getAttribute("aria-label") !== lab) b.setAttribute("aria-label", lab); b.setAttribute("aria-pressed", i === crewI); });
+    var cn = $("#crewNow"); if (cn && crewI >= 0) { var t = crewNow(crewI, st); if (cn.textContent !== t) cn.textContent = t; }
+  }
+  function opsSync() {
+    if (!opsReady) return; var st = opsState();
+    $$("button", oSeg).forEach(function (b, i) { b.setAttribute("aria-pressed", i === st.mode); b.classList.toggle("auto", st.link); }); oLink.setAttribute("aria-pressed", opLink); $("#opsCap").textContent = st.link ? OP.capL : OP.cap;
+    if (has3D && S3.opsSet) { S3.opsSet(st.mode, st.zone, zoneI < 0 && crewI < 0); var lk = st.mode + "/" + st.zone; if (st.mode > 0 && lk !== opLook && cur === 2 && crewI < 0) S3.opsLook(st.zone); opLook = lk; }
+    var e = $("#opsSt"); if (e) {
+      var html = opsStrip(st), ae = document.activeElement, fk = ae && e.contains(ae) ? (ae.dataset.go7 ? "[data-go7]" : '[data-ot="' + ae.dataset.ot + '"]') : null;   // ◀ ▶를 누른 뒤에도 초점이 그 단추에 남게 한다
+      e.className = "ops-st " + (st.mode < 0 ? "mn" : "m" + st.mode) + (st.link ? " real" : ""); if (e._h !== html) { e.innerHTML = e._h = html; if (fk && e.querySelector(fk)) e.querySelector(fk).focus(); }
+      if (!zInfo.classList.contains("open")) { zInfo.classList.remove("lk"); if (zInfo.scrollHeight > zInfo.clientHeight + 1) zInfo.classList.add("lk"); }   // 넘치면 위치·경계·동선 줄을 '자세히' 안으로
+    } crewPaint(st);
+  }
+  function setOps(m) { opLink = false; opMode = m; opsSync(); }
+  function selCrew(i) {
+    if (i < 0 || i === crewI) { if (zoneI >= 0) selZone(zoneI); else selOv(); return; }
+    crewI = i; var c = OP.crew[i]; tabsSel(zTabs, -1);   // 작업자를 보는 동안 구역 탭 선택과 구역 고리는 끈다(다시 누르면 보던 구역으로 돌아간다)
+    zInfo.innerHTML = '<div class="ops-st" id="opsSt"></div><p class="eye2">' + OP.eye + "</p><h3>" + c.name + '</h3><p class="core">' + fill(c.job) + '</p><dl class="z2 wk"><div><dt>' + OP.now + '</dt><dd id="crewNow"></dd></div><div><dt>' + OP.route + "</dt><dd>" + c.route + '</dd></div></dl><p class="src">' + OP.src2 + "</p>";
+    zInfo.classList.remove("open"); if (has3D && cur === 2 && S3.opsFollow) S3.opsFollow(i); opsSync();
+  }
+  oSeg.addEventListener("click", function (e) { var b = e.target.closest("[data-m]"); if (b) setOps(+b.dataset.m); });
+  oLink.addEventListener("click", function () { opLink = !opLink; if (opLink && crewI < 0 && zoneI !== 5) selZone(5); else opsSync(); });
+  crewBox.addEventListener("click", function (e) { var b = e.target.closest("[data-w]"); if (b) selCrew(+b.dataset.w); });
+  zInfo.addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.ot) setT(tI + +b.dataset.ot); else if (b.dataset.go7) go(7); else if (b.dataset.node) { go(3); selNode(+b.dataset.node); }
+  });
+  set("#opsBtn7", OP.to2); $("#opsBtn7").addEventListener("click", function () { opLink = true; go(2); selZone(5); });   // 7장 경보 탭 → 2장(이 시각 판정으로 현장 보기)
+  setInterval(function () { if (cur === 2 && opsReady) crewPaint(opsState()); }, 400);
+  opsReady = true;
+
+  // ---------- 움직임 끄기/켜기(머리줄 단추). 기본은 켬. OS 설정과 상관없이 사용자가 고르고, 선택은 저장한다. 끄면 3D 흐름·작업자·카메라 비행·장 넘김 효과가 멈춘다 ----------
+  var mvBtn = $("#mvBtn"), motion = true; try { motion = localStorage.getItem("glassMotion") !== "0"; } catch (e) {}
+  function setMotion(on, save) { motion = on; mvBtn.setAttribute("aria-pressed", on); mvBtn.textContent = C.mv[on ? 0 : 1]; document.body.classList.toggle("still", !on); if (has3D && S3.motion) S3.motion(on); if (save) try { localStorage.setItem("glassMotion", on ? "1" : "0"); } catch (e) {} }
+  mvBtn.addEventListener("click", function () { setMotion(!motion, true); }); setMotion(motion);
+
   // ---------- 주소: #장번호&zone=3&mod=5&explode=1&flow=4&sen=t1&card=3&lane=sup&pt=2&st=4&more=1&t=9600&open=1&play=1&check=1 (캡처·확인용) ----------
   function parseHash() { var h = decodeURIComponent(location.hash.slice(1)).split("&"), o = { n: parseInt(h[0], 10) || 1 }; h.slice(1).forEach(function (kv) { var a = kv.split("="); o[a[0]] = a[1]; }); return o; }
   var H = parseHash();
   selNode(0); selFlow(0); selLearn(0); selPt(0);
-  go(H.n, true);
+  go(H.n, true); opsSync();
   if (H.zone && C.zones[+H.zone - 1]) selZone(+H.zone - 1);
+  if (H.ops != null && OP.modes[+H.ops]) setOps(+H.ops);
+  if (H.mv != null) setMotion(H.mv !== "0");   // 확인용: mv=0 움직임 끔, mv=1 켬(저장하지 않는다)
   if (H.mod != null && C.nodes3[+H.mod]) selNode(+H.mod);
   if (H.explode) explode(true);
   if (H.sen && C.sensNote[H.sen] != null && H.sen !== "out") selSensor(H.sen);
@@ -553,6 +625,9 @@
   if (H.tab === "a" || H.hist) showTab("a");
   if (H.sp != null && AP[+H.sp]) selAl(+H.sp);
   if (H.hist) hist7(true);
+  if (H.link) { opLink = true; opsSync(); }   // 2장이 7장 판정(t=초 시각)을 따른다
+  if (H.ot != null && has3D && S3.opsSkip) S3.opsSkip(+H.ot);   // 캡처용: 작업자 움직임을 그 초만큼 앞으로
+  if (H.crew && OP.crew[+H.crew - 1]) selCrew(+H.crew - 1);
   if (H.open) $$("details", secs[H.n - 1]).forEach(function (d) { d.open = true; });
   if (H.play) play();
   // 검증용: #7&check=1 → 슬라이더 235칸을 차례로 넣고 화면 글자를 읽어 #check에 남긴다(화면 표시 ↔ G_TRY7.rows 대조)
@@ -562,6 +637,6 @@
   }
   var rz = 0;
   window.addEventListener("resize", function () { clearTimeout(rz); rz = setTimeout(function () { placePager(); if (has3D) { pads(cur); S3.resize(); } drawTl(); drawG(); if (hw) drawHist(); if (cur === 5) selLearn(learnI); }, 150); });
-  window.__app = { go: go, play: play, stop: stop, cur: function () { return cur; }, playing: function () { return playing; },
+  window.__app = { ops: function () { var st = opsState(); return { link: st.link, mode: st.mode, zone: st.zone, ln: st.ln, crew: crewI, now: OP.crew.map(function (c, i) { return crewNow(i, st); }), d3: has3D && S3.opsDbg ? S3.opsDbg() : null }; }, go: go, play: play, stop: stop, cur: function () { return cur; }, playing: function () { return playing; },
     alarm: function () { return { tab: tab7, t: ROWS[tI][COL.t], line: lineP, snd: snd, ac: ac ? ac.state : null, beeps: beeps.slice(), seq: alSeq().map(function (i) { return ROWS[i][COL.t]; }), kinds: AL.history.rows.reduce(function (a, h) { a[hkind(h)]++; return a; }, [0, 0, 0, 0, 0, 0]) }; } };   // 검증용: 소리 조건·자동 재생 4칸
 })();

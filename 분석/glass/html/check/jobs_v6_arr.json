@@ -1,0 +1,25 @@
+{
+ "port": 9367,
+ "base": "file:///C:/Users/PC2505/Desktop/agent/data-analysis-4/%EB%B6%84%EC%84%9D/glass/html/index.html",
+ "out_dir": "C:\\Users\\PC2505\\Desktop\\agent\\data-analysis-4\\분석\\glass\\html\\cap",
+ "errors_out": "../check/result_v6_arr.json",
+ "jobs": [
+  {
+   "hash": "2",
+   "wait": 6000,
+   "w": 1280,
+   "h": 800,
+   "out": "v6_확인_출동_0초.png",
+   "js": "(function(){var b=document.querySelectorAll(\"#zoneTabs button\")[5];b.click();Scene3D.opsRate(3.2);document.querySelectorAll(\"#opsSeg button\")[2].click();document.querySelectorAll(\"#crew button\")[5].click();return 1})()"
+  },
+  {
+   "hash": "2",
+   "keep": 1,
+   "wait": 11500,
+   "w": 1280,
+   "h": 800,
+   "out": "v6_확인_출동_12초뒤.png",
+   "js": "JSON.stringify(Scene3D.opsDbg?Scene3D.opsDbg():null).slice(0,900)"
+  }
+ ]
+}
